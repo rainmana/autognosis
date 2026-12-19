@@ -3,7 +3,7 @@
   "service": "Hugging Face Jobs",
   "rate_usd_per_hour": 2.5,
   "rate_source": "https://huggingface.co/pricing",
-  "method": "Estimate from creation to finish, rounding each whole job up to a minute. Includes provisioning. Not a billing statement. Local experiments used no paid jobs.",
+  "method": "Estimate from creation to finish, rounding each whole job up to a minute. Includes provisioning. Not a billing statement. Local experiments used no paid jobs. The top-level rate is the A100 default. Per-job rates override it for other hardware.",
   "jobs": [
     {
       "study": "AG-001",
@@ -113,6 +113,17 @@
       "finished_utc": "2026-12-19T21:01:11.646Z",
       "elapsed_sec": 253.358,
       "rounded_minutes": 5,
+      "status": "COMPLETED"
+    },
+    {
+      "study": "AG-010",
+      "run": "completion and practice controls",
+      "flavor": "h200",
+      "rate_usd_per_hour": 5,
+      "created_utc": "2026-12-19T21:39:03.982Z",
+      "finished_utc": "2026-12-19T21:46:15.287Z",
+      "elapsed_sec": 431.305,
+      "rounded_minutes": 8,
       "status": "COMPLETED"
     }
   ]
