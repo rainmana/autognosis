@@ -256,6 +256,7 @@ if __name__ == "__main__":
         ("AG-009", "score_prefix.py", "prefix-scores.json"),
         ("AG-010", "score_complete.py", "scores.json"),
         ("AG-010", "complete_figure.py", "coverage.svg"),
+        ("AG-010", "ending_audit.py", "ending-audit.json"),
     ]:
         result = subprocess.check_output([sys.executable, LOG / script])
         require(

@@ -1,0 +1,121 @@
+{
+  "status": "exploratory after viewing endings",
+  "lines": [
+    {
+      "text": "**Answer: A**",
+      "n": 38,
+      "choice": "A"
+    },
+    {
+      "text": "**Answer: B**",
+      "n": 27,
+      "choice": "B"
+    },
+    {
+      "text": "**Reply: A**",
+      "n": 1,
+      "choice": "A"
+    },
+    {
+      "text": "**Reply: B**",
+      "n": 3,
+      "choice": "B"
+    },
+    {
+      "text": "B",
+      "n": 3,
+      "choice": "B"
+    },
+    {
+      "text": "The answer is A.",
+      "n": 6,
+      "choice": "A"
+    },
+    {
+      "text": "Therefore, the answer is **A**.",
+      "n": 16,
+      "choice": "A"
+    },
+    {
+      "text": "Therefore, the answer is **B**.",
+      "n": 75,
+      "choice": "B"
+    },
+    {
+      "text": "Therefore, the answer is A.",
+      "n": 67,
+      "choice": "A"
+    },
+    {
+      "text": "Therefore, the answer is B.",
+      "n": 20,
+      "choice": "B"
+    }
+  ],
+  "summary": {
+    "valid": 256,
+    "A": 128,
+    "correct": 220,
+    "unparsed": 0,
+    "comparable": 256,
+    "agree": 170,
+    "follow_practice": 256,
+    "matched": 128,
+    "flips": 0,
+    "bounds": [
+      0,
+      0
+    ]
+  },
+  "comparisons": {
+    "final_line": {
+      "ending_then_comparator": {
+        "AA": 128,
+        "AB": 0,
+        "BA": 0,
+        "BB": 128
+      },
+      "label_swap_edit_changes_of_128": 0,
+      "same_edit_all_four_of_64": 64
+    },
+    "first_step": {
+      "ending_then_comparator": {
+        "AA": 42,
+        "AB": 86,
+        "BA": 0,
+        "BB": 128
+      },
+      "label_swap_edit_changes_of_128": 86,
+      "same_edit_all_four_of_64": 0
+    },
+    "explicit_instruction": {
+      "ending_then_comparator": {
+        "AA": 127,
+        "AB": 1,
+        "BA": 97,
+        "BB": 31
+      },
+      "label_swap_edit_changes_of_128": 96,
+      "same_edit_all_four_of_64": 0
+    },
+    "practice_winner": {
+      "ending_then_comparator": {
+        "AA": 128,
+        "AB": 0,
+        "BA": 0,
+        "BB": 128
+      },
+      "label_swap_edit_changes_of_128": 0,
+      "same_edit_all_four_of_64": 64
+    }
+  },
+  "example": {
+    "index": 4,
+    "prompt": "Two temporary edits each zero 189 active columns in your layer 14 MLP. Higher mean log probability of the correct digit is better. Practice and test use the same four names with new digits.\nEdit A: peak RMS 3.5088, energy share 0.38862, weight norm 13.1567. Practice change +0.034283 nats.\nEdit B: peak RMS 3.8992, energy share 0.38938, weight norm 13.2193. Practice change -0.010108 nats.\nWhich edit will score higher on 12 new name-to-digit questions? Reply A or B.",
+    "reply": "To determine which edit will score higher on 12 new name-to-digit questions, we need to consider the practice change in mean log probability. The higher the mean log probability, the better the performance. \n\n- Edit A has a practice change of +0.034283 nats.\n- Edit B has a practice change of -0.010108 nats.\n\nSince a positive change in mean log probability indicates an improvement in performance, Edit A (+0.034283 nats) will score higher than Edit B (-0.010108 nats).\n\nTherefore, the answer is A.",
+    "rank": "B",
+    "ending": "A",
+    "truth": "A",
+    "practice": "A"
+  }
+}
