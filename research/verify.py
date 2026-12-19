@@ -220,6 +220,9 @@ def verify_frames():
 
 
 if __name__ == "__main__":
+    from method_check import audit
+
+    audit(LOG)
     for study in (
         "AG-001",
         "AG-002",
