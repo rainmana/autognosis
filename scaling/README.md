@@ -24,3 +24,19 @@ AG_OUT=trials.jsonl python -u scaling/scale.py 0.5 1.5 3 7 14 27
 ```
 
 Start with one checkpoint by supplying just `0.5`. The default seeds are 73, 173 and 273. Set `AG_SEEDS=73` for one grid. Use a new output file each time. Logs include compressed AGDATA records for recovery and VERIFIED lines after baseline replay. No checkpoint, service token or commercial API key belongs in the repository.
+
+### CPU pilots, validation and analysis
+
+The CPU arm uses the same intervention and forecast code with float32 arithmetic. Keep this separate from CUDA bfloat16 runs. The optional streaming mode loads bfloat16 checkpoint weights and converts each linear matrix for computation, retaining the three candidate output matrices in float32 for edits. This reduces peak memory at the cost of repeated conversions. It is intended for Qwen2.5 only.
+
+```bash
+python scaling/test_scale.py
+python scaling/cpu.py 0.5 --out cpu-0.5.jsonl
+python scaling/cpu.py 1.5 --out cpu-1.5.jsonl
+python scaling/cpu.py 3 --stream --out cpu-3.jsonl
+python scaling/analyze.py cpu-*.jsonl --output measurements
+```
+
+For a CUDA run pass its JSONL or raw job logs to the same analysis command. Use a fresh output directory. Never combine different precision modes in the same analysis. Tests use random tiny models, no checkpoint downloads and no scientific observations. They exercise dense and hybrid forward passes, exact tensor rollback, compressed log reconstruction, incomplete grid rejection and CPU streaming.
+
+Each JSONL row contains the model size, seed, task, block, depth, MLP dimensions, edit multiplier, activity statistics and shuffled letter order. The probability vectors are in lower, stable, higher order. The target and control values are mean log-probability changes in nats. The three hit counts report how often the correct digit ranked first among all tokens. Full prompts are reproducible from seed, task, block and the pinned tokenizer.
