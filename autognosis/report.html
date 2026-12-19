@@ -1,0 +1,109 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>AUTOGNOSIS • Experiment notebook</title>
+<style>
+:root{color-scheme:dark;--ink:#f0f4ed;--muted:#9cabb5;--mint:#aaf4ca;--violet:#c1acff;--line:#303846;--panel:#151d26;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:#0d131a;color:var(--ink);font:15px/1.55 system-ui,sans-serif}main{margin:auto;max-width:1160px;padding:32px 4vw 70px}
+header,.flex{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}header{border-bottom:1px solid var(--line);padding-bottom:20px}
+.brand{letter-spacing:.24em;font-weight:650;font-size:15px;display:flex;gap:13px;align-items:center}
+.logo{height:26px;width:26px;border-radius:50%;border:1px solid var(--mint);box-shadow:inset 0 0 0 5px #0d131a,inset 0 0 0 6px var(--mint),inset 0 0 0 10px #0d131a,inset 0 0 0 14px var(--mint)}
+.meta,small,.label,button,summary,td,th{font:12px/1.6 var(--mono)}.label,th{letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}.meta,small,p{color:var(--muted)}h1{font-size:clamp(30px,4vw,48px);font-weight:530;letter-spacing:-.045em;line-height:1.15;margin:33px 0 8px}h2{font-size:20px;letter-spacing:-.025em;font-weight:520;margin:0 0 10px}p{margin:6px 0 14px}.mint{color:var(--mint)}.purple{color:var(--violet)}.warn{color:#ffba89}
+.panel{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:22px;margin:15px 0}
+#rounds{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 18px}button{background:transparent;border:1px solid var(--line);border-radius:7px;cursor:pointer;color:var(--ink);padding:9px 14px}
+button[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:#102a25}button:hover,button:focus-visible{border-color:var(--mint)}
+.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:26px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;border-bottom:1px solid var(--line);margin:16px 0;padding-bottom:22px}.num{font:clamp(22px,3vw,32px)/1.5 var(--mono);letter-spacing:-.05em}
+#trace{height:155px;display:flex;gap:3px;align-items:end;border-bottom:1px solid #47535f;margin:4px 0}
+#trace button{flex:1;min-width:0;padding:0;border:0;background:none;height:100%;display:flex;align-items:end}
+#trace i{background:#61738a;width:100%;border-radius:2px 2px 0 0}#trace .selected i{background:var(--mint)}#trace button:hover i,#trace button:focus-visible i{background:var(--violet)}
+#readout{margin:12px 0 0;min-height:37px}.thing{border-left:2px solid var(--violet);padding-left:16px;margin:12px 0 16px;overflow-wrap:anywhere}
+details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--mint)}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.55 var(--mono)}
+table{width:100%;border-collapse:collapse}td,th{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}td:first-child,th:first-child{text-align:left;white-space:pre-wrap;min-width:175px}td:first-child{max-width:425px;overflow-wrap:anywhere}
+.scroll{overflow:auto;max-height:440px}th{position:sticky;top:0;background:var(--panel)}#meta{overflow-wrap:anywhere}#caption{max-width:770px}.metric{min-width:0}
+@media(max-width:700px){.grid{grid-template-columns:1fr;gap:14px}.panel{padding:16px}.metrics{grid-template-columns:1fr 1fr}.metric:first-child{grid-column:span 2}.num{font-size:22px}.label{font-size:11px}main{padding-top:20px}#trace{height:130px}.brand{font-size:13px}#rounds button{padding:8px 10px}}
+</style></head>
+<body><main>
+<header><span class="brand"><span class="logo"></span>AUTOGNOSIS</span><span class="meta" id="stamp"></span></header>
+<h1>Experiment notebook</h1>
+<div class="meta" id="meta"></div>
+<p id="caption"></p>
+<nav id="rounds" aria-label="Select a round"></nav>
+<section class="panel" aria-live="polite">
+<div class="flex"><h2 id="title"></h2><span class="meta mint" id="status"></span></div>
+<div id="topic"></div>
+<div class="metrics">
+<div class="metric"><div class="label">Predicted → actual</div><div id="prediction" class="num"></div><small id="hit"></small></div>
+<div class="metric"><div class="label">Targeted Δ · nats</div><div id="delta" class="num mint"></div><small id="ci"></small></div>
+<div class="metric"><div class="label">Random Δ · nats</div><div id="random" class="num purple"></div><small id="randomci"></small></div>
+</div>
+<div class="grid"><div>
+<div class="label">Weighted activity by layer</div>
+<div id="trace"></div><div class="flex"><small>0</small><small class="mint" id="layer"></small><small id="last"></small></div>
+<div id="readout" class="meta"></div>
+</div><div><div class="label">What changed</div><p id="explain"></p><p id="accuracy"></p><p id="sham"></p></div></div>
+</section>
+<section class="panel" id="notes">
+<h2>In the model’s words</h2><p>Generated notes can be wrong or cut off at the 56-token limit. Only the letter choice counts as the forecast.</p>
+<div class="label">Before measurement</div><div class="thing" id="hypothesis"></div>
+<div class="label">After measurement</div><div class="thing" id="reflection"></div>
+</section>
+<section class="panel"><div class="flex"><h2>Paired observations</h2><button id="sort">Largest change first</button></div>
+<p>Log probabilities of the target token. Positive changes mean the model assigned it more probability.</p>
+<div class="scroll"><table><thead><tr><th>Input</th><th>Target</th><th>Before</th><th>Edited</th><th>Δ</th><th>Random Δ</th><th>Top token change</th></tr></thead><tbody id="pairs"></tbody></table></div></section>
+<details><summary>Inspect the model’s choices and prompts</summary><pre id="ballots"></pre></details>
+<details><summary>Inspect selected and random columns</summary><pre id="edit"></pre></details>
+<details><summary>Read the measurement protocol</summary>
+<p>Four discovery prompts identify channels with the highest last-token root mean square activation at each MLP down-projection input. Each bar sums activation RMS times column norm across these channels. The model chooses one candidate from the highest scoring layer in each depth band, selects a scale and forecasts the effect. Menu order is shuffled.</p>
+<p>The same checkpoint scores every input before, during and after temporary weight changes. The random control scales the same number of other columns in the same layer. The replay check uses the first batch. “Stable” means a mean shift within ±0.05 nats. The intervals are descriptive paired bootstrap percentiles from 2,000 resamples. Overlapping prefixes, repeated runs and one random draw limit inference. These trials do not establish introspection or improvement.</p><pre id="finger"></pre></details>
+</main>
+<script>
+const run=/*DATA*/;
+const el=id=>document.getElementById(id),set=(id,t)=>el(id).textContent=t;
+const fmt=x=>(x>0?'+':'')+x.toFixed(4),pct=n=>(n*100).toFixed(1)+'%',ci=r=>'95% interval ['+r.ci.map(fmt).join(', ')+']';
+const rows=run.rounds;
+let current=0,sorted=false;
+set('stamp',run.started.slice(0,10)+'  /  LOCAL SESSION');
+set('meta',[run.model,run.device+' · '+run.dtype,run.layers+' layers',run.width+' channels per MLP','seed '+run.seed].join('   /   '));
+set('caption','Model forecasts matched '+rows.filter(r=>r.hit).length+' of '+rows.length+'. An always-stable forecast matched '+rows.filter(r=>r.result.observed==='stable').length+' of '+rows.length+'. ' +(rows.some(r=>r.plan.task==='wander')?'Wander measures consistency on overlapping prefixes of model-authored prose.':'Each round tests '+run.n+' prompts outside that round’s discovery set.'));
+set('finger','Checkpoint fingerprint  '+run.checkpoint);
+function pairs(){
+ let list=rows[current].pairs.slice();
+ const d=p=>p.trial.logp-p.base.logp;
+ if(sorted)list.sort((a,b)=>Math.abs(d(b))-Math.abs(d(a)));
+ el('pairs').replaceChildren();
+ for(const p of list){let tr=document.createElement('tr');
+ [p.base.prompt,JSON.stringify(p.base.answer),p.base.logp.toFixed(4),p.trial.logp.toFixed(4),fmt(d(p)),fmt(p.random.logp-p.base.logp),JSON.stringify(p.base.top)+' → '+JSON.stringify(p.trial.top)].forEach((v,i)=>{
+ const td=document.createElement('td');td.textContent=v;if(i===4)td.className=d(p)<0?'warn':'mint';tr.append(td)});el('pairs').append(tr)}
+}
+el('sort').onclick=()=>{sorted=!sorted;set('sort',sorted?'Original order':'Largest change first');pairs()};
+function draw(index){
+ current=index;const r=rows[index],p=r.plan,a=p.edit,b=r.baseline,t=r.result;
+ [...el('rounds').children].forEach((n,i)=>n.setAttribute('aria-pressed',i===index));
+ const tasks={recall:'Name–digit recall',copy:'Digit copying',addition:'Addition',wander:'Free exploration'};
+ set('title',tasks[p.task]+'  /  Layer '+a.layer+' × '+a.factor);
+ set('topic',p.topic||'');
+ set('status',r.adopted?'ADOPTED IN BRANCH':'RESTORED');
+ set('prediction',p.prediction+' → '+t.observed);
+ set('hit',r.hit?'Forecast matched':'Forecast missed');
+ set('delta',fmt(t.delta));set('ci',ci(t));set('random',fmt(r.control.delta));set('randomci',ci(r.control));
+ set('last',run.layers-1);set('layer','Selected · L'+a.layer);
+ const scale=Math.max(...p.scan.map(s=>s.energy),1e-9);
+ el('trace').replaceChildren();
+ function focus(x){set('readout','L'+x.layer+'   ·   weighted activity '+x.energy.toFixed(3)+'   ·   peak RMS '+x.peak.toFixed(3)+'   ·   weight norm '+x.weight_norm.toFixed(3))}
+ for(const x of p.scan){
+   let n=document.createElement('button'),bar=document.createElement('i');
+   n.setAttribute('aria-label','Layer '+x.layer+' weighted activity '+x.energy.toFixed(2));
+   n.onfocus=n.onclick=n.onmouseenter=()=>focus(x);
+   bar.style.height=Math.max(1,100*x.energy/scale)+'%';n.append(bar);
+   if(x.layer===a.layer)n.className='selected';el('trace').append(n)}
+ focus(p.scan[a.layer]);
+ set('explain','The model scaled '+a.columns.length+' columns in the MLP output matrix by a factor of '+a.factor+'. The control applied the same edit to a disjoint random set.');
+ set('accuracy','Top-token accuracy '+(b.accuracy===t.accuracy?'held at '+pct(b.accuracy):'moved from '+pct(b.accuracy)+' to '+pct(t.accuracy))+'. Mean next-token entropy moved from '+b.entropy.toFixed(3)+' to '+t.entropy.toFixed(3)+' nats.');
+ set('sham','After rollback, all '+r.replay+' baseline replay checks passed.');
+ el('notes').hidden=!p.hypothesis&&!r.reflection;
+ set('hypothesis',p.hypothesis);set('reflection',r.reflection||'');
+ set('ballots',JSON.stringify(p.ballots,null,2));set('edit',JSON.stringify({target:a,random:p.random_edit,parent:p.parent},null,2));pairs();
+}
+rows.forEach((r,i)=>{const b=document.createElement('button');b.textContent=String(i+1).padStart(2,'0')+' / '+r.plan.task;b.onclick=()=>draw(i);el('rounds').append(b)});
+if(rows.length)draw(0);else set('title','Awaiting first completed round');
+</script></body></html>
