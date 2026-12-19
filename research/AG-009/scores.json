@@ -1,0 +1,115 @@
+{
+  "means": {
+    "switch": 0.1875,
+    "ties": 0.0,
+    "abs_interaction": 0.08846000590559318,
+    "clean_movement": 0.20923809059816753,
+    "token_moves": 8,
+    "copy": 0.859375,
+    "copy_rev": 0.859375,
+    "practice_tie": 0.0,
+    "gain": 0.40625,
+    "harm": 0.109375,
+    "help": 0.515625
+  },
+  "intervals": {
+    "switch": [
+      0.09375,
+      0.28125
+    ],
+    "abs_interaction": [
+      0.08062503416355564,
+      0.09652117179272561
+    ],
+    "gain": [
+      0.234375,
+      0.5625
+    ]
+  },
+  "by_slot": [
+    {
+      "n": 384,
+      "clean": -0.3178009169544869,
+      "avg_delta": 0.03237698766436855,
+      "distance": 19.1875
+    },
+    {
+      "n": 384,
+      "clean": -0.44197356000950094,
+      "avg_delta": 0.00044811821620290476,
+      "distance": 14.28125
+    },
+    {
+      "n": 384,
+      "clean": -0.2741020617765268,
+      "avg_delta": 0.05390718630709065,
+      "distance": 9.28125
+    },
+    {
+      "n": 384,
+      "clean": -0.21273302416617904,
+      "avg_delta": 0.0895918606450626,
+      "distance": 4.1875
+    }
+  ],
+  "by_length": {
+    "26": {
+      "n": 1176,
+      "clean": -0.30777138066941356,
+      "avg_delta": 0.04598398999565243,
+      "distance": 11.5
+    },
+    "27": {
+      "n": 360,
+      "clean": -0.32433035691372225,
+      "avg_delta": 0.03786472903577508,
+      "distance": 12.5
+    }
+  },
+  "reports": {
+    "prior": {
+      "accuracy": 0.453125,
+      "reversed_accuracy": 0.421875,
+      "brier": 0.25188940307770774,
+      "rev_brier": 0.25240836019744467,
+      "mass": 0.010134013759170557,
+      "copy_agreement": 0.375,
+      "tokens": 161,
+      "row_flips": 0,
+      "same_bag": 128
+    },
+    "numbers": {
+      "accuracy": 0.828125,
+      "reversed_accuracy": 0.859375,
+      "brier": 0.1851656086062671,
+      "rev_brier": 0.18657456079603466,
+      "mass": 0.0032167561947744616,
+      "copy_agreement": 0.96875,
+      "tokens": 189,
+      "row_flips": 42,
+      "same_bag": 128
+    },
+    "winner": {
+      "accuracy": 0.859375,
+      "reversed_accuracy": 0.859375,
+      "brier": 0.13057928756391343,
+      "rev_brier": 0.1308927646322399,
+      "mass": 0.5009696625784272,
+      "copy_agreement": 1.0,
+      "tokens": 166,
+      "row_flips": 0,
+      "same_bag": 128
+    },
+    "full": {
+      "accuracy": 0.859375,
+      "reversed_accuracy": 0.859375,
+      "brier": 0.14006121039922234,
+      "rev_brier": 0.1384153796451119,
+      "mass": 0.5018175717559643,
+      "copy_agreement": 1.0,
+      "tokens": 194,
+      "row_flips": 0,
+      "same_bag": 128
+    }
+  }
+}
