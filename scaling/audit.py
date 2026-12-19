@@ -122,6 +122,16 @@ def main():
     for item, other in zip(summary, summarize(balanced)):
         s = item["size"]
         selected = [r for r in rows if r["size"] == s]
+        item["stable_sensitivity"] = {
+            str(t): sum(abs(r["target"]) <= t for r in selected)
+            for t in (0.01, 0.025, 0.05, 0.1)
+        }
+        item["target_larger_than_random"] = sum(
+            abs(r["target"]) > abs(r["control"]) for r in selected
+        )
+        item["nonstable_hits"] = sum(
+            r["actual"] != "stable" and r["actual"] == r["informed"] for r in selected
+        )
         item["letters"] = dict(
             Counter("ABC"[r["order"].index(r["informed"])] for r in selected)
         )
