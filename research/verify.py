@@ -220,8 +220,20 @@ def verify_frames():
 
 
 if __name__ == "__main__":
-    for study in ("AG-001", "AG-002", "AG-003"):
+    for study in ("AG-001", "AG-002", "AG-003", "AG-004", "AG-005"):
         check_files(LOG / study)
     verify_grid()
     verify_replay()
     verify_frames()
+    for study, script, filename in [
+        ("AG-004", "score_subsets.py", "scores.json"),
+        ("AG-004", "subset_figure.py", "sets.svg"),
+        ("AG-005", "score_calibration.py", "scores.json"),
+        ("AG-005", "replay_calibration.py", "replay.json"),
+    ]:
+        result = subprocess.check_output([sys.executable, LOG / script])
+        require(
+            result == (LOG / study / filename).read_bytes(),
+            f"{study} mismatch in {filename}",
+        )
+        print(study, filename, "verified")

@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-19",
+  "service": "Hugging Face Jobs",
+  "rate_usd_per_hour": 2.5,
+  "rate_source": "https://huggingface.co/pricing",
+  "method": "Estimate from creation to finish, rounding each whole job up to a minute. Includes provisioning. Not a billing statement. Local experiments used no paid jobs.",
+  "jobs": [
+    {
+      "study": "AG-001",
+      "run": "fixed grid",
+      "flavor": "a100-large",
+      "created_utc": "2026-12-19T17:36:20.701Z",
+      "finished_utc": "2026-12-19T17:47:44.455Z",
+      "elapsed_sec": 683.754,
+      "rounded_minutes": 12,
+      "status": "COMPLETED"
+    },
+    {
+      "study": "AG-001",
+      "run": "autonomous",
+      "flavor": "a100-large",
+      "created_utc": "2026-12-19T17:39:14.669Z",
+      "finished_utc": "2026-12-19T17:47:09.326Z",
+      "elapsed_sec": 474.657,
+      "rounded_minutes": 8,
+      "status": "COMPLETED"
+    },
+    {
+      "study": "AG-001",
+      "run": "answer orders",
+      "flavor": "a100-large",
+      "created_utc": "2026-12-19T17:48:07.832Z",
+      "finished_utc": "2026-12-19T17:54:11.434Z",
+      "elapsed_sec": 363.602,
+      "rounded_minutes": 7,
+      "status": "COMPLETED"
+    },
+    {
+      "study": "AG-005",
+      "run": "calibration",
+      "flavor": "a100-large",
+      "created_utc": "2026-12-19T19:09:32.017Z",
+      "finished_utc": "2026-12-19T19:10:41.746Z",
+      "elapsed_sec": 69.729,
+      "rounded_minutes": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "study": "AG-005",
+      "run": "technical replay",
+      "flavor": "a100-large",
+      "created_utc": "2026-12-19T19:11:43.970Z",
+      "finished_utc": "2026-12-19T19:12:53.578Z",
+      "elapsed_sec": 69.608,
+      "rounded_minutes": 2,
+      "status": "COMPLETED"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 490" role="img" aria-labelledby="t d">
+<title id="t">Edit 09 led in every sampled set</title>
+<desc id="d">Twenty means, each computed over eighteen queries, ranged from 0.077 to 0.178 nats in favor of edit 09.</desc>
+<rect width="840" height="490" fill="#fafaf8"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#173241">
+<text x="32" y="40" font-weight="bold" font-size="23">Edit 09 led in every sampled digit set</text>
+<text x="32" y="68" font-size="15">Each point averages 18 questions. Higher means more probability on the correct digit.</text>
+<path d="M78 401h734" stroke="#cad4da"/><text x="66" y="406" text-anchor="end" font-size="14">0.00</text>
+<path d="M78 331h734" stroke="#cad4da"/><text x="66" y="336" text-anchor="end" font-size="14">0.05</text>
+<path d="M78 261h734" stroke="#cad4da"/><text x="66" y="266" text-anchor="end" font-size="14">0.10</text>
+<path d="M78 191h734" stroke="#cad4da"/><text x="66" y="196" text-anchor="end" font-size="14">0.15</text>
+<path d="M78 121h734" stroke="#cad4da"/><text x="66" y="126" text-anchor="end" font-size="14">0.20</text>
+<path d="M95.0 401V265.80278690796274" stroke="#9bc4c6" stroke-width="3"/><circle cx="95.0" cy="265.80278690796274" r="6" fill="#006a6b"/><text x="95.0" y="427" text-anchor="middle" font-size="13">357</text>
+<path d="M131.8 401V281.90474876703854" stroke="#9bc4c6" stroke-width="3"/><circle cx="131.8" cy="281.90474876703854" r="6" fill="#006a6b"/><text x="131.8" y="427" text-anchor="middle" font-size="13">378</text>
+<path d="M168.6 401V229.45853442136286" stroke="#9bc4c6" stroke-width="3"/><circle cx="168.6" cy="229.45853442136286" r="6" fill="#006a6b"/><text x="168.6" y="427" text-anchor="middle" font-size="13">145</text>
+<path d="M205.39999999999998 401V185.53781513672692" stroke="#9bc4c6" stroke-width="3"/><circle cx="205.39999999999998" cy="185.53781513672692" r="6" fill="#006a6b"/><text x="205.39999999999998" y="427" text-anchor="middle" font-size="13">048</text>
+<path d="M242.2 401V293.20512495260476" stroke="#9bc4c6" stroke-width="3"/><circle cx="242.2" cy="293.20512495260476" r="6" fill="#006a6b"/><text x="242.2" y="427" text-anchor="middle" font-size="13">589</text>
+<path d="M279.0 401V192.03599971990525" stroke="#9bc4c6" stroke-width="3"/><circle cx="279.0" cy="192.03599971990525" r="6" fill="#006a6b"/><text x="279.0" y="427" text-anchor="middle" font-size="13">026</text>
+<path d="M315.79999999999995 401V200.72806517815508" stroke="#9bc4c6" stroke-width="3"/><circle cx="315.79999999999995" cy="200.72806517815508" r="6" fill="#006a6b"/><text x="315.79999999999995" y="427" text-anchor="middle" font-size="13">049</text>
+<path d="M352.59999999999997 401V152.48258302390093" stroke="#9bc4c6" stroke-width="3"/><circle cx="352.59999999999997" cy="152.48258302390093" r="6" fill="#006a6b"/><text x="352.59999999999997" y="427" text-anchor="middle" font-size="13">014</text>
+<path d="M389.4 401V193.76943498324607" stroke="#9bc4c6" stroke-width="3"/><circle cx="389.4" cy="193.76943498324607" r="6" fill="#006a6b"/><text x="389.4" y="427" text-anchor="middle" font-size="13">024</text>
+<path d="M426.2 401V246.3578006357004" stroke="#9bc4c6" stroke-width="3"/><circle cx="426.2" cy="246.3578006357004" r="6" fill="#006a6b"/><text x="426.2" y="427" text-anchor="middle" font-size="13">456</text>
+<path d="M463.0 401V268.48084514557206" stroke="#9bc4c6" stroke-width="3"/><circle cx="463.0" cy="268.48084514557206" r="6" fill="#006a6b"/><text x="463.0" y="427" text-anchor="middle" font-size="13">379</text>
+<path d="M499.79999999999995 401V151.7155978452928" stroke="#9bc4c6" stroke-width="3"/><circle cx="499.79999999999995" cy="151.7155978452928" r="6" fill="#006a6b"/><text x="499.79999999999995" y="427" text-anchor="middle" font-size="13">017</text>
+<path d="M536.5999999999999 401V248.5230237671139" stroke="#9bc4c6" stroke-width="3"/><circle cx="536.5999999999999" cy="248.5230237671139" r="6" fill="#006a6b"/><text x="536.5999999999999" y="427" text-anchor="middle" font-size="13">159</text>
+<path d="M573.4 401V220.47250048981093" stroke="#9bc4c6" stroke-width="3"/><circle cx="573.4" cy="220.47250048981093" r="6" fill="#006a6b"/><text x="573.4" y="427" text-anchor="middle" font-size="13">235</text>
+<path d="M610.1999999999999 401V248.81560366547123" stroke="#9bc4c6" stroke-width="3"/><circle cx="610.1999999999999" cy="248.81560366547123" r="6" fill="#006a6b"/><text x="610.1999999999999" y="427" text-anchor="middle" font-size="13">269</text>
+<path d="M647.0 401V250.55954262995522" stroke="#9bc4c6" stroke-width="3"/><circle cx="647.0" cy="250.55954262995522" r="6" fill="#006a6b"/><text x="647.0" y="427" text-anchor="middle" font-size="13">356</text>
+<path d="M683.8 401V215.93881388384514" stroke="#9bc4c6" stroke-width="3"/><circle cx="683.8" cy="215.93881388384514" r="6" fill="#006a6b"/><text x="683.8" y="427" text-anchor="middle" font-size="13">139</text>
+<path d="M720.5999999999999 401V213.25721207833806" stroke="#9bc4c6" stroke-width="3"/><circle cx="720.5999999999999" cy="213.25721207833806" r="6" fill="#006a6b"/><text x="720.5999999999999" y="427" text-anchor="middle" font-size="13">068</text>
+<path d="M757.4 401V254.69701270466126" stroke="#9bc4c6" stroke-width="3"/><circle cx="757.4" cy="254.69701270466126" r="6" fill="#006a6b"/><text x="757.4" y="427" text-anchor="middle" font-size="13">279</text>
+<path d="M794.1999999999999 401V262.61076700913554" stroke="#9bc4c6" stroke-width="3"/><circle cx="794.1999999999999" cy="262.61076700913554" r="6" fill="#006a6b"/><text x="794.1999999999999" y="427" text-anchor="middle" font-size="13">278</text>
+<path d="M78 228.81769064729h734" stroke="#9c421e" stroke-dasharray="6 4" stroke-width="2"/>
+<text x="78" y="100" font-size="14">Difference in log probability (nats)</text><text x="595" y="100" fill="#9c421e" font-size="14">Dashed mean +0.123</text>
+<text x="78" y="468" font-size="14">Digit sets in draw order    /    AUTOGNOSIS    /    AG-004</text></g></svg>
