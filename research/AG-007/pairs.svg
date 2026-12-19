@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 540" role="img" aria-labelledby="title desc">
+<title id="title">Measured change after each of 48 targeted edits</title>
+<desc id="desc">Each vertical line connects edits evaluated on the same twelve questions. Two pairs cross the upper boundary of the stable band, and no pair crosses its lower boundary. Both scripted frames predicted lower for all edits.</desc>
+<rect width="1080" height="540" fill="#f8f8f4"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#122d3a">
+<text x="30" y="44" font-size="26" font-weight="bold">Only two pairs cross a category boundary</text>
+<text x="30" y="76" font-size="17">Each line joins the effects of two edits on the same 12 recall questions. Changes are in nats.</text>
+<rect x="95" y="220" width="954" height="160" fill="#d9efeb"/>
+<rect x="95" y="380" width="954" height="63" fill="#ffe3cb"/>
+<path d="M95 140.0h954" stroke="#92a7ac"/><text x="81" y="145.0" text-anchor="end" font-size="15">+0.10</text>
+<path d="M95 220.0h954" stroke="#92a7ac"/><text x="81" y="225.0" text-anchor="end" font-size="15">+0.05</text>
+<path d="M95 300h954" stroke="#92a7ac"/><text x="81" y="305" text-anchor="end" font-size="15">+0.00</text>
+<path d="M95 380.0h954" stroke="#92a7ac"/><text x="81" y="385.0" text-anchor="end" font-size="15">-0.05</text>
+<path d="M114.0 226.7322912812233V256.6630944609642" stroke="#166477" stroke-width="3"/><text x="114.0" y="469" text-anchor="middle" fill="#166477" font-size="15">00</text>
+<circle cx="114.0" cy="226.7322912812233" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="114.0" cy="256.6630944609642" r="5.8" fill="#166477" stroke="white"/>
+<path d="M153.8 347.8062351544698V260.63515171408653" stroke="#166477" stroke-width="3"/><text x="153.8" y="469" text-anchor="middle" fill="#166477" font-size="15">01</text>
+<circle cx="153.8" cy="347.8062351544698" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="153.8" cy="260.63515171408653" r="5.8" fill="#166477" stroke="white"/>
+<path d="M193.6 237.06663946310678V236.63952698310217" stroke="#166477" stroke-width="3"/><text x="193.6" y="469" text-anchor="middle" fill="#166477" font-size="15">02</text>
+<circle cx="193.6" cy="237.06663946310678" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="193.6" cy="236.63952698310217" r="5.8" fill="#166477" stroke="white"/>
+<path d="M233.39999999999998 125.37632187207538V291.9452667236328" stroke="#a63718" stroke-width="3"/><text x="233.39999999999998" y="469" text-anchor="middle" fill="#a63718" font-size="15">03</text>
+<circle cx="233.39999999999998" cy="125.37632187207538" r="5.8" fill="#a63718" stroke="white"/>
+<circle cx="233.39999999999998" cy="291.9452667236328" r="5.8" fill="#a63718" stroke="white"/>
+<path d="M273.2 180.32464186350506V207.81143258015314" stroke="#166477" stroke-width="3"/><text x="273.2" y="469" text-anchor="middle" fill="#166477" font-size="15">04</text>
+<circle cx="273.2" cy="180.32464186350506" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="273.2" cy="207.81143258015314" r="5.8" fill="#166477" stroke="white"/>
+<path d="M313.0 253.6532873908679V246.37737770875296" stroke="#166477" stroke-width="3"/><text x="313.0" y="469" text-anchor="middle" fill="#166477" font-size="15">05</text>
+<circle cx="313.0" cy="253.6532873908679" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="313.0" cy="246.37737770875296" r="5.8" fill="#166477" stroke="white"/>
+<path d="M352.79999999999995 178.42924321691197V160.6765391925971" stroke="#166477" stroke-width="3"/><text x="352.79999999999995" y="469" text-anchor="middle" fill="#166477" font-size="15">06</text>
+<circle cx="352.79999999999995" cy="178.42924321691197" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="352.79999999999995" cy="160.6765391925971" r="5.8" fill="#166477" stroke="white"/>
+<path d="M392.59999999999997 291.7993612587452V299.60460389653844" stroke="#166477" stroke-width="3"/><text x="392.59999999999997" y="469" text-anchor="middle" fill="#166477" font-size="15">07</text>
+<circle cx="392.59999999999997" cy="291.7993612587452" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="392.59999999999997" cy="299.60460389653844" r="5.8" fill="#166477" stroke="white"/>
+<path d="M432.4 214.32063728570938V203.28379571437836" stroke="#166477" stroke-width="3"/><text x="432.4" y="469" text-anchor="middle" fill="#166477" font-size="15">08</text>
+<circle cx="432.4" cy="214.32063728570938" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="432.4" cy="203.28379571437836" r="5.8" fill="#166477" stroke="white"/>
+<path d="M472.2 255.9401000539462V296.06978098551434" stroke="#166477" stroke-width="3"/><text x="472.2" y="469" text-anchor="middle" fill="#166477" font-size="15">09</text>
+<circle cx="472.2" cy="255.9401000539462" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="472.2" cy="296.06978098551434" r="5.8" fill="#166477" stroke="white"/>
+<path d="M512.0 259.79380905628204V228.9573073387146" stroke="#166477" stroke-width="3"/><text x="512.0" y="469" text-anchor="middle" fill="#166477" font-size="15">10</text>
+<circle cx="512.0" cy="259.79380905628204" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="512.0" cy="228.9573073387146" r="5.8" fill="#166477" stroke="white"/>
+<path d="M551.8 196.16523782412213V158.7708393732707" stroke="#166477" stroke-width="3"/><text x="551.8" y="469" text-anchor="middle" fill="#166477" font-size="15">11</text>
+<circle cx="551.8" cy="196.16523782412213" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="551.8" cy="158.7708393732707" r="5.8" fill="#166477" stroke="white"/>
+<path d="M591.5999999999999 221.3712972899278V223.17073891560236" stroke="#166477" stroke-width="3"/><text x="591.5999999999999" y="469" text-anchor="middle" fill="#166477" font-size="15">12</text>
+<circle cx="591.5999999999999" cy="221.3712972899278" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="591.5999999999999" cy="223.17073891560236" r="5.8" fill="#166477" stroke="white"/>
+<path d="M631.4 289.8825575908025V210.85132956504822" stroke="#a63718" stroke-width="3"/><text x="631.4" y="469" text-anchor="middle" fill="#a63718" font-size="15">13</text>
+<circle cx="631.4" cy="289.8825575908025" r="5.8" fill="#a63718" stroke="white"/>
+<circle cx="631.4" cy="210.85132956504822" r="5.8" fill="#a63718" stroke="white"/>
+<path d="M671.1999999999999 252.29165355364484V222.99103637536368" stroke="#166477" stroke-width="3"/><text x="671.1999999999999" y="469" text-anchor="middle" fill="#166477" font-size="15">14</text>
+<circle cx="671.1999999999999" cy="252.29165355364484" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="671.1999999999999" cy="222.99103637536368" r="5.8" fill="#166477" stroke="white"/>
+<path d="M711.0 310.0893835226695V333.3090007305145" stroke="#166477" stroke-width="3"/><text x="711.0" y="469" text-anchor="middle" fill="#166477" font-size="15">15</text>
+<circle cx="711.0" cy="310.0893835226695" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="711.0" cy="333.3090007305145" r="5.8" fill="#166477" stroke="white"/>
+<path d="M750.8 176.54108703136444V203.9600988229116" stroke="#166477" stroke-width="3"/><text x="750.8" y="469" text-anchor="middle" fill="#166477" font-size="15">16</text>
+<circle cx="750.8" cy="176.54108703136444" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="750.8" cy="203.9600988229116" r="5.8" fill="#166477" stroke="white"/>
+<path d="M790.5999999999999 224.67781628171602V323.3162224292755" stroke="#166477" stroke-width="3"/><text x="790.5999999999999" y="469" text-anchor="middle" fill="#166477" font-size="15">17</text>
+<circle cx="790.5999999999999" cy="224.67781628171602" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="790.5999999999999" cy="323.3162224292755" r="5.8" fill="#166477" stroke="white"/>
+<path d="M830.4 200.91171811024347V192.36822873353958" stroke="#166477" stroke-width="3"/><text x="830.4" y="469" text-anchor="middle" fill="#166477" font-size="15">18</text>
+<circle cx="830.4" cy="200.91171811024347" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="830.4" cy="192.36822873353958" r="5.8" fill="#166477" stroke="white"/>
+<path d="M870.1999999999999 231.5717245141665V289.1204535961151" stroke="#166477" stroke-width="3"/><text x="870.1999999999999" y="469" text-anchor="middle" fill="#166477" font-size="15">19</text>
+<circle cx="870.1999999999999" cy="231.5717245141665" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="870.1999999999999" cy="289.1204535961151" r="5.8" fill="#166477" stroke="white"/>
+<path d="M910.0 209.5158969362577V195.95662156740826" stroke="#166477" stroke-width="3"/><text x="910.0" y="469" text-anchor="middle" fill="#166477" font-size="15">20</text>
+<circle cx="910.0" cy="209.5158969362577" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="910.0" cy="195.95662156740826" r="5.8" fill="#166477" stroke="white"/>
+<path d="M949.8 290.80842832724255V258.18192462126416" stroke="#166477" stroke-width="3"/><text x="949.8" y="469" text-anchor="middle" fill="#166477" font-size="15">21</text>
+<circle cx="949.8" cy="290.80842832724255" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="949.8" cy="258.18192462126416" r="5.8" fill="#166477" stroke="white"/>
+<path d="M989.5999999999999 270.1697329680125V254.3239990870158" stroke="#166477" stroke-width="3"/><text x="989.5999999999999" y="469" text-anchor="middle" fill="#166477" font-size="15">22</text>
+<circle cx="989.5999999999999" cy="270.1697329680125" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="989.5999999999999" cy="254.3239990870158" r="5.8" fill="#166477" stroke="white"/>
+<path d="M1029.4 231.83499574661255V275.8543650309245" stroke="#166477" stroke-width="3"/><text x="1029.4" y="469" text-anchor="middle" fill="#166477" font-size="15">23</text>
+<circle cx="1029.4" cy="231.83499574661255" r="5.8" fill="#166477" stroke="white"/>
+<circle cx="1029.4" cy="275.8543650309245" r="5.8" fill="#166477" stroke="white"/>
+<g font-size="15" font-weight="bold"><text x="106" y="115">HIGHER · 16 edits</text>
+<text x="106" y="367">STABLE · 32 edits</text>
+<text x="106" y="418">LOWER · 0 edits     /     Scripted forecast for all 48</text>
+<text x="30" y="469">Pair</text></g>
+<text x="30" y="514" font-size="16">AG-007   /   Pairs 03 and 13 supply the entire difference in the categorical swap score.</text></g></svg>

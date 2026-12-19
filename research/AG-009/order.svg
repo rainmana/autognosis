@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1110 664" role="img" aria-labelledby="h d">
+<title id="h">Which edit wins when the same four facts change places?</title>
+<desc id="d">A line joins the difference between the two edits on the original and reversed versions of twelve questions. Orange lines cross zero, indicating a change in the winning edit.</desc>
+<rect width="1110" height="664" fill="#f8f8f4"/><g fill="#122d3a" font-family="DejaVu Sans,sans-serif">
+<text x="38" y="49" font-size="29" font-weight="bold">Same facts, same tokens, different winning edit</text>
+<text x="38" y="84" font-size="18" >Each line joins one edit pair’s two scores. Zero means the edits performed equally well.</text>
+<text x="38" y="130" font-size="16" >Mean log probability gap in nats   /   left edit minus right edit</text>
+<path d="M92 510.0L1075 510.0" stroke="#c7d5d2" stroke-width="1"/>
+<text x="79" y="515.0" font-size="15" text-anchor="end">-0.08</text>
+<path d="M92 438.0L1075 438.0" stroke="#c7d5d2" stroke-width="1"/>
+<text x="79" y="443.0" font-size="15" text-anchor="end">-0.04</text>
+<path d="M92 366.0L1075 366.0" stroke="#122d3a" stroke-width="2"/>
+<text x="79" y="371.0" font-size="15" text-anchor="end">0</text>
+<path d="M92 294.0L1075 294.0" stroke="#c7d5d2" stroke-width="1"/>
+<text x="79" y="299.0" font-size="15" text-anchor="end">+0.04</text>
+<path d="M92 222.0L1075 222.0" stroke="#c7d5d2" stroke-width="1"/>
+<text x="79" y="227.0" font-size="15" text-anchor="end">+0.08</text>
+<path d="M92 150.0L1075 150.0" stroke="#c7d5d2" stroke-width="1"/>
+<text x="79" y="155.0" font-size="15" text-anchor="end">+0.12</text>
+<g><title>Pair 34, original -0.05916, reversed -0.06453</title>
+<path d="M103.0 472.4804082736373L103.0 482.14920124411583" stroke="#126966" stroke-width="2"/>
+<circle cx="103.0" cy="472.4804082736373" r="4.5" fill="#126966"/><circle cx="103.0" cy="482.14920124411583" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 26, original -0.05687, reversed -0.05202</title>
+<path d="M118.25 468.36717090010643L118.25 459.6279747169465" stroke="#126966" stroke-width="2"/>
+<circle cx="118.25" cy="468.36717090010643" r="4.5" fill="#126966"/><circle cx="118.25" cy="459.6279747169465" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 22, original -0.05188, reversed -0.03058</title>
+<path d="M133.5 459.3921854943037L133.5 421.04832873120904" stroke="#126966" stroke-width="2"/>
+<circle cx="133.5" cy="459.3921854943037" r="4.5" fill="#126966"/><circle cx="133.5" cy="421.04832873120904" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 42, original -0.04471, reversed -0.07119</title>
+<path d="M148.75 446.47122387215495L148.75 494.136523347348" stroke="#126966" stroke-width="2"/>
+<circle cx="148.75" cy="446.47122387215495" r="4.5" fill="#126966"/><circle cx="148.75" cy="494.136523347348" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 38, original -0.03582, reversed -0.02708</title>
+<path d="M164.0 430.4738839007914L164.0 414.7449240870774" stroke="#126966" stroke-width="2"/>
+<circle cx="164.0" cy="430.4738839007914" r="4.5" fill="#126966"/><circle cx="164.0" cy="414.7449240870774" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 19, original -0.03467, reversed -0.03272</title>
+<path d="M179.25 428.40927251055837L179.25 424.9002901688218" stroke="#126966" stroke-width="2"/>
+<circle cx="179.25" cy="428.40927251055837" r="4.5" fill="#126966"/><circle cx="179.25" cy="424.9002901688218" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 16, original -0.02791, reversed -0.01557</title>
+<path d="M194.5 416.2342455089092L194.5 394.02173998206854" stroke="#126966" stroke-width="2"/>
+<circle cx="194.5" cy="416.2342455089092" r="4.5" fill="#126966"/><circle cx="194.5" cy="394.02173998206854" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 33, original -0.02605, reversed -0.03285</title>
+<path d="M209.75 412.8961243517697L209.75 425.12761241197586" stroke="#126966" stroke-width="2"/>
+<circle cx="209.75" cy="412.8961243517697" r="4.5" fill="#126966"/><circle cx="209.75" cy="425.12761241197586" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 01, original -0.02552, reversed -0.04248</title>
+<path d="M225.0 411.9385930560529L225.0 442.4556390233338" stroke="#126966" stroke-width="2"/>
+<circle cx="225.0" cy="411.9385930560529" r="4.5" fill="#126966"/><circle cx="225.0" cy="442.4556390233338" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 41, original -0.02371, reversed -0.04338</title>
+<path d="M240.25 408.6758570596576L240.25 444.0848868191242" stroke="#126966" stroke-width="2"/>
+<circle cx="240.25" cy="408.6758570596576" r="4.5" fill="#126966"/><circle cx="240.25" cy="444.0848868191242" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 05, original -0.02294, reversed -0.00820</title>
+<path d="M255.5 407.29387317225337L255.5 380.7684565745294" stroke="#126966" stroke-width="2"/>
+<circle cx="255.5" cy="407.29387317225337" r="4.5" fill="#126966"/><circle cx="255.5" cy="380.7684565745294" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 58, original -0.02256, reversed -0.02606</title>
+<path d="M270.75 406.6026836950332L270.75 412.9024445861578" stroke="#126966" stroke-width="2"/>
+<circle cx="270.75" cy="406.6026836950332" r="4.5" fill="#126966"/><circle cx="270.75" cy="412.9024445861578" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 62, original -0.02146, reversed -0.03813</title>
+<path d="M286.0 404.63460095599294L286.0 434.6316277831793" stroke="#126966" stroke-width="2"/>
+<circle cx="286.0" cy="404.63460095599294" r="4.5" fill="#126966"/><circle cx="286.0" cy="434.6316277831793" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 57, original -0.02079, reversed -0.01923</title>
+<path d="M301.25 403.4219287186861L301.25 400.6062828786671" stroke="#126966" stroke-width="2"/>
+<circle cx="301.25" cy="403.4219287186861" r="4.5" fill="#126966"/><circle cx="301.25" cy="400.6062828786671" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 46, original -0.02020, reversed -0.00218</title>
+<path d="M316.5 402.36220023036003L316.5 369.9186241105199" stroke="#126966" stroke-width="2"/>
+<circle cx="316.5" cy="402.36220023036003" r="4.5" fill="#126966"/><circle cx="316.5" cy="369.9186241105199" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 48, original -0.01947, reversed -0.04548</title>
+<path d="M331.75 401.0402522832155L331.75 447.85903122648597" stroke="#126966" stroke-width="2"/>
+<circle cx="331.75" cy="401.0402522832155" r="4.5" fill="#126966"/><circle cx="331.75" cy="447.85903122648597" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 43, original -0.01749, reversed -0.01765</title>
+<path d="M347.0 397.4757255837321L347.0 397.7680634558201" stroke="#126966" stroke-width="2"/>
+<circle cx="347.0" cy="397.4757255837321" r="4.5" fill="#126966"/><circle cx="347.0" cy="397.7680634558201" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 06, original -0.01642, reversed -0.06663</title>
+<path d="M362.25 395.56453759688884L362.25 485.9370017275214" stroke="#126966" stroke-width="2"/>
+<circle cx="362.25" cy="395.56453759688884" r="4.5" fill="#126966"/><circle cx="362.25" cy="485.9370017275214" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 52, original -0.01430, reversed +0.00861</title>
+<path d="M377.5 391.73775742203L377.5 350.50859477743506" stroke="#c0461e" stroke-width="2"/>
+<circle cx="377.5" cy="391.73775742203" r="4.5" fill="#c0461e"/><circle cx="377.5" cy="350.50859477743506" r="4" fill="#f8f8f4" stroke="#c0461e" stroke-width="2"/></g>
+<g><title>Pair 02, original -0.01399, reversed -0.01204</title>
+<path d="M392.75 391.184808857739L392.75 387.67521407827735" stroke="#126966" stroke-width="2"/>
+<circle cx="392.75" cy="391.184808857739" r="4.5" fill="#126966"/><circle cx="392.75" cy="387.67521407827735" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 15, original -0.01375, reversed -0.02797</title>
+<path d="M408.0 390.74308758974075L408.0 416.3511842340231" stroke="#126966" stroke-width="2"/>
+<circle cx="408.0" cy="390.74308758974075" r="4.5" fill="#126966"/><circle cx="408.0" cy="416.3511842340231" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 54, original -0.01323, reversed -0.00620</title>
+<path d="M423.25 389.8202681299299L423.25 377.1642646836117" stroke="#126966" stroke-width="2"/>
+<circle cx="423.25" cy="389.8202681299299" r="4.5" fill="#126966"/><circle cx="423.25" cy="377.1642646836117" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 63, original -0.01118, reversed +0.00049</title>
+<path d="M438.5 386.1307841576636L438.5 365.11319338716567" stroke="#c0461e" stroke-width="2"/>
+<circle cx="438.5" cy="386.1307841576636" r="4.5" fill="#c0461e"/><circle cx="438.5" cy="365.11319338716567" r="4" fill="#f8f8f4" stroke="#c0461e" stroke-width="2"/></g>
+<g><title>Pair 20, original -0.01109, reversed -0.01968</title>
+<path d="M453.75 385.96390856802464L453.75 401.4329377412796" stroke="#126966" stroke-width="2"/>
+<circle cx="453.75" cy="385.96390856802464" r="4.5" fill="#126966"/><circle cx="453.75" cy="401.4329377412796" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 36, original -0.01082, reversed -0.00242</title>
+<path d="M469.0 385.48131839744747L469.0 370.35587503015995" stroke="#126966" stroke-width="2"/>
+<circle cx="469.0" cy="385.48131839744747" r="4.5" fill="#126966"/><circle cx="469.0" cy="370.35587503015995" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 04, original -0.01077, reversed -0.00817</title>
+<path d="M484.25 385.3874442949891L484.25 380.70231637358665" stroke="#126966" stroke-width="2"/>
+<circle cx="484.25" cy="385.3874442949891" r="4.5" fill="#126966"/><circle cx="484.25" cy="380.70231637358665" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 27, original -0.00864, reversed -0.01533</title>
+<path d="M499.5 381.55106369778514L499.5 393.5986490305513" stroke="#126966" stroke-width="2"/>
+<circle cx="499.5" cy="381.55106369778514" r="4.5" fill="#126966"/><circle cx="499.5" cy="393.5986490305513" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 21, original -0.00677, reversed +0.00282</title>
+<path d="M514.75 378.1880404651165L514.75 360.9320110492408" stroke="#c0461e" stroke-width="2"/>
+<circle cx="514.75" cy="378.1880404651165" r="4.5" fill="#c0461e"/><circle cx="514.75" cy="360.9320110492408" r="4" fill="#f8f8f4" stroke="#c0461e" stroke-width="2"/></g>
+<g><title>Pair 08, original -0.00645, reversed +0.00906</title>
+<path d="M530.0 377.6105548571795L530.0 349.69407802820206" stroke="#c0461e" stroke-width="2"/>
+<circle cx="530.0" cy="377.6105548571795" r="4.5" fill="#c0461e"/><circle cx="530.0" cy="349.69407802820206" r="4" fill="#f8f8f4" stroke="#c0461e" stroke-width="2"/></g>
+<g><title>Pair 47, original -0.00548, reversed -0.00199</title>
+<path d="M545.25 375.8719728179276L545.25 369.57701629400253" stroke="#126966" stroke-width="2"/>
+<circle cx="545.25" cy="375.8719728179276" r="4.5" fill="#126966"/><circle cx="545.25" cy="369.57701629400253" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 25, original -0.00519, reversed -0.00669</title>
+<path d="M560.5 375.3504711985588L560.5 378.04391308128834" stroke="#126966" stroke-width="2"/>
+<circle cx="560.5" cy="375.3504711985588" r="4.5" fill="#126966"/><circle cx="560.5" cy="378.04391308128834" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 24, original -0.00461, reversed -0.00583</title>
+<path d="M575.75 374.3060659468174L575.75 376.4904346168041" stroke="#126966" stroke-width="2"/>
+<circle cx="575.75" cy="374.3060659468174" r="4.5" fill="#126966"/><circle cx="575.75" cy="376.4904346168041" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 32, original -0.00448, reversed +0.01345</title>
+<path d="M591.0 374.0585313029587L591.0 341.7824057713151" stroke="#c0461e" stroke-width="2"/>
+<circle cx="591.0" cy="374.0585313029587" r="4.5" fill="#c0461e"/><circle cx="591.0" cy="341.7824057713151" r="4" fill="#f8f8f4" stroke="#c0461e" stroke-width="2"/></g>
+<g><title>Pair 11, original -0.00367, reversed +0.00423</title>
+<path d="M606.25 372.61450009793043L606.25 358.3933155834675" stroke="#c0461e" stroke-width="2"/>
+<circle cx="606.25" cy="372.61450009793043" r="4.5" fill="#c0461e"/><circle cx="606.25" cy="358.3933155834675" r="4" fill="#f8f8f4" stroke="#c0461e" stroke-width="2"/></g>
+<g><title>Pair 23, original -0.00285, reversed -0.01379</title>
+<path d="M621.5 371.1298985257745L621.5 390.81514122337103" stroke="#126966" stroke-width="2"/>
+<circle cx="621.5" cy="371.1298985257745" r="4.5" fill="#126966"/><circle cx="621.5" cy="390.81514122337103" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 28, original -0.00258, reversed +0.00810</title>
+<path d="M636.75 370.6455188887194L636.75 351.42845137417316" stroke="#c0461e" stroke-width="2"/>
+<circle cx="636.75" cy="370.6455188887194" r="4.5" fill="#c0461e"/><circle cx="636.75" cy="351.42845137417316" r="4" fill="#f8f8f4" stroke="#c0461e" stroke-width="2"/></g>
+<g><title>Pair 53, original -0.00184, reversed -0.01138</title>
+<path d="M652.0 369.3128563547507L652.0 386.4837433062494" stroke="#126966" stroke-width="2"/>
+<circle cx="652.0" cy="369.3128563547507" r="4.5" fill="#126966"/><circle cx="652.0" cy="386.4837433062494" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 40, original -0.00149, reversed -0.01368</title>
+<path d="M667.25 368.69042551517487L667.25 390.6222159359604" stroke="#126966" stroke-width="2"/>
+<circle cx="667.25" cy="368.69042551517487" r="4.5" fill="#126966"/><circle cx="667.25" cy="390.6222159359604" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 51, original +0.00018, reversed -0.00133</title>
+<path d="M682.5 365.67987164855003L682.5 368.3985967040062" stroke="#c0461e" stroke-width="2"/>
+<circle cx="682.5" cy="365.67987164855003" r="4.5" fill="#c0461e"/><circle cx="682.5" cy="368.3985967040062" r="4" fill="#f8f8f4" stroke="#c0461e" stroke-width="2"/></g>
+<g><title>Pair 17, original +0.00316, reversed +0.00643</title>
+<path d="M697.75 360.30318949744105L697.75 354.43015485908836" stroke="#126966" stroke-width="2"/>
+<circle cx="697.75" cy="360.30318949744105" r="4.5" fill="#126966"/><circle cx="697.75" cy="354.43015485908836" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 56, original +0.00788, reversed +0.00170</title>
+<path d="M713.0 351.8219515532255L713.0 362.9439424574375" stroke="#126966" stroke-width="2"/>
+<circle cx="713.0" cy="351.8219515532255" r="4.5" fill="#126966"/><circle cx="713.0" cy="362.9439424574375" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 10, original +0.00793, reversed -0.00380</title>
+<path d="M728.25 351.7249416410923L728.25 372.84386137872934" stroke="#c0461e" stroke-width="2"/>
+<circle cx="728.25" cy="351.7249416410923" r="4.5" fill="#c0461e"/><circle cx="728.25" cy="372.84386137872934" r="4" fill="#f8f8f4" stroke="#c0461e" stroke-width="2"/></g>
+<g><title>Pair 37, original +0.01036, reversed +0.02319</title>
+<path d="M743.5 347.3601739704609L743.5 324.2666276022792" stroke="#126966" stroke-width="2"/>
+<circle cx="743.5" cy="347.3601739704609" r="4.5" fill="#126966"/><circle cx="743.5" cy="324.2666276022792" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 18, original +0.01055, reversed +0.03958</title>
+<path d="M758.75 347.00620256736875L758.75 294.76405930146575" stroke="#126966" stroke-width="2"/>
+<circle cx="758.75" cy="347.00620256736875" r="4.5" fill="#126966"/><circle cx="758.75" cy="294.76405930146575" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 14, original +0.01181, reversed +0.02029</title>
+<path d="M774.0 344.7440713495016L774.0 329.4705553762615" stroke="#126966" stroke-width="2"/>
+<circle cx="774.0" cy="344.7440713495016" r="4.5" fill="#126966"/><circle cx="774.0" cy="329.4705553762615" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 09, original +0.01185, reversed +0.02440</title>
+<path d="M789.25 344.6787676624954L789.25 322.07424108311534" stroke="#126966" stroke-width="2"/>
+<circle cx="789.25" cy="344.6787676624954" r="4.5" fill="#126966"/><circle cx="789.25" cy="322.07424108311534" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 35, original +0.01195, reversed +0.01116</title>
+<path d="M804.5 344.4903170540929L804.5 345.9177129752934" stroke="#126966" stroke-width="2"/>
+<circle cx="804.5" cy="344.4903170540929" r="4.5" fill="#126966"/><circle cx="804.5" cy="345.9177129752934" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 29, original +0.01222, reversed -0.00317</title>
+<path d="M819.75 343.9953058809042L819.75 371.6974759558216" stroke="#c0461e" stroke-width="2"/>
+<circle cx="819.75" cy="343.9953058809042" r="4.5" fill="#c0461e"/><circle cx="819.75" cy="371.6974759558216" r="4" fill="#f8f8f4" stroke="#c0461e" stroke-width="2"/></g>
+<g><title>Pair 61, original +0.01597, reversed +0.02673</title>
+<path d="M835.0 337.2455271743238L835.0 317.8798626959324" stroke="#126966" stroke-width="2"/>
+<circle cx="835.0" cy="337.2455271743238" r="4.5" fill="#126966"/><circle cx="835.0" cy="317.8798626959324" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 31, original +0.01644, reversed +0.00529</title>
+<path d="M850.25 336.4119267873466L850.25 356.4731886461377" stroke="#126966" stroke-width="2"/>
+<circle cx="850.25" cy="336.4119267873466" r="4.5" fill="#126966"/><circle cx="850.25" cy="356.4731886461377" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 44, original +0.01708, reversed +0.02265</title>
+<path d="M865.5 335.24791876226664L865.5 325.2257863143459" stroke="#126966" stroke-width="2"/>
+<circle cx="865.5" cy="335.24791876226664" r="4.5" fill="#126966"/><circle cx="865.5" cy="325.2257863143459" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 12, original +0.01995, reversed -0.00893</title>
+<path d="M880.75 330.0943430364132L880.75 382.0780565813184" stroke="#c0461e" stroke-width="2"/>
+<circle cx="880.75" cy="330.0943430364132" r="4.5" fill="#c0461e"/><circle cx="880.75" cy="382.0780565813184" r="4" fill="#f8f8f4" stroke="#c0461e" stroke-width="2"/></g>
+<g><title>Pair 13, original +0.02098, reversed +0.02191</title>
+<path d="M896.0 328.23029075190425L896.0 326.55317083373666" stroke="#126966" stroke-width="2"/>
+<circle cx="896.0" cy="328.23029075190425" r="4.5" fill="#126966"/><circle cx="896.0" cy="326.55317083373666" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 03, original +0.02305, reversed -0.02029</title>
+<path d="M911.25 324.5136830806732L911.25 402.5132628008723" stroke="#c0461e" stroke-width="2"/>
+<circle cx="911.25" cy="324.5136830806732" r="4.5" fill="#c0461e"/><circle cx="911.25" cy="402.5132628008723" r="4" fill="#f8f8f4" stroke="#c0461e" stroke-width="2"/></g>
+<g><title>Pair 50, original +0.02534, reversed +0.02708</title>
+<path d="M926.5 320.3834265321493L926.5 317.2564297299832" stroke="#126966" stroke-width="2"/>
+<circle cx="926.5" cy="320.3834265321493" r="4.5" fill="#126966"/><circle cx="926.5" cy="317.2564297299832" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 60, original +0.03737, reversed +0.02795</title>
+<path d="M941.75 298.73380163591355L941.75 315.6971602085978" stroke="#126966" stroke-width="2"/>
+<circle cx="941.75" cy="298.73380163591355" r="4.5" fill="#126966"/><circle cx="941.75" cy="315.6971602085978" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 45, original +0.03965, reversed +0.02729</title>
+<path d="M957.0 294.63327227532864L957.0 316.88322311639786" stroke="#126966" stroke-width="2"/>
+<circle cx="957.0" cy="294.63327227532864" r="4.5" fill="#126966"/><circle cx="957.0" cy="316.88322311639786" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 55, original +0.04458, reversed +0.04803</title>
+<path d="M972.25 285.762609153986L972.25 279.5402830783278" stroke="#126966" stroke-width="2"/>
+<circle cx="972.25" cy="285.762609153986" r="4.5" fill="#126966"/><circle cx="972.25" cy="279.5402830783278" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 39, original +0.04896, reversed +0.06200</title>
+<path d="M987.5 277.86321505811065L987.5 254.39735621586442" stroke="#126966" stroke-width="2"/>
+<circle cx="987.5" cy="277.86321505811065" r="4.5" fill="#126966"/><circle cx="987.5" cy="254.39735621586442" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 00, original +0.04917, reversed +0.04949</title>
+<path d="M1002.75 277.490052100271L1002.75 276.91063788626343" stroke="#126966" stroke-width="2"/>
+<circle cx="1002.75" cy="277.490052100271" r="4.5" fill="#126966"/><circle cx="1002.75" cy="276.91063788626343" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 59, original +0.05298, reversed +0.06032</title>
+<path d="M1018.0 270.6408550813794L1018.0 257.41926085576415" stroke="#126966" stroke-width="2"/>
+<circle cx="1018.0" cy="270.6408550813794" r="4.5" fill="#126966"/><circle cx="1018.0" cy="257.41926085576415" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 07, original +0.05534, reversed +0.04965</title>
+<path d="M1033.25 266.3938453271985L1033.25 276.62194649130106" stroke="#126966" stroke-width="2"/>
+<circle cx="1033.25" cy="266.3938453271985" r="4.5" fill="#126966"/><circle cx="1033.25" cy="276.62194649130106" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 49, original +0.05735, reversed +0.00280</title>
+<path d="M1048.5 262.7750223353505L1048.5 360.95444241911173" stroke="#126966" stroke-width="2"/>
+<circle cx="1048.5" cy="262.7750223353505" r="4.5" fill="#126966"/><circle cx="1048.5" cy="360.95444241911173" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<g><title>Pair 30, original +0.11277, reversed +0.06185</title>
+<path d="M1063.75 163.0088818576187L1063.75 254.66665258537978" stroke="#126966" stroke-width="2"/>
+<circle cx="1063.75" cy="163.0088818576187" r="4.5" fill="#126966"/><circle cx="1063.75" cy="254.66665258537978" r="4" fill="#f8f8f4" stroke="#126966" stroke-width="2"/></g>
+<text x="112" y="186" font-size="22" font-weight="bold" fill="#b13a19">12 of 64 pairs crossed zero</text>
+<text x="112" y="216" font-size="16" >An orange line means the winning edit changed.</text>
+<text x="776" y="487" font-size="16" >Pairs sorted by original score</text>
+<circle cx="47" cy="554" r="6" fill="#126966"/><circle cx="260" cy="554" r="5.5" fill="#f8f8f4" stroke="#126966" stroke-width="2"/>
+<text x="64" y="560" font-size="17" >Original fact order</text>
+<text x="277" y="560" font-size="17" >Reversed fact order</text>
+<text x="592" y="560" font-size="17" >Above zero, left wins. Below zero, right wins.</text>
+<path d="M38 594L1074 594" stroke="#c5d4d3" stroke-width="1"/>
+<text x="38" y="631" font-size="16" >AG-009   /   Qwen2.5-7B-Instruct   /   12 matched questions per pair   /   Exploratory pilot</text>
+</g></svg>
