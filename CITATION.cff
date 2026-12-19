@@ -4,7 +4,7 @@ type: software
 title: "AUTOGNOSIS"
 authors:
   - family-names: Akin
-    given-names: Alec
+    given-names: W. Alec
     orcid: "https://orcid.org/0009-0003-4673-3285"
 repository-code: "https://github.com/rainmana/autognosis"
 url: "https://github.com/rainmana/autognosis"
@@ -13,3 +13,15 @@ keywords:
   - mechanistic interpretability
   - model ablation
   - self-prediction
+references:
+  - type: data
+    title: "autognosis (Revision 02d391c)"
+    authors:
+      - family-names: Akin
+        given-names: W. Alec
+        orcid: "https://orcid.org/0009-0003-4673-3285"
+    year: 2026
+    publisher:
+      name: Hugging Face
+    doi: "10.57967/hf/12593"
+    url: "https://huggingface.co/datasets/rainmana/autognosis/tree/02d391c824901949037fa0873662b2c1d952604d"

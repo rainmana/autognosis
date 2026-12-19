@@ -4,6 +4,12 @@
 
 [Fixed source and results](https://github.com/rainmana/autognosis/tree/7462a7494affea15a52199fcaa23d5db2712a64a/scaling) · [Data revision](https://huggingface.co/datasets/rainmana/autognosis/tree/462f94e128b85789bbf6ba05cb69a4ec53c50389) · [Hashes](SHA256SUMS)
 
+## Cite this dataset
+
+W. Alec Akin (2026). *autognosis (Revision 02d391c)* [Data set]. Hugging Face. [https://doi.org/10.57967/hf/12593](https://doi.org/10.57967/hf/12593)
+
+The [DOI revision](https://huggingface.co/datasets/rainmana/autognosis/tree/02d391c824901949037fa0873662b2c1d952604d) adds the author credit, [ORCID iD](https://orcid.org/0009-0003-4673-3285) and study link to the original data card. The measurements are unchanged. This DOI covers the AG-001 data. The code and subsequent experiments have separate records.
+
 ## Design and findings
 
 Five Qwen2.5 Instruct checkpoints from 0.5B to 14B and a separate Qwen3.5-27B comparison ran in bfloat16 on A100 80 GB GPUs with eager attention, PyTorch 2.8.0 and Transformers 5.5.4. The [runner](../../scaling/scale.py) pins Hub revisions and generates the probes. Seeds were 73, 173 and 273. The recorded code is the released implementation. The jobs ran inline scripts, with no independent timestamped archive of their complete environments.

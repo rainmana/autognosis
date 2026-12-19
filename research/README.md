@@ -11,7 +11,11 @@ Can a language model forecast the consequences of changing its own weights? Can 
 
 ## Attribution
 
-[Alec Akin](https://orcid.org/0009-0003-4673-3285) · [Software citation](../CITATION.cff)
+[W. Alec Akin](https://orcid.org/0009-0003-4673-3285) · [Software citation](../CITATION.cff)
+
+**AG-001 dataset citation**
+
+W. Alec Akin (2026). *autognosis (Revision 02d391c)* [Data set]. Hugging Face. [https://doi.org/10.57967/hf/12593](https://doi.org/10.57967/hf/12593)
 
 When citing an experiment, include its study ID, code commit and exact dataset revision. The ORCID iD identifies the researcher. Each release needs its own reference.
 
