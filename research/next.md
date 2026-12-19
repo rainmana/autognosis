@@ -2,6 +2,10 @@
 
 **No confirmatory run has started.** [AG-003](AG-003/) is a small exploratory interface pilot with a single dose and wording pair. Freeze the exact protocol, code, decision threshold, sample size and data splits before collecting new outcomes.
 
+## December 19 update
+
+[AG-005](AG-005/) failed the prespecified feasibility checks for scaling this categorical interface. See [power planning](power.md) before designing a confirmation. A new positive control and paired ranking test come first. For the separate column experiment in [AG-004](AG-004/), compare the observed 19-versus-19 split with a distribution of random reassignments of the same 38 columns on a new panel. Keep the shared 30 fixed. Also include activity-matched alternatives from outside the original sets. The old proposal follows for context.
+
 ## First comparison
 
 Use a single pinned checkpoint, one forecasting template and a fixed intervention grid. For each edit compare the same model seeing accurate discovery statistics versus a plausible mismatched vector. Keep the no-statistics prompt as a secondary reference. Randomly derange the vector across independently sampled blocks matched on task, depth, edit size, multiplier and formatted token count. Reject identical rounded vectors and report collision rates. Keep the vector intact. Fix the donor mapping and validate token counts before observing outcomes.
