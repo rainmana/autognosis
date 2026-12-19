@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 574" role="img" aria-labelledby="title desc">
+<title id="title">AG-008. Ranking two edits with a three-variable linear predictor</title>
+<desc id="desc">Two independent samples of 320 pairs. Bars show two-sided exact 95 percent intervals. The lower section shows the probability of both runs meeting the threshold at assumed success rates.</desc>
+<rect width="1080" height="574" fill="#f8f8f4"/><g fill="#152f3a" font-family="DejaVu Sans,sans-serif">
+<text x="34" y="48" font-size="26" font-weight="bold">Can three measurements tell us which edit will do better?</text>
+<text x="34" y="80" font-size="17" >One prediction per pair. Both samples need at least 176 correct orderings out of 320.</text>
+<path d="M216.0 134 L216.0 290" stroke="#d7dfe1" stroke-width="1"/>
+<text x="216.0" y="316" font-size="15" text-anchor="middle">30%</text>
+<path d="M340.00000000000006 134 L340.00000000000006 290" stroke="#d7dfe1" stroke-width="1"/>
+<text x="340.00000000000006" y="316" font-size="15" text-anchor="middle">40%</text>
+<path d="M464.0 134 L464.0 290" stroke="#8fa5ad" stroke-width="2"/>
+<text x="464.0" y="316" font-size="15" text-anchor="middle">50%</text>
+<path d="M588.0 134 L588.0 290" stroke="#d7dfe1" stroke-width="1"/>
+<text x="588.0" y="316" font-size="15" text-anchor="middle">60%</text>
+<path d="M712.0 134 L712.0 290" stroke="#d7dfe1" stroke-width="1"/>
+<text x="712.0" y="316" font-size="15" text-anchor="middle">70%</text>
+<path d="M836.0 134 L836.0 290" stroke="#d7dfe1" stroke-width="1"/>
+<text x="836.0" y="316" font-size="15" text-anchor="middle">80%</text>
+<text x="464.0" y="122" font-size="15" text-anchor="middle">Chance</text>
+<text x="588.0" y="122" font-size="15" text-anchor="middle">Design target</text>
+<text x="34" y="172" font-size="18" font-weight="bold">First sample</text>
+<text x="34" y="195" font-size="16" >157 / 320</text>
+<path d="M382.9011691875867 175 L522.0659613713894 175" stroke="#09675e" stroke-width="5"/>
+<path d="M382.9011691875867 165 L382.9011691875867 185" stroke="#09675e" stroke-width="3"/>
+<path d="M522.0659613713894 165 L522.0659613713894 185" stroke="#09675e" stroke-width="3"/>
+<circle cx="452.375" cy="175" r="10" fill="#09675e" stroke="white" stroke-width="2"/>
+<text x="885" y="173" font-size="22" font-weight="bold">49.1%</text>
+<text x="885" y="195" font-size="15" >43.5% – 54.7%</text>
+<text x="34" y="254" font-size="18" font-weight="bold">Replication</text>
+<text x="34" y="277" font-size="16" >146 / 320</text>
+<path d="M340.9209704641241 257 L479.5924361303907 257" stroke="#09675e" stroke-width="5"/>
+<path d="M340.9209704641241 247 L340.9209704641241 267" stroke="#09675e" stroke-width="3"/>
+<path d="M479.5924361303907 247 L479.5924361303907 267" stroke="#09675e" stroke-width="3"/>
+<circle cx="409.75" cy="257" r="10" fill="#09675e" stroke="white" stroke-width="2"/>
+<text x="885" y="255" font-size="22" font-weight="bold">45.6%</text>
+<text x="885" y="277" font-size="15" >40.1% – 51.3%</text>
+<text x="34" y="355" font-size="16" >Points show observed accuracy. Lines show exact two-sided 95% confidence intervals.</text>
+<path d="M34 382 L1046 382" stroke="#bbc9ce" stroke-width="1"/>
+<text x="34" y="418" font-size="20" font-weight="bold">How often would both samples pass?</text>
+<text x="34" y="448" font-size="16" >Assumed accuracy</text>
+<text x="34" y="480" font-size="16" >Chance both pass</text>
+<text x="378" y="448" font-size="16" text-anchor="middle">50%</text>
+<text x="378" y="480" font-size="19" text-anchor="middle" font-weight="bold">0.17%</text>
+<text x="555" y="448" font-size="16" text-anchor="middle">55%</text>
+<text x="555" y="480" font-size="19" text-anchor="middle" font-weight="bold">27.37%</text>
+<text x="732" y="448" font-size="16" text-anchor="middle">60%</text>
+<text x="732" y="480" font-size="19" text-anchor="middle" font-weight="bold">94.01%</text>
+<text x="909" y="448" font-size="16" text-anchor="middle">65%</text>
+<text x="909" y="480" font-size="19" text-anchor="middle" font-weight="bold">99.98%</text>
+<path d="M34 510 L1046 510" stroke="#bbc9ce" stroke-width="1"/>
+<text x="34" y="548" font-size="16" >AG-008   /   Qwen2.5-7B-Instruct   /   Name-to-digit recall   /   The predictor is external to the model.</text>
+</g></svg>

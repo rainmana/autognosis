@@ -4,6 +4,7 @@ Can a language model forecast the consequences of changing its own weights? Can 
 
 | Date | Record | Status | What we learned |
 |---|---|---|---|
+| 2026-12-19 | [AG-008 · Can three measurements predict the winner?](AG-008/) | Prospective test and replication | The fixed linear predictor missed the threshold twice (157 and 146 of 320). Two halves of each question set agreed on the winner about 90% of the time. |
 | 2026-12-19 | [AG-007 · Take the answer away](AG-007/) | Transfer pilot | All 48 scripted forecasts favored lower. None of the 48 edits landed there. Only two pairs crossed a category boundary. |
 | 2026-12-19 | [AG-006 · When the answer is in the question](AG-006/) | Positive control | Two formats passed at 7B. The small model missed every stable number in every format. |
 | 2026-12-19 | [AG-005 · Ready to scale?](AG-005/) | Calibration | The 48-pair pilot missed two feasibility thresholds. A second GPU job reproduced all saved scores. |
@@ -26,7 +27,7 @@ When citing an experiment, include its study ID, code commit and exact dataset r
 
 ## Checking the record
 
-From the repository root, run `python research/verify.py` with Python 3.12. The offline checks validate the checksums of source and result files, rebuild the GPU summary and compare the replay to the earlier CPU observations, rebuild AG-003 through AG-007 scores and figures, and compare the technical repeats. They do not rerun any model. Use the commands in each entry for that. To check an old study after code changes, use the Git revision containing its entry and original sources. Keep the old checksums intact.
+From the repository root, run `python research/verify.py` with Python 3.12. The offline checks validate the checksums of source and result files, rebuild the GPU summary and compare the replay to the earlier CPU observations, rebuild AG-003 through AG-008 scores and figures, and compare the technical repeats. They do not rerun any model. Use the commands in each entry for that. To check an old study after code changes, use the Git revision containing its entry and original sources. Keep the old checksums intact.
 
 ## How we keep the log
 
