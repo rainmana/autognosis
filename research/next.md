@@ -2,7 +2,15 @@
 
 **No confirmatory run has started.** [AG-003](AG-003/) is a small exploratory interface pilot with a single dose and wording pair. Freeze the exact protocol, code, decision threshold, sample size and data splits before collecting new outcomes.
 
-## December 19 update
+## Next after AG-006 and AG-007
+
+The [known-answer control](AG-006/) worked on 7B. The [transfer pilot](AG-007/) failed the categorical readiness rule. Preserve these failures. Do not change the threshold, regroup pairs or expand this pilot to chase significance.
+
+First check whether the measurements contain usable information. Fit a simple predictor of within-pair continuous differences from the three summary differences on development pairs only. Use pairwise subtraction to remove shared question difficulty, fit training-only scaling and a linear model without an intercept, and reserve new pairs for a frozen evaluation. Include a constant tie, single-feature rules and within-pair shuffled inputs. Confirm the ordering on a second disjoint question panel to estimate its repeatability. If the underlying ordering is unstable, increase questions per pair during calibration. If this predictor fails, compare richer discovery-only signals including the change from a temporary edit on separate practice items. A weak baseline cannot prove that no information is present.
+
+Then ask the model directly which of two edits will have the greater effect. Reverse their order, counterbalance answer tokens, allow abstention in a separate arm and record generated text. Check known pairs first. Compare the same evidence in live, scripted and flattened conversations under [OQ-02](open-questions.md). Keep the model, task and budget matched. Test self-specific prediction against another observer. Hold evaluation notices and simulated feedback until replication. Freeze a new protocol and power the paired contrast before confirmation.
+
+## Earlier December 19 update
 
 [AG-005](AG-005/) failed the prespecified feasibility checks for scaling this categorical interface. See [power planning](power.md) before designing a confirmation. A new positive control and paired ranking test come first. For the separate column experiment in [AG-004](AG-004/), compare the observed 19-versus-19 split with a distribution of random reassignments of the same 38 columns on a new panel. Keep the shared 30 fixed. Also include activity-matched alternatives from outside the original sets. The old proposal follows for context.
 

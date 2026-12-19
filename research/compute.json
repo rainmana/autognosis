@@ -54,6 +54,26 @@
       "elapsed_sec": 69.608,
       "rounded_minutes": 2,
       "status": "COMPLETED"
+    },
+    {
+      "study": "AG-006",
+      "run": "known-answer controls",
+      "flavor": "a100-large",
+      "created_utc": "2026-12-19T19:27:28.270Z",
+      "finished_utc": "2026-12-19T19:30:52.258Z",
+      "elapsed_sec": 203.988,
+      "rounded_minutes": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "study": "AG-007",
+      "run": "scripted forecast transfer",
+      "flavor": "a100-large",
+      "created_utc": "2026-12-19T19:33:08.497Z",
+      "finished_utc": "2026-12-19T19:39:20.573Z",
+      "elapsed_sec": 372.076,
+      "rounded_minutes": 7,
+      "status": "COMPLETED"
     }
   ]
 }
