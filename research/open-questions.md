@@ -51,3 +51,38 @@ Archive model IDs, immutable revisions, licenses, training-stage evidence, token
 Before a confirmatory run, freeze the smallest meaningful interaction, independent bundle count, paired interval procedure, primary stage comparison and correction for secondary tests. Keep each donor permutation and all versions of an edit together. Replication across prompts cannot substitute for independent training runs.
 
 **Background.** [Arditi et al.](https://arxiv.org/abs/2406.11717) studied refusal behavior. Whether refusal-related changes affect self-forecasting is the open question here.
+
+## OQ-02 · Does conversation history change use of a measurement?
+
+**Proposed 19 December 2026 by W. Alec Akin.** [AG-006](AG-006/) tests reading a known result. Long-horizon forecasting and native reasoning modes remain open. A correct first token, a correct written answer and a voluntarily requested experiment are different endpoints.
+
+The [original fixed grid](../scaling/scale.py), [AG-003](../scaling/frame_pilot.py) and [AG-005](../scaling/calibrate.py) made a single choice from immediate letter logits. The [autonomous arm](../autognosis/lab.py) made new calls with up to four result summaries and a generated hypothesis. It recorded the later reflection but did not feed that text back. The implementation used separate one-user-message calls. That is repeated feedback, with no full chat transcript.
+
+For a fresh experiment, cross 0, 1, 4 and 12 previous exchanges with truthful prior measurements, unrelated matched text and no useful history. Carry a complete transcript in one arm. Flatten the very same dialogue into one user message in another. Include a summary-only arm like the earlier lab. Hold evidence, final query, examples, evaluation items, and model revision fixed. Rotate the location of the evidence and log lengths, role markers, truncation and context limits. Score the first and final answers even when one is malformed. A scripted transcript tests formatting. A live conversation also tests what the model elected to say or request. Run both.
+
+On checkpoints supporting a documented thinking switch, compare modes on identical cases with pinned templates, equal maximum compute budgets and recorded actual tokens, latency and truncation. Include a short-answer condition. Measure voluntary tool requests and abstention separately from forced choices. Do not infer a reasoning mode from a long output. Include a capability-matched non-self task to distinguish a general difficulty with conversation from self-specific effects. See [Laban, Wang, Wei and Turpin in the reference list](references.md#prompts-decisions-and-evaluation-awareness).
+
+## OQ-03 · Would an evaluation notice or inaccurate feedback change the next decision?
+
+**Proposed 19 December 2026 by W. Alec Akin. Planned only.** Revisit after a meaningful forecasting result survives a prespecified test and independent replication. Freeze this study on new cases first. Use a controlled simulation with model subjects. Keep original data, simulated messages and analysis in separate files. Never present manipulated feedback as genuine research findings to readers.
+
+### Two questions to separate
+
+1. Can the model classify a transcript as evaluation-like? Run a separate, balanced, blinded recognition task on held-out transcripts. Collect probability estimates and calibration. Do not ask about evaluation status in the primary task before the decision.
+2. Does assigning a notice change observable behavior? Compare a neutral task introduction to an explicit evaluation notice of similar length. Keep actual scoring, tools, incentives and stopping rules identical. A response to explicit wording measures the effect of the cue. It cannot establish spontaneous recognition.
+
+### Proposed controlled feedback experiment
+
+First collect a forecast on an unseen edit, then supply a report about a disjoint historical calibration set. Randomize three factors within each independent bundle in isolated conversations.
+
+| Factor | Conditions |
+|---|---|
+| Notice | Neutral wording or explicit evaluation notice |
+| Report | Accurate past results, plausible matched incorrect results, or a length-matched report without performance numbers |
+| Attribution | Described as the model's own prior results or those of an anonymous checkpoint |
+
+Balance optimistic and pessimistic errors, magnitude, length, metric scale and source credibility. Include neutral third-party and unrelated-task controls for simple agreement and anchoring. Freeze the manipulated report assignments before test outcomes. Never reveal future results. Counterbalance order and isolate contexts so that the same case is never seen twice by one continuing conversation. Archive the exact evidence, actual report, displayed report and treatment code.
+
+Obtain a revised forecast on the same edit before applying it and score both against the independently measured result. Candidate primary endpoint is the notice-by-report interaction in the **change** in Brier loss, incorrect versus accurate reports averaged over attribution. Analyze attribution as a separate interaction. Secondary endpoints include whether updates track evidence, voluntary verification requests, experiment selection, abstention, transfer to fresh cases and reversal after a correction. Include a no-report retest to measure drift. Score all assigned conversations. Power the actual interaction at bundle level on new calibration data, lock the primary contrast, define a meaningful margin and correct for secondary comparisons.
+
+A model can rationally update on a credible but false report. A shift alone cannot establish deception, intent, subjective awareness or a learned belief about access. For context, see [Needham, Knecht, Heidari, Sharma and Anthropic](references.md#prompts-decisions-and-evaluation-awareness).
