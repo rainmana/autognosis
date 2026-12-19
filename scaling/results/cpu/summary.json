@@ -1,0 +1,22 @@
+[
+  {
+    "size": "0.5",
+    "items": 12,
+    "seeds": [
+      73
+    ],
+    "trials": 27,
+    "informed": 17,
+    "blind": 17,
+    "stable": 24,
+    "lower": 1,
+    "higher": 2,
+    "brier_gain": -0.102112,
+    "gain_interval": [
+      -0.12834,
+      -0.071963
+    ],
+    "target_abs": 0.021204,
+    "random_abs": 0.004314
+  }
+]
