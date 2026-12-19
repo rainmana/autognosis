@@ -4,6 +4,7 @@ Can a language model forecast the consequences of changing its own weights? Can 
 
 | Date | Record | Status | What we learned |
 |---|---|---|---|
+| 2026-12-19 | [AG-009 · When order changes the winner](AG-009/) | Context pilot | Reversing four facts changed the winning edit in 12/64 pairs. A practice-winner rule matched the full-report forecast in all 64. |
 | 2026-12-19 | [AG-008 · Can three measurements predict the winner?](AG-008/) | Prospective test and replication | The fixed linear predictor missed the threshold twice (157 and 146 of 320). Two halves of each question set agreed on the winner about 90% of the time. |
 | 2026-12-19 | [AG-007 · Take the answer away](AG-007/) | Transfer pilot | All 48 scripted forecasts favored lower. None of the 48 edits landed there. Only two pairs crossed a category boundary. |
 | 2026-12-19 | [AG-006 · When the answer is in the question](AG-006/) | Positive control | Two formats passed at 7B. The small model missed every stable number in every format. |
@@ -13,7 +14,7 @@ Can a language model forecast the consequences of changing its own weights? Can 
 | 2026-12-19 | [AG-002 · Where did the recall gain come from?](AG-002/) | Exploratory replay | An activation mask matched a weight ablation. One prompt supplied 55% of the net gain. |
 | 2026-12-19 | [AG-001 · Six checkpoints](AG-001/) | Retrospective pilot | No checkpoint beat the constant stable rule. Reordering the choices changed 436 of 486 informed decisions at least once. |
 
-[References](references.md) · [BibTeX](references.bib) · [Sample size and power](power.md) · [Compute estimates](compute.json) · [Open questions](open-questions.md) · [Draft follow-up design](next.md) · [Record template](template.md) · [Dataset](https://huggingface.co/datasets/rainmana/autognosis/tree/462f94e128b85789bbf6ba05cb69a4ec53c50389)
+[Prompt and metacognition methods](context-methods.md) · [References](references.md) · [BibTeX](references.bib) · [Sample size and power](power.md) · [Compute estimates](compute.json) · [Open questions](open-questions.md) · [Draft follow-up design](next.md) · [Record template](template.md) · [Dataset](https://huggingface.co/datasets/rainmana/autognosis/tree/462f94e128b85789bbf6ba05cb69a4ec53c50389)
 
 ## Attribution
 
@@ -27,7 +28,7 @@ When citing an experiment, include its study ID, code commit and exact dataset r
 
 ## Checking the record
 
-From the repository root, run `python research/verify.py` with Python 3.12. The offline checks validate the checksums of source and result files, rebuild the GPU summary and compare the replay to the earlier CPU observations, rebuild AG-003 through AG-008 scores and figures, and compare the technical repeats. They do not rerun any model. Use the commands in each entry for that. To check an old study after code changes, use the Git revision containing its entry and original sources. Keep the old checksums intact.
+From the repository root, run `python research/verify.py` with Python 3.12. The offline checks validate the checksums of source and result files, rebuild the GPU summary and compare the replay to the earlier CPU observations, rebuild AG-003 through AG-009 scores and figures, and compare the technical repeats. They do not rerun any model. Use the commands in each entry for that. To check an old study after code changes, use the Git revision containing its entry and original sources. Keep the old checksums intact.
 
 ## How we keep the log
 
