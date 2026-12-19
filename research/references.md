@@ -35,3 +35,9 @@ Dates below are first arXiv deposit years. We cite the arXiv records to identify
 - [PyTorch](https://pytorch.org/), [Transformers](https://github.com/huggingface/transformers) and [NNsight](https://github.com/ndif-team/nnsight) are versioned in the study files. [nnterp](https://github.com/ndif-team/nnterp), [pyvene](https://github.com/stanfordnlp/pyvene), [Baukit](https://github.com/davidbau/baukit), [SAELens](https://github.com/decoderesearch/SAELens) and [Neuronpedia](https://docs.neuronpedia.org/) were considered as future instrumentation.
 - [Paired power analysis](power.md) includes its statistical reference. The [research checklist](https://neurips.cc/public/guides/PaperChecklist) informed the log template.
 - Akin, W. Alec (2026). [autognosis, revision 02d391c](https://doi.org/10.57967/hf/12593). Hugging Face dataset, AG-001. Later studies are versioned separately in the GitHub log.
+
+## Statistical design and reporting
+
+- [SciPy binomtest](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.binomtest.html). Independent numerical check of the exact binomial test and confidence interval in AG-008. The primary scoring code uses Python's standard library. Planning examples use [SciPy's binomial distribution](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.binom.html).
+- [American Statistical Association statement on statistical significance and p-values](https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf) (2016). Background on distinguishing statistical evidence, effect magnitude and practical importance.
+- [NeurIPS checklist, sections 7 and 8](https://neurips.cc/public/guides/PaperChecklist). Reporting guidance for uncertainty, assumptions, sources of variability and compute.
