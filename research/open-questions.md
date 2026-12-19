@@ -2,7 +2,7 @@
 
 ## OQ-01 · Does post-training change how models use evidence about themselves?
 
-**Proposed 19 December 2026 by [W. Alec Akin](https://orcid.org/0009-0003-4673-3285).** This is an untested hypothesis. No checkpoints have been evaluated for this question. It is separate from the [recorded studies](README.md) and has no preregistration or scheduled compute.
+**Proposed 19 December 2026 by [W. Alec Akin](https://orcid.org/0009-0003-4673-3285).** [AG-003](AG-003/) pilots one wording contrast on the instruction-tuned 0.5B checkpoint. The post-training hypothesis remains untested. There is no registered stage comparison.
 
 A model may have learned to say “I cannot inspect my weights” in ordinary chat. What happens when an instrument actually supplies measurements? The model might repeat a disclaimer, decline to use the instrument, make worse forecasts specifically when told the subject is itself, or use the measurements just as well as it does for another subject. These outcomes can come apart.
 

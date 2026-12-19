@@ -1,6 +1,6 @@
 # Draft · Can a checkpoint use measurements specific to this edit?
 
-**Design discussion only. No confirmatory run has started.** Freeze the exact protocol, code, decision threshold, sample size and data splits before collecting new outcomes.
+**No confirmatory run has started.** [AG-003](AG-003/) is a small exploratory interface pilot with a single dose and wording pair. Freeze the exact protocol, code, decision threshold, sample size and data splits before collecting new outcomes.
 
 ## First comparison
 

@@ -154,8 +154,74 @@ def verify_replay():
     )
 
 
+def verify_frames():
+    folder = LOG / "AG-003"
+    output = subprocess.check_output([sys.executable, LOG / "score_frames.py", folder])
+    require(output == (folder / "scores.json").read_bytes(), "AG-003 scores changed")
+    scores = json.loads(output)
+    plan = json.loads((folder / "forecasts.json").read_text())
+    require(
+        hashlib.sha256((ROOT / "scaling/frame_pilot.py").read_bytes()).hexdigest()
+        == plan["meta"]["runner"],
+        "Runner mismatch",
+    )
+    require(
+        plan["meta"]["files"]
+        == json.loads((LOG / "AG-002/replay.json").read_text())["local_hashes"],
+        "Checkpoint mismatch",
+    )
+    # Independent check via the Brier difference identity for a two-way swap.
+    for pair in scores["pairs"]:
+        a, b = [scores["blocks"][i] for i in pair["ids"]]
+        for frame in ("self", "anonymous"):
+            p, q = a[frame]["true"]["p"], b[frame]["true"]["p"]
+            require(
+                a[frame]["swapped"]["p"] == q and b[frame]["swapped"]["p"] == p, "Swap"
+            )
+            i, j = [["lower", "stable", "higher"].index(r["actual"]) for r in (a, b)]
+            require(
+                math.isclose(p[i] - q[i] + q[j] - p[j], pair[frame], abs_tol=1e-12),
+                "Gain identity",
+            )
+    crossed = json.loads((folder / "crossed.json").read_text())
+    require(
+        crossed["forecasts_sha256"]
+        == hashlib.sha256((folder / "forecasts.json").read_bytes()).hexdigest(),
+        "Crossed forecast inputs",
+    )
+    require(
+        crossed["runner"]
+        == hashlib.sha256((ROOT / "scaling/cross_replay.py").read_bytes()).hexdigest(),
+        "Crossed runner",
+    )
+    require(
+        len(crossed["results"]) == 24
+        and {(r["questions"], r["edit"]) for r in crossed["results"]}
+        == {(i, j) for i in range(12) for j in (i, i ^ 1)},
+        "Crossed coverage",
+    )
+    for r in crossed["results"]:
+        require(
+            len(r["items"]) == len(r["hits"]) == 12
+            and mean(r["items"]) == r["mean_delta"],
+            "Crossed mean",
+        )
+        if r["questions"] == r["edit"]:
+            require(
+                r["items"] == scores["blocks"][r["edit"]]["selected"]["items"],
+                "Original measurement changed",
+            )
+    require(
+        subprocess.check_output([sys.executable, LOG / "frame_figure.py"])
+        == (folder / "edits.svg").read_bytes(),
+        "Chart changed",
+    )
+    print("AG-003: verified forecasts, controls, pairwise gains and summary.")
+
+
 if __name__ == "__main__":
-    for study in ("AG-001", "AG-002"):
+    for study in ("AG-001", "AG-002", "AG-003"):
         check_files(LOG / study)
     verify_grid()
     verify_replay()
+    verify_frames()

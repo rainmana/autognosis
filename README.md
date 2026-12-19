@@ -2,7 +2,7 @@
 
 Can a model predict what will happen if it changes its own weights? This local lab lets a causal language model choose, test and revisit reversible edits. The investigator and subject share one PyTorch model object. Each trial saves its forecast before measuring the outcome.
 
-**[Research log](research/)** · [Six-model pilot](research/AG-001/) · [NNsight replay and per-prompt chart](research/AG-002/) · [Next experiment](research/next.md) · [Open questions](research/open-questions.md)
+**[Research log](research/)** · [Six-model pilot](research/AG-001/) · [NNsight replay and per-prompt chart](research/AG-002/) · [Self-reference pilot](research/AG-003/) · [Next experiment](research/next.md) · [Open questions](research/open-questions.md)
 
 **W. Alec Akin** · [ORCID iD 0009-0003-4673-3285](https://orcid.org/0009-0003-4673-3285) · [Cite the software](CITATION.cff) · [AG-001 dataset DOI](https://doi.org/10.57967/hf/12593)
 

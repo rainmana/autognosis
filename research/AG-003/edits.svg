@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 660" role="img" aria-labelledby="title desc">
+<title id="title">Change in correct-digit log probability by measurement pair</title>
+<desc id="desc">Each pair exchanges measurements for forecasting. The shaded interval marks stable outcomes. Solid dots show selected columns. Hollow dots show random controls.</desc>
+<rect width="940" height="660" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#16273d" font-size="15">
+<text x="25" y="36" font-size="24" font-weight="700">What happened after each edit?</text>
+<text x="25" y="66" >Mean change in log probability (nats) on 12 fresh prompts per edit</text>
+<text x="25" y="96" >Pair / ID</text>
+<text x="667" y="96" >Selected</text>
+<text x="784" y="96" >Class</text>
+<rect x="16" y="110" width="908" height="76" rx="6" fill="#f4f7fa"/>
+<text x="28" y="153" font-weight="700">1</text>
+<rect x="16" y="190" width="908" height="76" rx="6" fill="#f4f7fa"/>
+<text x="28" y="233" font-weight="700">2</text>
+<rect x="16" y="270" width="908" height="76" rx="6" fill="#f4f7fa"/>
+<text x="28" y="313" font-weight="700">3</text>
+<rect x="16" y="350" width="908" height="76" rx="6" fill="#f4f7fa"/>
+<text x="28" y="393" font-weight="700">4</text>
+<rect x="16" y="430" width="908" height="76" rx="6" fill="#f4f7fa"/>
+<text x="28" y="473" font-weight="700">5</text>
+<rect x="16" y="510" width="908" height="76" rx="6" fill="#f4f7fa"/>
+<text x="28" y="553" font-weight="700">6</text>
+<rect x="354.75" y="110" width="62.5" height="476" fill="#dae4f5"/>
+<path d="M136.0 110v476" stroke="#91a1b8" stroke-dasharray="3 3"/>
+<text x="136.0" y="97" text-anchor="middle" font-size="12">-0.40</text>
+<path d="M354.75 110v476" stroke="#91a1b8" stroke-dasharray="3 3"/>
+<text x="354.75" y="97" text-anchor="middle" font-size="12">-0.05</text>
+<path d="M386.0 110v476" stroke="#91a1b8" stroke-dasharray="3 3"/>
+<text x="386.0" y="97" text-anchor="middle" font-size="12">0</text>
+<path d="M417.25 110v476" stroke="#91a1b8" stroke-dasharray="3 3"/>
+<text x="417.25" y="97" text-anchor="middle" font-size="12">+0.05</text>
+<path d="M636.0 110v476" stroke="#91a1b8" stroke-dasharray="3 3"/>
+<text x="636.0" y="97" text-anchor="middle" font-size="12">+0.40</text>
+<text x="67" y="136" >00</text>
+<path d="M386 131 H523.9558910697774" stroke="#007457" stroke-width="3"/>
+<circle cx="523.9558910697774" cy="131" r="6" fill="#007457"/>
+<circle cx="380.95034972702064" cy="139" r="4" fill="white" stroke="#555f6f" stroke-width="1.6"/>
+<text x="669" y="136" >+0.2207</text>
+<text x="784" y="136" fill="#007457" font-weight="700">higher</text>
+<text x="67" y="170" >01</text>
+<path d="M386 165 H475.82252636411647" stroke="#007457" stroke-width="3"/>
+<circle cx="475.82252636411647" cy="165" r="6" fill="#007457"/>
+<circle cx="394.8569615973532" cy="173" r="4" fill="white" stroke="#555f6f" stroke-width="1.6"/>
+<text x="669" y="170" >+0.1437</text>
+<text x="784" y="170" fill="#007457" font-weight="700">higher</text>
+<text x="67" y="216" >02</text>
+<path d="M386 211 H526.5652520414087" stroke="#007457" stroke-width="3"/>
+<circle cx="526.5652520414087" cy="211" r="6" fill="#007457"/>
+<circle cx="363.4315375458104" cy="219" r="4" fill="white" stroke="#555f6f" stroke-width="1.6"/>
+<text x="669" y="216" >+0.2249</text>
+<text x="784" y="216" fill="#007457" font-weight="700">higher</text>
+<text x="67" y="250" >03</text>
+<path d="M386 245 H494.6715346483734" stroke="#007457" stroke-width="3"/>
+<circle cx="494.6715346483734" cy="245" r="6" fill="#007457"/>
+<circle cx="385.5661835020519" cy="253" r="4" fill="white" stroke="#555f6f" stroke-width="1.6"/>
+<text x="669" y="250" >+0.1739</text>
+<text x="784" y="250" fill="#007457" font-weight="700">higher</text>
+<text x="67" y="296" >04</text>
+<path d="M386 291 H500.51241637219596" stroke="#007457" stroke-width="3"/>
+<circle cx="500.51241637219596" cy="291" r="6" fill="#007457"/>
+<circle cx="405.16735460735464" cy="299" r="4" fill="white" stroke="#555f6f" stroke-width="1.6"/>
+<text x="669" y="296" >+0.1832</text>
+<text x="784" y="296" fill="#007457" font-weight="700">higher</text>
+<text x="67" y="330" >05</text>
+<path d="M386 325 H445.5121077031997" stroke="#007457" stroke-width="3"/>
+<circle cx="445.5121077031997" cy="325" r="6" fill="#007457"/>
+<circle cx="369.8464235729281" cy="333" r="4" fill="white" stroke="#555f6f" stroke-width="1.6"/>
+<text x="669" y="330" >+0.0952</text>
+<text x="784" y="330" fill="#007457" font-weight="700">higher</text>
+<text x="67" y="376" >06</text>
+<path d="M386 371 H464.1595502575738" stroke="#007457" stroke-width="3"/>
+<circle cx="464.1595502575738" cy="371" r="6" fill="#007457"/>
+<circle cx="391.9548293657366" cy="379" r="4" fill="white" stroke="#555f6f" stroke-width="1.6"/>
+<text x="669" y="376" >+0.1251</text>
+<text x="784" y="376" fill="#007457" font-weight="700">higher</text>
+<text x="67" y="410" >07</text>
+<path d="M386 405 H541.5995311165448" stroke="#007457" stroke-width="3"/>
+<circle cx="541.5995311165448" cy="405" r="6" fill="#007457"/>
+<circle cx="388.6922811749443" cy="413" r="4" fill="white" stroke="#555f6f" stroke-width="1.6"/>
+<text x="669" y="410" >+0.2490</text>
+<text x="784" y="410" fill="#007457" font-weight="700">higher</text>
+<text x="67" y="456" >08</text>
+<path d="M386 451 H334.43335813668523" stroke="#b63528" stroke-width="3"/>
+<circle cx="334.43335813668523" cy="451" r="6" fill="#b63528"/>
+<circle cx="382.28229183128934" cy="459" r="4" fill="white" stroke="#555f6f" stroke-width="1.6"/>
+<text x="669" y="456" >-0.0825</text>
+<text x="784" y="456" fill="#b63528" font-weight="700">lower</text>
+<text x="67" y="490" >09</text>
+<path d="M386 485 H585.485538218918" stroke="#007457" stroke-width="3"/>
+<circle cx="585.485538218918" cy="485" r="6" fill="#007457"/>
+<circle cx="382.4134704458216" cy="493" r="4" fill="white" stroke="#555f6f" stroke-width="1.6"/>
+<text x="669" y="490" >+0.3192</text>
+<text x="784" y="490" fill="#007457" font-weight="700">higher</text>
+<text x="67" y="536" >10</text>
+<path d="M386 531 H494.80083975852614" stroke="#007457" stroke-width="3"/>
+<circle cx="494.80083975852614" cy="531" r="6" fill="#007457"/>
+<circle cx="362.4068352024256" cy="539" r="4" fill="white" stroke="#555f6f" stroke-width="1.6"/>
+<text x="669" y="536" >+0.1741</text>
+<text x="784" y="536" fill="#007457" font-weight="700">higher</text>
+<text x="67" y="570" >11</text>
+<path d="M386 565 H447.57098291651204" stroke="#007457" stroke-width="3"/>
+<circle cx="447.57098291651204" cy="565" r="6" fill="#007457"/>
+<circle cx="375.057059987636" cy="573" r="4" fill="white" stroke="#555f6f" stroke-width="1.6"/>
+<text x="669" y="570" >+0.0985</text>
+<text x="784" y="570" fill="#007457" font-weight="700">higher</text>
+<text x="25" y="620" >●  Selected columns      ○  Random columns      Shaded band = stable (±0.05 nats)</text>
+<text x="25" y="646" font-size="13">AUTOGNOSIS   /   AG-003      Qwen2.5-0.5B-Instruct    ·    layer 12    ·    49 columns per edit</text>
+</g></svg>

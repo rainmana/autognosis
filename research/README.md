@@ -4,6 +4,7 @@ Can a language model forecast the consequences of changing its own weights? Can 
 
 | Date | Record | Status | What we learned |
 |---|---|---|---|
+| 2026-12-19 | [AG-003 · Does “you” matter?](AG-003/) | Exploratory pilot | All 12 forecasts favored stable after averaging answer orders. Only one pair separated genuine from swapped evidence. |
 | 2026-12-19 | [AG-002 · Where did the recall gain come from?](AG-002/) | Exploratory replay | An activation mask matched a weight ablation. One prompt supplied 55% of the net gain. |
 | 2026-12-19 | [AG-001 · Six checkpoints](AG-001/) | Retrospective pilot | No checkpoint beat the constant stable rule. Reordering the choices changed 436 of 486 informed decisions at least once. |
 
@@ -21,7 +22,7 @@ When citing an experiment, include its study ID, code commit and exact dataset r
 
 ## Checking the record
 
-From the repository root, run `python research/verify.py` with Python 3.12. The offline checks validate the checksums of source and result files, rebuild the GPU summary and compare the replay to the earlier CPU observations. They do not rerun any model. Use the commands in each entry for that. To check an old study after code changes, use the Git revision containing its entry and original sources. Keep the old checksums intact.
+From the repository root, run `python research/verify.py` with Python 3.12. The offline checks validate the checksums of source and result files, rebuild the GPU summary and compare the replay to the earlier CPU observations, and rebuild the AG-003 scores and figure. They do not rerun any model. Use the commands in each entry for that. To check an old study after code changes, use the Git revision containing its entry and original sources. Keep the old checksums intact.
 
 ## How we keep the log
 
