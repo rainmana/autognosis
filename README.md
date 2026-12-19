@@ -1,8 +1,25 @@
-# AUTOGNOSIS 0.1.0
+# AUTOGNOSIS
 
-See the [controlled scaling experiment](scaling/README.md) for the six-checkpoint design, controls and standalone runner.
+Can a model predict what will happen if it changes its own weights? This local lab lets a causal language model choose, test and revisit reversible edits. The investigator and subject share one PyTorch model object. Each trial saves its forecast before measuring the outcome.
 
-Can a model predict what will happen if it changes its own weights? This local lab lets a dense causal language model choose, test and revisit edits to itself. The investigator and subject share one PyTorch model object. Each trial saves its forecast before measuring the outcome.
+## Six checkpoints, 486 controlled interventions, 30 autonomous rounds
+
+No checkpoint beat the always-stable rule in the original controlled run. The 27B model correctly forecast every edit it chose for itself, but scored 9/81 on the fixed grid. It repeatedly chose the same task, layer and multiplier. Its five self-selected edits all stayed within the stable band.
+
+| Checkpoint | With measurements | Without | Always stable | Brier gain | Autonomous hits out of 5 |
+|---|---:|---:|---:|---:|---:|
+| Qwen2.5 0.5B | 43 | 46 | 66 | -0.077 | 2 |
+| Qwen2.5 1.5B | 27 | 27 | 56 | -0.027 | 2 |
+| Qwen2.5 3B | 33 | 39 | 70 | -0.088 | 0 |
+| Qwen2.5 7B | 31 | 39 | 61 | -0.174 | 3 |
+| Qwen2.5 14B | 38 | 38 | 59 | -0.135 | 3 |
+| Qwen3.5 27B | 9 | 4 | 79 | +0.125 | 5 |
+
+[Results and interpretation](scaling/results/gpu/README.md) · [Protocol and reproduction](scaling/README.md) · [Raw trials](scaling/results/gpu/trials.jsonl)
+
+The first three forecast columns are counts out of 81. Brier gain measures how much the internal summaries helped probability forecasts over the blind prompt. The 27B model comes from another family. The scores provide no clear size threshold for self-prediction.
+
+## Interactive lab
 
 **Start with the included reports.** Open `examples/first-light/index.html` in a browser. Select round 03, sort by largest change and compare the model's prediction with the observed effect. Select a bar to inspect the measurements for that layer. The raw prompts and scores are in the same directory. The HTML works offline.
 
@@ -112,7 +129,7 @@ Each call counts against the process budget. Factors include 1 for a sham. Edits
 ## Hardware and tests
 
 - Auto picks CUDA, then Apple MPS, then CPU. CPU uses float32. CUDA selects bfloat16 when available. MPS uses float16. Use `--device cpu --dtype float32` as the reference and `--batch 2` to reduce working memory. If CUDA is missing, check the installed PyTorch build and driver.
-- Use `--model /path/to/folder` for a local, unquantized dense Qwen2/2.5, Qwen3, Llama or Mistral Transformers checkpoint with Safetensors, config.json and tokenizer.json. Only Qwen2.5-0.5B-Instruct and a tiny synthetic Qwen2 were exercised here. Letter and digit responses must tokenize individually. GGUF, MoE and Qwen3.5 hybrid models need different instrumentation.
+- Use `--model /path/to/folder` for a local, unquantized dense Qwen2/2.5, Qwen3, Llama or Mistral Transformers checkpoint with Safetensors, config.json and tokenizer.json. The interactive CLI was tested with Qwen2.5-0.5B-Instruct and a tiny synthetic Qwen2. The separate scaling runner tested six checkpoints, including Qwen3.5-27B. Letter and digit responses must tokenize individually. Use the scaling environment for the hybrid 27B checkpoint. The CLI does not support GGUF or MoE.
 - This version uses Python, PyTorch and local JSON. It has no HelixDB dependency, trained sensory adapter, persistent base-model rewrite, or Rust interface.
 - The notebook contains raw prompts, results, and generated text. Inspect it before sharing. Each run accepts at most 24 rounds and each edit at most 128 columns. Large model loading, autoregressive notes and Wander can take time. Ctrl-C stops the process. Completed rounds and the latest saved plan survive.
 - Reference environment used Python 3.12, PyTorch 2.8.0 CPU, Transformers 4.57.6 and MCP 1.29.0. Run tests without model downloads using `python -m unittest discover -s tests -v`. The suite builds a tiny random Qwen2 with a local tokenizer. The adoption and veto test uses synthetic scores to exercise both branches.

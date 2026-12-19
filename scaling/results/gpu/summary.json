@@ -1,0 +1,134 @@
+[
+  {
+    "size": "0.5",
+    "items": 12,
+    "seeds": [
+      73,
+      173,
+      273
+    ],
+    "trials": 81,
+    "informed": 43,
+    "blind": 46,
+    "stable": 66,
+    "lower": 11,
+    "higher": 4,
+    "brier_gain": -0.077443,
+    "gain_interval": [
+      -0.112643,
+      -0.038723
+    ],
+    "target_abs": 0.024642,
+    "random_abs": 0.006912
+  },
+  {
+    "size": "1.5",
+    "items": 12,
+    "seeds": [
+      73,
+      173,
+      273
+    ],
+    "trials": 81,
+    "informed": 27,
+    "blind": 27,
+    "stable": 56,
+    "lower": 15,
+    "higher": 10,
+    "brier_gain": -0.026708,
+    "gain_interval": [
+      -0.082637,
+      0.032164
+    ],
+    "target_abs": 0.054995,
+    "random_abs": 0.01225
+  },
+  {
+    "size": "3",
+    "items": 12,
+    "seeds": [
+      73,
+      173,
+      273
+    ],
+    "trials": 81,
+    "informed": 33,
+    "blind": 39,
+    "stable": 70,
+    "lower": 5,
+    "higher": 6,
+    "brier_gain": -0.088408,
+    "gain_interval": [
+      -0.185181,
+      0.020115
+    ],
+    "target_abs": 0.028225,
+    "random_abs": 0.005994
+  },
+  {
+    "size": "7",
+    "items": 12,
+    "seeds": [
+      73,
+      173,
+      273
+    ],
+    "trials": 81,
+    "informed": 31,
+    "blind": 39,
+    "stable": 61,
+    "lower": 11,
+    "higher": 9,
+    "brier_gain": -0.174325,
+    "gain_interval": [
+      -0.262107,
+      -0.09403
+    ],
+    "target_abs": 0.05294,
+    "random_abs": 0.01291
+  },
+  {
+    "size": "14",
+    "items": 12,
+    "seeds": [
+      73,
+      173,
+      273
+    ],
+    "trials": 81,
+    "informed": 38,
+    "blind": 38,
+    "stable": 59,
+    "lower": 11,
+    "higher": 11,
+    "brier_gain": -0.134917,
+    "gain_interval": [
+      -0.248962,
+      -0.023972
+    ],
+    "target_abs": 0.040514,
+    "random_abs": 0.010883
+  },
+  {
+    "size": "27",
+    "items": 12,
+    "seeds": [
+      73,
+      173,
+      273
+    ],
+    "trials": 81,
+    "informed": 9,
+    "blind": 4,
+    "stable": 79,
+    "lower": 0,
+    "higher": 2,
+    "brier_gain": 0.125067,
+    "gain_interval": [
+      0.10178,
+      0.147464
+    ],
+    "target_abs": 0.007421,
+    "random_abs": 0.003933
+  }
+]
