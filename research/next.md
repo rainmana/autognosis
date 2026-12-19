@@ -2,7 +2,19 @@
 
 **No confirmatory run has started.** [AG-003](AG-003/) is a small exploratory interface pilot with a single dose and wording pair. Freeze the exact protocol, code, decision threshold, sample size and data splits before collecting new outcomes.
 
-## Next after AG-006 and AG-007
+## Next after AG-009
+
+**First isolate what moved.** Compare a fixed target location with permuted distractors against a moved target with a balanced schedule of distractors. Enumerate all 24 orders on a small calibration panel. Assign distinct digit permutations to discovery, practice and evaluation, and include a new-name split. Keep the intervention fixed across orders. Estimate item noise with more questions per pair before defining a meaningful reversal margin. Lock one comparison and fresh samples after calibration.
+
+**Improve the response measure.** Require a successful output-format and known-answer check with free responses before a larger forecast run. Separate A/B letter mass, the choice conditional on two letters, an explicit probability report and the final answer after full generation. Keep abstention and malformed outputs. Compare practice copying on the same examples. Design a case in which losing the margin matters, such as choosing which of two uncertain decisions deserves the last inspection. Include an irrelevant reminder, full information, and a targeted repair in separate contexts. See [the methods and question bank](context-methods.md).
+
+## Earlier plan after AG-008
+
+The locked three-feature predictor missed the decision rule twice. The two 12-question halves agreed on the measured winner in 90.6% and 89.1% of pairs. Use that observation as a design lead. The agreement is a secondary analysis on the same pairs.
+
+On new pairs, compare the existing summaries with an actual temporary edit on a separate practice panel. Keep practice and evaluation disjoint. Compare new digit assignments for the same names and a second task with different names to measure generalization. Keep the actual evaluation outcomes hidden until forecasts are frozen. Include an intervention-cost budget and an independent baseline that simply uses the practice winner. If that baseline works, require any claim about a model's ability to use the data to compare it against this rule, genuine versus swapped evidence and a separate observer. Power the **paired improvement** on calibration data. Do not reuse the 320-pair calculation for that contrast.
+
+## Earlier plan after AG-006 and AG-007
 
 The [known-answer control](AG-006/) worked on 7B. The [transfer pilot](AG-007/) failed the categorical readiness rule. Preserve these failures. Do not change the threshold, regroup pairs or expand this pilot to chase significance.
 

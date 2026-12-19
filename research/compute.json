@@ -74,6 +74,46 @@
       "elapsed_sec": 372.076,
       "rounded_minutes": 7,
       "status": "COMPLETED"
+    },
+    {
+      "study": "AG-008",
+      "run": "first sample 80107",
+      "flavor": "a100-large",
+      "created_utc": "2026-12-19T20:04:35.055Z",
+      "finished_utc": "2026-12-19T20:14:11.984Z",
+      "elapsed_sec": 576.929,
+      "rounded_minutes": 10,
+      "status": "COMPLETED"
+    },
+    {
+      "study": "AG-008",
+      "run": "replication 80207",
+      "flavor": "a100-large",
+      "created_utc": "2026-12-19T20:04:52.436Z",
+      "finished_utc": "2026-12-19T20:14:08.967Z",
+      "elapsed_sec": 556.531,
+      "rounded_minutes": 10,
+      "status": "COMPLETED"
+    },
+    {
+      "study": "AG-009",
+      "run": "position and practice reports",
+      "flavor": "a100-large",
+      "created_utc": "2026-12-19T20:49:03.152Z",
+      "finished_utc": "2026-12-19T20:54:57.930Z",
+      "elapsed_sec": 354.778,
+      "rounded_minutes": 6,
+      "status": "COMPLETED"
+    },
+    {
+      "study": "AG-009",
+      "run": "greedy prefix replay",
+      "flavor": "a100-large",
+      "created_utc": "2026-12-19T20:56:58.288Z",
+      "finished_utc": "2026-12-19T21:01:11.646Z",
+      "elapsed_sec": 253.358,
+      "rounded_minutes": 5,
+      "status": "COMPLETED"
     }
   ]
 }

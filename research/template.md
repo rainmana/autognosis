@@ -12,6 +12,22 @@
 - Information visible to the predictor, frozen prompts, scoring, randomization and forecast commit
 - Prespecified uncertainty, multiple comparisons, sensitivity checks and replication rule
 
+### Power and decision record
+
+For a calibration pilot, state the specific feasibility question and the rule for proceeding. For a confirmatory comparison, fill in this table and commit the runnable analysis before testing. Use [power planning](power.md) to choose the calculation appropriate to the endpoint.
+
+| Decision | Record before inference |
+|---|---|
+| Target | Minimum useful effect in natural units and why it matters |
+| Sample | Independent units per sample, observations nested within them, and another sample for replication |
+| Error rates | Sidedness, alpha, correction across planned claims, rejection boundary, tie handling |
+| Sensitivity | Power at the target and at a smaller effect, null rejection rate, dependence assumptions and code |
+| Precision | Interval construction, what varies and what stays fixed |
+| Stop | Maximum sample, failure policy, cost limit, and any valid planned interim boundaries |
+| Interpretation | Rules for support, replication, inconclusive evidence and practically small effects |
+
+Keep new exploratory questions out of the confirmatory decision. If the budget cannot resolve the effect, label the study as a pilot or postpone it. Do not repeatedly add cases until the result crosses a cutoff. If uncertainty covers meaningful gains, say so even when the test fails.
+
 ## Execution
 
 - Protocol and implementation commit, UTC start and end, model IDs, revisions, tokenizer and chat template hashes, licenses
