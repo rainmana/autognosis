@@ -18,5 +18,25 @@
     ],
     "target_abs": 0.021204,
     "random_abs": 0.004314
+  },
+  {
+    "size": "1.5",
+    "items": 12,
+    "seeds": [
+      73
+    ],
+    "trials": 27,
+    "informed": 6,
+    "blind": 6,
+    "stable": 22,
+    "lower": 5,
+    "higher": 0,
+    "brier_gain": -0.016124,
+    "gain_interval": [
+      -0.125138,
+      0.071947
+    ],
+    "target_abs": 0.050542,
+    "random_abs": 0.008075
   }
 ]

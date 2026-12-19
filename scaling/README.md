@@ -40,3 +40,22 @@ python scaling/analyze.py cpu-*.jsonl --output measurements
 For a CUDA run pass its JSONL or raw job logs to the same analysis command. Use a fresh output directory. Never combine different precision modes in the same analysis. Tests use random tiny models, no checkpoint downloads and no scientific observations. They exercise dense and hybrid forward passes, exact tensor rollback, compressed log reconstruction, incomplete grid rejection and CPU streaming.
 
 Each JSONL row contains the model size, seed, task, block, depth, MLP dimensions, edit multiplier, activity statistics and shuffled letter order. The probability vectors are in lower, stable, higher order. The target and control values are mean log-probability changes in nats. The three hit counts report how often the correct digit ranked first among all tokens. Full prompts are reproducible from seed, task, block and the pinned tokenizer.
+
+## Autonomous replay and answer order
+
+The autonomous runner asks the checkpoint to choose its own task, layer from four candidates and scale for 16 high-activity columns. It uses seed 73 and five sequential rounds of 24 evaluation examples. Each round has different probes. A short report of recent observations is returned to the model. Generated reflections are saved for interpretation and excluded from that feedback. These five decisions are dependent and the models can choose very different tests.
+
+The post hoc order check revisits each controlled forecast with all six permutations of the answer labels. Only intervention descriptors and discovery statistics are passed to the model. The code maps probabilities back to lower, stable and higher, averages each across permutations, then takes the largest. Votes encode the winning category as 0, 1 or 2 in that same label order, with permutations in Python itertools order. It reuses the original outcomes. This is a sensitivity analysis on the same data. It supplies no new intervention trials.
+
+Run these commands from the project root with the scaling environment active. Save the logs in plain text.
+
+```bash
+set -o pipefail
+python -u scaling/scale.py | tee controlled.log
+python scaling/analyze.py controlled.log --output measurements
+python -u scaling/agency.py | tee agency.log
+python -u scaling/orders.py measurements/trials.jsonl | tee orders.log
+python scaling/audit.py controlled.log agency.log orders.log --output audited
+```
+
+The audit verifies all 18 pre-edit forecast hashes against the reconstructed forecast fields, joins the checks by size, seed, block and factor, and rejects missing rounds. The hashes test consistency with the saved log. They are not independent timestamps. Allow for numerical variation in GPU, precision, kernel and library choices.

@@ -14,6 +14,8 @@ from analyze import stats, ingest, validate
 from tokenizers import Tokenizer, models, pre_tokenizers, decoders
 from transformers import PreTrainedTokenizerFast
 from cpu import load
+from orders import masked, forecasts
+from audit import read_followup
 
 
 def tokenizer():
@@ -70,6 +72,29 @@ class ScaleTest(unittest.TestCase):
 
     def test_dense(self):
         self.check(Qwen2ForCausalLM(Qwen2Config(**self.kw)), "0.5")
+
+    def test_counterbalance(self):
+        net = Qwen2ForCausalLM(Qwen2Config(**self.kw)).eval()
+        rows = self.check(net, "0.5")[:3]
+        masked_rows = masked(rows)
+        self.assertFalse(
+            set(masked_rows[0])
+            & {"actual", "order", "informed", "blind", "target", "control"}
+        )
+        preds = forecasts(net, self.tok, masked_rows)
+        self.assertEqual(len(preds), 3)
+        for pred in preds:
+            for mode in ("blind", "informed"):
+                self.assertEqual(len(pred[mode + "_votes"]), 6)
+                self.assertAlmostEqual(sum(pred[mode + "_p"]), 1, places=5)
+        payload = pack(preds)
+        with tempfile.TemporaryDirectory() as root:
+            p = Path(root) / "orders.log"
+            p.write_text(f"ORDERS 0.5 0 {payload}\nORDERDONE 0.5 {len(payload)} 3\n")
+            self.assertEqual(read_followup(p, "ORDERS"), preds)
+            p.write_text(p.read_text().replace(" 3\n", " 4\n"))
+            with self.assertRaises(ValueError):
+                read_followup(p, "ORDERS")
 
     def test_stream(self):
         with tempfile.TemporaryDirectory() as root:

@@ -20,6 +20,7 @@ Can an instruction model forecast the effect of a temporary change to its own we
 | Model | Trials | With measurements | Without measurements | Always stable | Brier gain |
 |---|---:|---:|---:|---:|---:|
 | Qwen2.5 0.5B | 27 | 17 | 17 | 24 | -0.1021 |
+| Qwen2.5 1.5B | 27 | 6 | 6 | 22 | -0.0161 |
 
 A positive Brier gain means the probability forecasts improved with activation summaries. A negative value favors the blind prompt. The blind prompt describes the intervention but omits the measurements. It is shorter, so this comparison does not isolate numerical information alone. The always-stable baseline is important because many edits have small effects.
 
