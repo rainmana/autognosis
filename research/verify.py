@@ -1,0 +1,161 @@
+"""Offline audit of the recorded results. No network, model download or third-party imports."""
+
+import hashlib
+import json
+import math
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+from statistics import mean, median
+
+ROOT = Path(__file__).resolve().parents[1]
+LOG = ROOT / "research"
+GPU = ROOT / "scaling/results/gpu"
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def check_files(folder):
+    for line in (folder / "SHA256SUMS").read_text().splitlines():
+        digest, name = line.split("  ", 1)
+        require(
+            hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == digest,
+            "Changed file: " + name,
+        )
+
+
+def verify_grid():
+    with tempfile.TemporaryDirectory() as tmp:
+        d = Path(tmp) / "out"
+        subprocess.run(
+            [
+                sys.executable,
+                ROOT / "scaling/audit.py",
+                GPU / "trials.jsonl",
+                GPU / "autonomous.jsonl",
+                GPU / "orders.jsonl",
+                "--digests",
+                GPU / "digests.txt",
+                "--output",
+                d,
+            ],
+            check=True,
+        )
+        require(
+            (d / "summary.json").read_bytes() == (GPU / "summary.json").read_bytes(),
+            "Summary changed",
+        )
+    s = json.loads((GPU / "summary.json").read_text())
+    require(
+        [
+            sum(r[k] for r in s)
+            for k in (
+                "trials",
+                "informed",
+                "blind",
+                "stable",
+                "target_larger_than_random",
+            )
+        ]
+        == [486, 181, 193, 391, 371],
+        "Grid counts",
+    )
+    require(
+        sum(r["counterbalanced"]["changed_across_orders"] for r in s) == 436,
+        "Order sensitivity",
+    )
+    require(all(r["informed"] < r["stable"] for r in s), "Unexpected accuracy")
+    require(
+        [r["size"] for r in s if r["counterbalanced"]["brier_gain"] > 0] == ["27"],
+        "Brier sign",
+    )
+    print("AG-001: GPU results rebuilt.")
+
+
+def verify_replay():
+    x = json.loads((LOG / "AG-002/replay.json").read_text())
+    for name, digest in x["code"].items():
+        require(
+            hashlib.sha256((ROOT / "scaling" / name).read_bytes()).hexdigest()
+            == digest,
+            name,
+        )
+    require(
+        x["clean_exact"] and x["replay_exact"] and x["deterministic"], "Replay checks"
+    )
+    require((x["seed"], x["block"], x["layer"]) == (73, 1, 12), "Wrong trial")
+    require(len(set(x["control"] + x["selected"])) == 98, "Column overlap")
+    require(len(x["evaluation"]) == len(x["baseline"]) == 12, "Missing probes")
+    require(
+        not set(map(tuple, x["discovery"])).intersection(map(tuple, x["evaluation"])),
+        "Probe overlap",
+    )
+    orig = next(
+        r
+        for r in map(
+            json.loads, (GPU.parent / "cpu/trials.jsonl").read_text().splitlines()
+        )
+        if (r["size"], r["block"], r["seed"], r["factor"]) == ("0.5", 1, 73, 0)
+    )
+    for arm, r in x["arms"].items():
+        rows = r["items"]
+        vals = [v["logp_change"] for v in rows]
+        require(
+            len(rows) == 12 and sum(v["correct"] for v in rows) == r["hits"],
+            "Invalid hit count",
+        )
+        require(
+            math.isclose(mean(vals), r["mean_logp_change"], abs_tol=1e-6),
+            "Invalid mean",
+        )
+        require(
+            len(r["layers"]) == 24
+            and all(l["mean_relative_l2"] == 0 for l in r["layers"][:12]),
+            "Residual drift upstream",
+        )
+        if arm in ("target", "random"):
+            label = "target" if arm == "target" else "control"
+            require(
+                r["max_logit_error_vs_weight_edit"] == 0
+                and abs(orig[label] - mean(vals)) < 1e-6,
+                "Parity failed",
+            )
+        print(
+            arm,
+            "mean",
+            round(mean(vals), 6),
+            "median",
+            round(median(vals), 6),
+            "positive",
+            sum(v > 0 for v in vals),
+            "hits",
+            r["hits"],
+        )
+    a = x["arms"]
+    vals = [v["logp_change"] for v in a["target"]["items"]]
+    print(
+        "AG-002: largest share of net change",
+        round(max(vals) / sum(vals), 4),
+        "mean without largest",
+        round((sum(vals) - max(vals)) / 11, 6),
+    )
+    print(
+        "All minus last and prefix",
+        round(
+            a["target"]["mean_logp_change"]
+            - a["last"]["mean_logp_change"]
+            - a["prefix"]["mean_logp_change"],
+            6,
+        ),
+    )
+
+
+if __name__ == "__main__":
+    for study in ("AG-001", "AG-002"):
+        check_files(LOG / study)
+    verify_grid()
+    verify_replay()

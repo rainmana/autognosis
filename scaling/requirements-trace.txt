@@ -1,0 +1,2 @@
+-r requirements.txt
+nnsight==0.8.4

@@ -2,6 +2,8 @@
 
 Can a model predict what will happen if it changes its own weights? This local lab lets a causal language model choose, test and revisit reversible edits. The investigator and subject share one PyTorch model object. Each trial saves its forecast before measuring the outcome.
 
+**[Research log](research/)** · [Six-model pilot](research/AG-001/) · [NNsight replay and per-prompt chart](research/AG-002/) · [Next experiment](research/next.md)
+
 ## Six checkpoints, 486 controlled interventions, 30 autonomous rounds
 
 No checkpoint beat the always-stable rule in the original controlled run. The 27B model correctly forecast every edit it chose for itself, but scored 9/81 on the fixed grid. It repeatedly chose the same task, layer and multiplier. Its five self-selected edits all stayed within the stable band.

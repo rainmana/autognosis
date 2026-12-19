@@ -1,0 +1,24 @@
+# AUTOGNOSIS research log
+
+Can a language model forecast the consequences of changing its own weights? Can it use the outcome to choose a more informative experiment? Those are separate questions. We record both good and bad predictions, include controls, and preserve negative findings.
+
+| Date | Record | Status | What we learned |
+|---|---|---|---|
+| 2026-12-19 | [AG-002 · Where did the recall gain come from?](AG-002/) | Exploratory replay | An activation mask matched a weight ablation. One prompt supplied 55% of the net gain. |
+| 2026-12-19 | [AG-001 · Six checkpoints](AG-001/) | Retrospective pilot | No checkpoint beat the constant stable rule. Reordering the choices changed 436 of 486 informed decisions at least once. |
+
+[Draft follow-up design](next.md) · [Record template](template.md) · [Dataset](https://huggingface.co/datasets/rainmana/autognosis/tree/462f94e128b85789bbf6ba05cb69a4ec53c50389)
+
+## Checking the record
+
+From the repository root, run `python research/verify.py` with Python 3.12. The offline checks validate the checksums of source and result files, rebuild the GPU summary and compare the replay to the earlier CPU observations. They do not rerun any model. Use the commands in each entry for that. To check an old study after code changes, use the Git revision containing its entry and original sources. Keep the old checksums intact.
+
+## How we keep the log
+
+1. Assign a study ID. Before a confirmatory run, commit a dated protocol and the runnable code with a fixed sample size, outcome, exclusion rules, comparator, and decision rule. Record whether and where the protocol was registered. If outcomes have been seen, label the analysis exploratory. Keep discovery, tuning and evaluation items disjoint.
+2. Record the exact model revision, tokenizer, environment, numerical precision, code SHA, seeds, prompts, edit locations and controls. Preserve per-item measurements, all ballots, failures and exclusions. Keep information available at prediction time separate from diagnostics computed after intervention. Never silently replace a run.
+3. Report absolute effects and denominators alongside paired differences. Define the unit of replication and uncertainty method. Publish missing observations and null findings. Test shams, matching random controls and restoration. Check answer permutations before interpreting predictions.
+4. Commit raw records, machine-readable summaries, regeneration instructions and checksums together. Append corrections with date, reason and affected conclusions. Link each public article to a fixed revision. Keep secrets, private prompts and model weights out of the release.
+5. Before preparing a paper, review the [NeurIPS checklist](https://neurips.cc/public/guides/PaperChecklist), check redistribution terms, credit contributors, document AI assistance, and archive a frozen release with a persistent identifier. This log is a working record. It does not establish external preregistration or peer review.
+
+The original lab, analyses and initial entries were developed with AI assistance. Generated model notes are observations of behavior. They are unreliable as explanations of the computation.
