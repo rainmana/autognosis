@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite AUTOGNOSIS and identify the exact code commit and dataset revision used in your study."
+type: software
+title: "AUTOGNOSIS"
+authors:
+  - family-names: Akin
+    given-names: Alec
+    orcid: "https://orcid.org/0009-0003-4673-3285"
+repository-code: "https://github.com/rainmana/autognosis"
+url: "https://github.com/rainmana/autognosis"
+abstract: "A research toolkit for measuring how language models forecast and investigate the effects of reversible changes to their own weights."
+keywords:
+  - mechanistic interpretability
+  - model ablation
+  - self-prediction

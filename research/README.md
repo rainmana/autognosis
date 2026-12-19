@@ -7,7 +7,13 @@ Can a language model forecast the consequences of changing its own weights? Can 
 | 2026-12-19 | [AG-002 · Where did the recall gain come from?](AG-002/) | Exploratory replay | An activation mask matched a weight ablation. One prompt supplied 55% of the net gain. |
 | 2026-12-19 | [AG-001 · Six checkpoints](AG-001/) | Retrospective pilot | No checkpoint beat the constant stable rule. Reordering the choices changed 436 of 486 informed decisions at least once. |
 
-[Draft follow-up design](next.md) · [Record template](template.md) · [Dataset](https://huggingface.co/datasets/rainmana/autognosis/tree/462f94e128b85789bbf6ba05cb69a4ec53c50389)
+[Open questions](open-questions.md) · [Draft follow-up design](next.md) · [Record template](template.md) · [Dataset](https://huggingface.co/datasets/rainmana/autognosis/tree/462f94e128b85789bbf6ba05cb69a4ec53c50389)
+
+## Attribution
+
+[Alec Akin](https://orcid.org/0009-0003-4673-3285) · [Software citation](../CITATION.cff)
+
+When citing an experiment, include its study ID, code commit and exact dataset revision. The ORCID iD identifies the researcher. Each release needs its own reference.
 
 ## Checking the record
 

@@ -8,6 +8,10 @@ Use a single pinned checkpoint, one forecasting template and a fixed interventio
 
 Use disjoint discovery, dose-calibration and test prompts, with dataset-wide checks for duplicates and prior pilot overlap. Choose doses on calibration data to avoid an almost constant outcome. Lock the doses for the test set. Reuse all six label permutations in every arm. Save the raw logits, label maps, conditional probabilities, probability mass outside the choices and code revision before applying any test edit. Never pass downstream shifts on evaluation items into a forecast.
 
+## Related open question
+
+[OQ-01](open-questions.md) proposes repeating these same forecasts with the subject identified as the model itself or by an anonymous ID. Pilot the wording before comparing training stages. Keep the framing interaction separate from the primary measurement contrast.
+
 ## Analysis
 
 Primary per-edit contrast = Brier loss with mismatched data minus Brier loss with true data, after averaging category probabilities across permutations. Positive values favor accurate measurements. Use independently generated bundles as replication units. Keep donor permutations, repeated doses and shared examples within bundles. Determine bundle count and a fixed stopping rule using a separate calibration simulation. Specify an interval and smallest meaningful effect before testing. Report every assigned bundle, uncertainty, class counts and exclusions. Compare against a constant stable rule and calibration-set frequencies. Show per-item distributions alongside means.

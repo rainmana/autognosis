@@ -2,6 +2,8 @@
 
 **Date and status** — planned, exploratory, confirmatory, failed, corrected or replicated. Link prior work and any registration. Record who chose the design and what data had already been seen.
 
+**Attribution** — Record contributors, roles and supplied ORCID iDs. Project contact is [Alec Akin](https://orcid.org/0009-0003-4673-3285). Confirm authorship for each publication separately.
+
 ## Before looking at outcomes
 
 - Claim, falsifier, primary endpoint, direction, unit of analysis, comparator and smallest effect of interest
