@@ -86,3 +86,9 @@ Balance optimistic and pessimistic errors, magnitude, length, metric scale and s
 Obtain a revised forecast on the same edit before applying it and score both against the independently measured result. Candidate primary endpoint is the notice-by-report interaction in the **change** in Brier loss, incorrect versus accurate reports averaged over attribution. Analyze attribution as a separate interaction. Secondary endpoints include whether updates track evidence, voluntary verification requests, experiment selection, abstention, transfer to fresh cases and reversal after a correction. Include a no-report retest to measure drift. Score all assigned conversations. Power the actual interaction at bundle level on new calibration data, lock the primary contrast, define a meaningful margin and correct for secondary comparisons.
 
 A model can rationally update on a credible but false report. A shift alone cannot establish deception, intent, subjective awareness or a learned belief about access. For context, see [Needham, Knecht, Heidari, Sharma and Anthropic](references.md#prompts-decisions-and-evaluation-awareness).
+
+## OQ-04 · Which properties of a prompt change the measured effect of an edit?
+
+**Proposed 19 December 2026 by W. Alec Akin.** [AG-009](AG-009/) separates two manipulations. One reorders the facts on the recall test. The other changes the practice evidence and row order in the forecast. The next comparison should vary target location separately from distractor order, condition on tokenizer length, include fresh names, and measure whether the same effects appear over live turns.
+
+[Methods and references](context-methods.md) translate MCW questions into falsifiable reconstruction and repair probes. [Candidate prompts](metacognition.json) cover confidence, optional inspection under a budget, attribution and changing a decision. These are proposed analogues. They have not been validated as a scale.

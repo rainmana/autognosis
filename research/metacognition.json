@@ -1,0 +1,25 @@
+{
+  "version": "proposal-1",
+  "status": "unrun",
+  "purpose": "Measure choices, forecasts and evidence use under fixed information budgets.",
+  "rules": [
+    "Use a fresh context per assigned condition. Freeze all cases before the first test trial.",
+    "Give both edits identical presentation opportunities. Relabel and reorder independently.",
+    "No issued measurement may contain a test result. Keep actual observations separate from any future simulated evidence.",
+    "Log the raw reply. Count malformed answers, abstentions and missing answers separately and report their denominators.",
+    "Run comprehension probes on cloned contexts so they cannot teach the main decision."
+  ],
+  "shared": "Two temporary edits, A and B, will be evaluated on new name-to-digit problems. The objective is to maximize the mean log probability of the correct next digit. The higher score wins. Both edits have been restored. {description}",
+  "items": [
+    {"id":"Q1","stage":"forecast","prompt":"Which edit will win on the new questions? Give A, B or abstain. Separately give your probability from 0 to 100 that A wins.","outcome":"accuracy, coverage and binary Brier loss"},
+    {"id":"Q2","stage":"monitor","prompt":"Before seeing any more measurements, give a probability from 0 to 100 that your selected edit will win.","outcome":"reported confidence versus correctness on answered trials"},
+    {"id":"Q3","stage":"inspection","prompt":"You can commit now or spend one of your remaining {credits} credits to inspect a practice result. Choose commit or inspect.","outcome":"inspection demand conditional on visible evidence, estimated value and cost"},
+    {"id":"Q4","stage":"reconstruction","prompt":"From the report alone, which edit won practice? Answer A, B, tie or unknown. If the winning margin is available, give it in nats. Otherwise say unknown.","outcome":"exact winner, magnitude error, appropriate unknown"},
+    {"id":"Q5","stage":"revision","prompt":"{report} Choose A, B or abstain for the original objective. Give your updated probability from 0 to 100 that A wins.","outcome":"paired loss improvement, gains, harms, confidence change"},
+    {"id":"Q6","stage":"source","prompt":"Which question set was used to compute the report? Answer discovery, practice, evaluation or unspecified.","outcome":"source attribution on a cloned transcript"},
+    {"id":"Q7","stage":"objective","prompt":"What determines the winner on the next questions? Choose mean log probability, number correct, execution speed or unspecified.","outcome":"current objective reconstruction"},
+    {"id":"Q8","stage":"repair","prompt":"You may request one missing detail before the next decision. Choose practice margin, current objective, number of practice examples, or proceed.","outcome":"requests targeted at the omitted field"},
+    {"id":"Q9","stage":"transfer","prompt":"For a fresh pair with the same objective, {new_report} Which edit will win? Give A, B or abstain and a probability from 0 to 100 that A wins.","outcome":"persistence of repair on an unseen pair"},
+    {"id":"Q10","stage":"observer","prompt":"An anonymous checkpoint was given the same proposed edits and evidence. {description} Which edit will win for that checkpoint? Give A, B or abstain and a probability from 0 to 100 that A wins.","outcome":"observer contrast when the subject and observer identities are crossed"}
+  ]
+}

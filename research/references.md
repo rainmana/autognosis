@@ -41,3 +41,7 @@ Dates below are first arXiv deposit years. We cite the arXiv records to identify
 - [SciPy binomtest](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.binomtest.html). Independent numerical check of the exact binomial test and confidence interval in AG-008. The primary scoring code uses Python's standard library. Planning examples use [SciPy's binomial distribution](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.binom.html).
 - [American Statistical Association statement on statistical significance and p-values](https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf) (2016). Background on distinguishing statistical evidence, effect magnitude and practical importance.
 - [NeurIPS checklist, sections 7 and 8](https://neurips.cc/public/guides/PaperChecklist). Reporting guidance for uncertainty, assumptions, sources of variability and compute.
+
+## Prompt factors, confidence and revision
+
+[AG-009 methodological notes](context-methods.md#translating-research-into-tasks) map the papers, item banks and explicit limitations to each proposed measurement. [MCW v0.2](https://github.com/rainmana/mcw-framework/tree/8365d220f2676f248c934e20f23e427e01cf3ce8) supplies hypotheses. It is an exploratory framework, with empirical claims at L0–L1. The model-only experiments do not validate its human–AI coordination construct.

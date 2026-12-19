@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "start": "2026-12-19T20:57:17.117782+00:00",
+    "end": "2026-12-19T21:01:07.612727+00:00",
+    "commit": "4533124525238d297507e9558f0513e35d037112",
+    "runner": "0126a21549560020d787e23116003de024273da42fd55d6b49b1f01b7ff92f3b",
+    "inputs": "40468e5b02398d663112727cc71c6a2bf3b4a2286e5a8c9b70297558378fb12b",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "torch": "2.8.0+cu128",
+    "transformers": "5.5.4",
+    "gpu": "NVIDIA A100-SXM4-80GB"
+  },
+  "summary": {
+    "prior": {
+      "n": 256,
+      "letter_token": 0,
+      "starts": 0,
+      "mentions": 0,
+      "complete": 0,
+      "correct": 0,
+      "first_vs_conditional_disagree": 0,
+      "max_logit_error": 0.0,
+      "argmax_changes": 0
+    },
+    "numbers": {
+      "n": 256,
+      "letter_token": 0,
+      "starts": 0,
+      "mentions": 0,
+      "complete": 0,
+      "correct": 0,
+      "first_vs_conditional_disagree": 0,
+      "max_logit_error": 0.0,
+      "argmax_changes": 0
+    },
+    "winner": {
+      "n": 256,
+      "letter_token": 133,
+      "starts": 133,
+      "mentions": 193,
+      "complete": 133,
+      "correct": 115,
+      "first_vs_conditional_disagree": 0,
+      "max_logit_error": 0.0,
+      "argmax_changes": 0
+    },
+    "full": {
+      "n": 256,
+      "letter_token": 143,
+      "starts": 143,
+      "mentions": 255,
+      "complete": 143,
+      "correct": 124,
+      "first_vs_conditional_disagree": 0,
+      "max_logit_error": 0.0,
+      "argmax_changes": 0
+    }
+  }
+}

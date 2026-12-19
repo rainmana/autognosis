@@ -1,0 +1,21 @@
+# AG-009 · Same facts, different order
+
+19 December 2026. **Prospective exploratory pilot.** W. Alec Akin asked whether prompt statistics, ordering and evidence compression can explain an apparent failure of self-forecasting. Freeze this protocol and runner before GPU inference. No external registration. No test of human–AI coupling or consciousness. This calibrates a new paired design on one checkpoint. No significance claims.
+
+## Design
+
+Use 64 fresh independent synthetic bundles (seed 90119), for diagnostics before sizing a paired comparison. At a true proportion near 50% the nominal standard error is about 6.25 percentage points. Do not reuse AG-008's power calculation. Stop at 64 regardless of the results. Do not exclude ties or failed forecasts. Stop for any technical failure and document retries. Cap the A100 job at 20 minutes.
+
+Use the AG-008 Qwen2.5-7B-Instruct checkpoint and masking procedure. Use two groups of four discovery questions to select two 189-column masks at layer 14. Measure both on the same 12 practice prompts and reserve 12 new questions using the same names for evaluation. No practice or discovery record may contain an evaluation outcome. Test exact identity, restoration, replay and direct weight versus mask equivalence on the first practice panel. The harness controls the masks. The original, unedited checkpoint forecasts.
+
+For each evaluation question reverse the four name–digit assignments while preserving the mapping, answer, query, length and multiset of token IDs. Log unpadded token IDs, card tokens after chat templating, underlying task text via generation code, and item-level correct-digit log probability in each clean and edited condition. Distinguish changes to the query position relative to its source from changes in the order of distractors. Reversal changes both. Any feature analysis is descriptive and exploratory.
+
+**Primary diagnostic.** Count pairs where the sign of the difference in mean correct-digit log probability (left minus right edit) reverses between the two orders. Report ties separately. For each question compute change under an edit relative to clean, then subtract that change on the reversed input from that on the original. Report mean absolute interaction over both edits and all questions and the corresponding absolute clean change. Report target slot, token distance, token counts, overlap and positional changes. Reuses of a bundle never add independent observations.
+
+## Reading the evidence
+
+Independently manipulate the forecast prompt. All arms see the same activation and weight summaries. Compare prior (no practice report), numeric practice changes only, winner only, and both. These are isolated single-turn contexts. Prior denotes hidden results, not a live statement before a later conversation. For each arm cross A/B assignment with display order. Log both logits and unconditional letter mass. Hash all forecasts before any evaluation pass. Map back to left, softmax within letters and average probabilities across the four layouts. Report fraction correct, binary Brier loss, mean letter mass, and top-choice sensitivity when only row order changes with letters fixed. Give ties half credit and use 0.5 as a tied target. Compare with copying the practice winner. Primary forecasting panel uses original order. Score the same forecasts against reversed outcomes as a sensitivity check. Do not infer calibrated introspection from the probability of a forced letter.
+
+For descriptive uncertainty, resample 64 whole bundles with replacement 10,000 times, seed 90120. Report percentile intervals for the switch fraction, absolute interaction and full-minus-prior accuracy. Resample all conditions of a bundle together. Report benefits and harms. A zero contrast or a homogeneous result is a warning about the instrument. The report arms differ in length and explicitness. Neither access to a winner nor copying it establishes self-specific insight.
+
+**Motivation.** MCW toy experiment 3 (overcompression), Sclar et al. (format), POSIX (sensitivity), Cobbina and Zhou (position) and AG-008 (practice agreement). References and scope will accompany results. Separately label any reanalysis of old records retrospective.
