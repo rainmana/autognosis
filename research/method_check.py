@@ -4,6 +4,8 @@ import json
 import re
 from pathlib import Path
 
+from check_panel import check_panel
+
 FIELDS = (
     "observations",
     "categories",
@@ -40,6 +42,13 @@ def audit(root):
                     f"{path} failed measurement review checks: {exc}"
                 ) from exc
             print(folder.name, "measurement fields present")
+            if int(m[1]) >= 14:
+                try:
+                    check_panel(folder)
+                except (OSError, TypeError, ValueError) as exc:
+                    raise ValueError(
+                        f"{folder.name} panel check failed: {exc}"
+                    ) from exc
 
 
 if __name__ == "__main__":
