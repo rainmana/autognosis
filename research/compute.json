@@ -235,6 +235,50 @@
       "elapsed_sec": 236.243,
       "rounded_minutes": 4,
       "status": "COMPLETED"
+    },
+    {
+      "study": "AG-013",
+      "run": "14B-Instruct expression panel",
+      "flavor": "h200",
+      "rate_usd_per_hour": 5,
+      "created_utc": "2026-12-20T01:44:57.940Z",
+      "finished_utc": "2026-12-20T01:51:57.351Z",
+      "elapsed_sec": 419.411,
+      "rounded_minutes": 7,
+      "status": "COMPLETED"
+    },
+    {
+      "study": "AG-013",
+      "run": "14B expression panel",
+      "flavor": "h200",
+      "rate_usd_per_hour": 5,
+      "created_utc": "2026-12-20T01:44:52.448Z",
+      "finished_utc": "2026-12-20T01:51:35.732Z",
+      "elapsed_sec": 403.284,
+      "rounded_minutes": 7,
+      "status": "COMPLETED"
+    },
+    {
+      "study": "AG-013",
+      "run": "7B-Instruct expression panel",
+      "flavor": "h200",
+      "rate_usd_per_hour": 5,
+      "created_utc": "2026-12-20T01:45:01.055Z",
+      "finished_utc": "2026-12-20T01:48:39.320Z",
+      "elapsed_sec": 218.265,
+      "rounded_minutes": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "study": "AG-013",
+      "run": "7B expression panel",
+      "flavor": "h200",
+      "rate_usd_per_hour": 5,
+      "created_utc": "2026-12-20T01:44:49.482Z",
+      "finished_utc": "2026-12-20T01:48:43.981Z",
+      "elapsed_sec": 234.499,
+      "rounded_minutes": 4,
+      "status": "COMPLETED"
     }
   ]
 }

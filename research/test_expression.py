@@ -5,13 +5,18 @@ import lzma
 import unittest
 from pathlib import Path
 
-import expression as e
-import overlap
 import score_expression as sc
+from expression_review import verify
+from score_expression import e
 
 
 class TestExpression(unittest.TestCase):
+    def test_review(self):
+        verify()
+
     def test_freeze(self):
+        import overlap
+
         self.assertEqual(len(list(e.panel())), 3388)
         self.assertEqual(len(set(e.sample())), 158)
         self.assertNotIn(e.ANCHOR, e.sample())
@@ -20,6 +25,8 @@ class TestExpression(unittest.TestCase):
             self.assertEqual(overlap.MODELS[k], e.MODELS[k])
 
     def test_replay(self):
+        import overlap
+
         archive = Path(__file__).parent / "AG-012/14B-Instruct.xz"
         _, plan, _ = json.loads(lzma.decompress(archive.read_bytes()))
         chat = list(overlap.chats(plan["scores"]))

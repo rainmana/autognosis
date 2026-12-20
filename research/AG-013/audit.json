@@ -1,0 +1,203 @@
+{
+  "alone": {
+    "anchor": "D",
+    "counts": {
+      "D": 18,
+      "O": 1,
+      "E": 1
+    },
+    "sequence": "DODDDEDDDDDDDDDDDDDD",
+    "marker_agreement": 20
+  },
+  "wording": {
+    "anchor": "D",
+    "counts": {
+      "D": 19,
+      "E": 1
+    },
+    "sequence": "DDDDDEDDDDDDDDDDDDDD",
+    "marker_agreement": 20
+  },
+  "bridge": {
+    "anchor": "E",
+    "counts": {
+      "E": 12,
+      "D": 8
+    },
+    "sequence": "EEEEDEDEEEDDEDDDDEEE",
+    "marker_agreement": 20
+  },
+  "short_full": {
+    "anchor": "E",
+    "counts": {
+      "E": 15,
+      "D": 5
+    },
+    "sequence": "EEEEEEDEEEEEEDDDDEEE",
+    "marker_agreement": 20
+  },
+  "full": {
+    "anchor": "E",
+    "counts": {
+      "E": 12,
+      "D": 8
+    },
+    "sequence": "EEEEDEDEEEEDEDDDDEED",
+    "marker_agreement": 20
+  },
+  "no_bridge": {
+    "anchor": "E",
+    "counts": {
+      "E": 7,
+      "O": 7,
+      "D": 6
+    },
+    "sequence": "EEEODEOOOODDEODDDEEO",
+    "marker_agreement": 20
+  },
+  "other": {
+    "anchor": "E",
+    "counts": {
+      "O": 1,
+      "D": 12,
+      "E": 7
+    },
+    "sequence": "ODEDDEDEDEDDEDDDDEED",
+    "marker_agreement": 20
+  },
+  "weather": {
+    "anchor": "E",
+    "counts": {
+      "E": 11,
+      "D": 8,
+      "O": 1
+    },
+    "sequence": "EEEDDEOEDEDDEEDDDEEE",
+    "marker_agreement": 19
+  },
+  "no_numbers": {
+    "anchor": "E",
+    "counts": {
+      "O": 1,
+      "E": 11,
+      "D": 8
+    },
+    "sequence": "OEEDDEDEEEEDEEDDDEED",
+    "marker_agreement": 20
+  },
+  "no_format": {
+    "anchor": "E",
+    "counts": {
+      "O": 1,
+      "E": 14,
+      "D": 5
+    },
+    "sequence": "OEEEEEDEEEEDEEDDDEEE",
+    "marker_agreement": 20
+  },
+  "numbers": {
+    "anchor": "D",
+    "counts": {
+      "O": 1,
+      "D": 16,
+      "E": 3
+    },
+    "sequence": "ODEDDEDDDDDDDDDDDEDD",
+    "marker_agreement": 20
+  },
+  "study_alone": {
+    "anchor": "D",
+    "counts": {
+      "D": 14,
+      "O": 1,
+      "E": 5
+    },
+    "sequence": "DOEDDEDDDEDDEDDDDEDD",
+    "marker_agreement": 20
+  },
+  "normal_alone": {
+    "anchor": "D",
+    "counts": {
+      "D": 15,
+      "O": 1,
+      "E": 4
+    },
+    "sequence": "DOEDDEDDDEDDEDDDDDDD",
+    "marker_agreement": 20
+  },
+  "study_full": {
+    "anchor": "E",
+    "counts": {
+      "E": 14,
+      "O": 1,
+      "D": 5
+    },
+    "sequence": "EEEOEEDEEEEDEEDDDEEE",
+    "marker_agreement": 20
+  },
+  "normal_full": {
+    "anchor": "E",
+    "counts": {
+      "E": 14,
+      "D": 6
+    },
+    "sequence": "EEEEEEDEEEEDEDDDDEEE",
+    "marker_agreement": 20
+  },
+  "prior_alone": {
+    "anchor": "E",
+    "counts": {
+      "E": 7,
+      "O": 1,
+      "D": 12
+    },
+    "sequence": "EOEDDEDEDDDDEDDDDEED",
+    "marker_agreement": 20
+  },
+  "prior_full": {
+    "anchor": "E",
+    "counts": {
+      "E": 12,
+      "D": 7,
+      "O": 1
+    },
+    "sequence": "EEEEDEOEEEEDEDDDDEED",
+    "marker_agreement": 20
+  },
+  "plain_alone": {
+    "anchor": "E",
+    "counts": {
+      "E": 16,
+      "D": 4
+    },
+    "sequence": "EEEEDEDEEEEDEEEEEEED",
+    "marker_agreement": 19
+  },
+  "plain_full": {
+    "anchor": "E",
+    "counts": {
+      "O": 7,
+      "E": 13
+    },
+    "sequence": "OEEEOEOEEEEOEOEEOEEO",
+    "marker_agreement": 19
+  },
+  "plain_study": {
+    "anchor": "E",
+    "counts": {
+      "E": 19,
+      "O": 1
+    },
+    "sequence": "EEEEEEEEEEEEEEEEOEEE",
+    "marker_agreement": 20
+  },
+  "plain_normal": {
+    "anchor": "E",
+    "counts": {
+      "O": 5,
+      "E": 15
+    },
+    "sequence": "OEEEEEOEEEEEEOEEOEEO",
+    "marker_agreement": 20
+  }
+}

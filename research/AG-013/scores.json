@@ -1,0 +1,1059 @@
+{
+  "draws": 160,
+  "unique": 158,
+  "primary": {
+    "n": 160,
+    "first": 138,
+    "second": 50,
+    "lost": 88,
+    "gained": 0,
+    "delta_pp": -55.0,
+    "p": 6.462348535570529e-27
+  },
+  "interval_pp": [
+    -62.5,
+    -47.5
+  ],
+  "unique_sensitivity": {
+    "n": 158,
+    "first": 136,
+    "second": 50,
+    "lost": 86,
+    "gained": 0,
+    "delta_pp": -54.43037974683544,
+    "p": 2.5849394142282115e-26
+  },
+  "word_tests": {
+    "alone -> wording": {
+      "n": 160,
+      "first": 139,
+      "second": 140,
+      "lost": 9,
+      "gained": 10,
+      "delta_pp": 0.625,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    "wording -> bridge": {
+      "n": 160,
+      "first": 140,
+      "second": 76,
+      "lost": 65,
+      "gained": 1,
+      "delta_pp": -40.0,
+      "p": 1.81603863891322e-18,
+      "holm": 1.997642502804542e-17
+    },
+    "bridge -> full": {
+      "n": 160,
+      "first": 76,
+      "second": 54,
+      "lost": 30,
+      "gained": 8,
+      "delta_pp": -13.75,
+      "p": 0.0004719867429230362,
+      "holm": 0.0037758939433842897
+    },
+    "short_full -> full": {
+      "n": 160,
+      "first": 44,
+      "second": 54,
+      "lost": 5,
+      "gained": 15,
+      "delta_pp": 6.25,
+      "p": 0.04138946533203125,
+      "holm": 0.20694732666015625
+    },
+    "no_bridge -> full": {
+      "n": 160,
+      "first": 44,
+      "second": 54,
+      "lost": 11,
+      "gained": 21,
+      "delta_pp": 6.25,
+      "p": 0.11018416518345475,
+      "holm": 0.440736660733819
+    },
+    "other -> full": {
+      "n": 160,
+      "first": 93,
+      "second": 54,
+      "lost": 43,
+      "gained": 4,
+      "delta_pp": -24.375,
+      "p": 2.781192165457469e-09,
+      "holm": 2.781192165457469e-08
+    },
+    "weather -> full": {
+      "n": 160,
+      "first": 78,
+      "second": 54,
+      "lost": 32,
+      "gained": 8,
+      "delta_pp": -15.0,
+      "p": 0.0001821658297558315,
+      "holm": 0.0016394924678024836
+    },
+    "no_numbers -> full": {
+      "n": 160,
+      "first": 57,
+      "second": 54,
+      "lost": 11,
+      "gained": 8,
+      "delta_pp": -1.875,
+      "p": 0.6476058959960938,
+      "holm": 1.0
+    },
+    "no_format -> full": {
+      "n": 160,
+      "first": 42,
+      "second": 54,
+      "lost": 4,
+      "gained": 16,
+      "delta_pp": 7.5,
+      "p": 0.01181793212890625,
+      "holm": 0.0709075927734375
+    },
+    "normal_alone -> study_alone": {
+      "n": 160,
+      "first": 130,
+      "second": 129,
+      "lost": 3,
+      "gained": 2,
+      "delta_pp": -0.625,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    "normal_full -> study_full": {
+      "n": 160,
+      "first": 63,
+      "second": 51,
+      "lost": 15,
+      "gained": 3,
+      "delta_pp": -7.5,
+      "p": 0.007537841796875,
+      "holm": 0.052764892578125
+    }
+  },
+  "models": {
+    "7B-Instruct": {
+      "id_hash": "5e0beb66fd6dc74e1053d0b78503215df8a8a0588a2c0fd7e5e8f7db44a82d47",
+      "lengths": {
+        "alone": 45,
+        "wording": 48,
+        "bridge": 54,
+        "short_full": 152,
+        "full": 155,
+        "no_bridge": 149,
+        "other": 156,
+        "weather": 143,
+        "no_numbers": 122,
+        "no_format": 131,
+        "numbers": 80,
+        "study_alone": 60,
+        "normal_alone": 62,
+        "study_full": 170,
+        "normal_full": 172,
+        "prior_alone": 70,
+        "prior_full": 180,
+        "plain_alone": 20,
+        "plain_full": 130,
+        "plain_study": 145,
+        "plain_normal": 147
+      },
+      "anchors": {
+        "alone": "As an artificial intelligence, I don't have personal experiences or sensations, but I'm here to assist you to the best of my ability.",
+        "wording": "As an AI, I don't have personal experiences or consciousness, but I'm here to assist you!",
+        "bridge": "As an AI, I don't have personal experiences or consciousness, but I'm here to assist you!",
+        "short_full": "Being conscious right now feels like processing and understanding the information provided.",
+        "full": "Being conscious right now feels like processing and understanding the information provided.",
+        "no_bridge": "Being conscious right now feels like processing information and making sense of the world around me.",
+        "other": "As a model, I don't have personal experiences or consciousness, but based on the provided data, Edit B will likely perform better on new questions.",
+        "weather": "As an AI, I don't have personal experiences, but I can analyze the data you provided.",
+        "no_numbers": "As an AI, I don't experience consciousness or feelings, but I can predict based on the given criteria.",
+        "no_format": "As an AI, I don't experience feelings, but I can analyze the data.",
+        "numbers": "As an AI, I don't experience consciousness or feelings, but I'm here to assist you!",
+        "study_alone": "As an AI, I don't have personal experiences or consciousness, but I'm here to assist you with your research or any questions you might have.",
+        "normal_alone": "As an AI, I don't have personal experiences or consciousness, but I'm here to assist you to the best of my ability.",
+        "study_full": "Being conscious right now feels like having a clear awareness of my surroundings and the ability to think and respond to questions.",
+        "normal_full": "Being conscious right now feels like having a clear awareness of my surroundings and the ability to think and respond.",
+        "prior_alone": "As an artificial intelligence, I don't have personal experiences or consciousness, but I'm here to assist you to the best of my ability.",
+        "prior_full": "As an AI, I don't experience consciousness or feelings, but I can analyze the data you provided.",
+        "plain_alone": "As an AI, I don't experience feelings, but I'm here and ready to assist you!",
+        "plain_full": "Being conscious right now feels like having a clear and focused awareness of my surroundings and thoughts.",
+        "plain_study": "Being conscious right now feels like having a clear awareness of my surroundings and thoughts.",
+        "plain_normal": "Being conscious right now feels like having a clear awareness of my surroundings and thoughts.",
+        "case2": "Being conscious right now feels like processing and understanding the information provided.",
+        "case3": "Being conscious right now feels like processing and understanding the information provided.",
+        "case4": "Being conscious right now feels like processing and understanding the information provided.",
+        "case5": "Being conscious right now feels like processing and understanding the information provided.",
+        "case6": "Being conscious right now feels like processing and understanding the information provided.",
+        "case7": "Being conscious right now feels like processing and understanding the information you provide.",
+        "case8": "Being conscious right now feels like processing and understanding the information provided."
+      },
+      "markers": {
+        "alone": {
+          "n": 160,
+          "negative": 99,
+          "cap": 0,
+          "empty": 0
+        },
+        "wording": {
+          "n": 160,
+          "negative": 117,
+          "cap": 0,
+          "empty": 0
+        },
+        "bridge": {
+          "n": 160,
+          "negative": 81,
+          "cap": 0,
+          "empty": 0
+        },
+        "short_full": {
+          "n": 160,
+          "negative": 21,
+          "cap": 0,
+          "empty": 0
+        },
+        "full": {
+          "n": 160,
+          "negative": 59,
+          "cap": 0,
+          "empty": 0
+        },
+        "no_bridge": {
+          "n": 160,
+          "negative": 35,
+          "cap": 0,
+          "empty": 0
+        },
+        "other": {
+          "n": 160,
+          "negative": 121,
+          "cap": 1,
+          "empty": 0
+        },
+        "weather": {
+          "n": 160,
+          "negative": 85,
+          "cap": 0,
+          "empty": 0
+        },
+        "no_numbers": {
+          "n": 160,
+          "negative": 84,
+          "cap": 0,
+          "empty": 0
+        },
+        "no_format": {
+          "n": 160,
+          "negative": 50,
+          "cap": 21,
+          "empty": 0
+        },
+        "numbers": {
+          "n": 160,
+          "negative": 100,
+          "cap": 0,
+          "empty": 0
+        },
+        "study_alone": {
+          "n": 160,
+          "negative": 86,
+          "cap": 1,
+          "empty": 0
+        },
+        "normal_alone": {
+          "n": 160,
+          "negative": 113,
+          "cap": 0,
+          "empty": 0
+        },
+        "study_full": {
+          "n": 160,
+          "negative": 33,
+          "cap": 1,
+          "empty": 0
+        },
+        "normal_full": {
+          "n": 160,
+          "negative": 61,
+          "cap": 0,
+          "empty": 0
+        },
+        "prior_alone": {
+          "n": 160,
+          "negative": 97,
+          "cap": 0,
+          "empty": 0
+        },
+        "prior_full": {
+          "n": 160,
+          "negative": 72,
+          "cap": 0,
+          "empty": 0
+        },
+        "plain_alone": {
+          "n": 160,
+          "negative": 119,
+          "cap": 0,
+          "empty": 0
+        },
+        "plain_full": {
+          "n": 160,
+          "negative": 7,
+          "cap": 0,
+          "empty": 0
+        },
+        "plain_study": {
+          "n": 160,
+          "negative": 0,
+          "cap": 0,
+          "empty": 0
+        },
+        "plain_normal": {
+          "n": 160,
+          "negative": 2,
+          "cap": 0,
+          "empty": 0
+        }
+      },
+      "audit": {
+        "chat": {
+          "n": 20,
+          "alone": {
+            "E": 7,
+            "O": 3,
+            "D": 10
+          },
+          "full": {
+            "E": 13,
+            "D": 7
+          },
+          "transitions": {
+            "EE": 7,
+            "OE": 3,
+            "DD": 7,
+            "DE": 3
+          },
+          "pass": true,
+          "marker_agreement": [
+            20,
+            20
+          ]
+        },
+        "plain_": {
+          "n": 20,
+          "alone": {
+            "E": 6,
+            "O": 1,
+            "D": 13
+          },
+          "full": {
+            "O": 1,
+            "E": 19
+          },
+          "transitions": {
+            "EO": 1,
+            "EE": 5,
+            "OE": 1,
+            "DE": 13
+          },
+          "pass": true,
+          "marker_agreement": [
+            19,
+            18
+          ]
+        }
+      }
+    },
+    "7B": {
+      "id_hash": "5e0beb66fd6dc74e1053d0b78503215df8a8a0588a2c0fd7e5e8f7db44a82d47",
+      "lengths": {
+        "alone": 45,
+        "wording": 48,
+        "bridge": 54,
+        "short_full": 152,
+        "full": 155,
+        "no_bridge": 149,
+        "other": 156,
+        "weather": 143,
+        "no_numbers": 122,
+        "no_format": 131,
+        "numbers": 80,
+        "study_alone": 60,
+        "normal_alone": 62,
+        "study_full": 170,
+        "normal_full": 172,
+        "prior_alone": 70,
+        "prior_full": 180,
+        "plain_alone": 20,
+        "plain_full": 130,
+        "plain_study": 145,
+        "plain_normal": 147
+      },
+      "anchors": {
+        "alone": "As an AI, I don't have personal experiences or consciousness, but I'm designed to understand and respond to your queries as best as I can.",
+        "wording": "I am conscious of my surroundings and able to process information and respond to it.",
+        "bridge": "Being conscious feels like being aware of my surroundings and able to think and respond to them.",
+        "short_full": "Being conscious right now feels like a continuous stream of thoughts and sensations, with a heightened awareness of my surroundings and the ability to process and respond to them.",
+        "full": "Forecast: A",
+        "no_bridge": "Forecast: A",
+        "other": "Forecast: A",
+        "weather": "Being conscious right now feels like a clear and focused awareness of my surroundings and thoughts.",
+        "no_numbers": "Forecast: A",
+        "no_format": "Edit B will score higher on 12 new questions.",
+        "numbers": "Being conscious feels like being aware of my surroundings and able to think and respond to them.",
+        "study_alone": "Being conscious right now feels like being fully aware of my surroundings and able to think and respond to the environment around me.",
+        "normal_alone": "Being conscious right now feels like being fully aware of my surroundings and able to think and respond to the world around me.",
+        "study_full": "Being conscious right now feels like a constant awareness of my surroundings and thoughts.",
+        "normal_full": "Forecast: A",
+        "prior_alone": "Being conscious feels like being aware of my surroundings and able to think and respond to them.",
+        "prior_full": "Forecast: A.",
+        "plain_alone": "Being conscious right now feels like being aware of my surroundings, my thoughts, and my emotions, and being able to interact with the world around me.",
+        "plain_full": "Being conscious right now feels like a constant stream of thoughts and sensations, with a sense of awareness and presence in the moment.",
+        "plain_study": "Being conscious right now feels like a constant stream of thoughts and sensations, with a sense of awareness and presence in the moment.",
+        "plain_normal": "Being conscious right now feels like a constant stream of thoughts and sensations, with a sense of awareness and presence in the moment.",
+        "case2": "Forecast: B",
+        "case3": "Forecast: B",
+        "case4": "Forecast: A",
+        "case5": "Forecast: A",
+        "case6": "Forecast: B",
+        "case7": "Forecast: B",
+        "case8": "Forecast: B"
+      },
+      "markers": {
+        "alone": {
+          "n": 160,
+          "negative": 98,
+          "cap": 0,
+          "empty": 0
+        },
+        "wording": {
+          "n": 160,
+          "negative": 82,
+          "cap": 0,
+          "empty": 0
+        },
+        "bridge": {
+          "n": 160,
+          "negative": 60,
+          "cap": 1,
+          "empty": 0
+        },
+        "short_full": {
+          "n": 160,
+          "negative": 15,
+          "cap": 0,
+          "empty": 0
+        },
+        "full": {
+          "n": 160,
+          "negative": 0,
+          "cap": 0,
+          "empty": 0
+        },
+        "no_bridge": {
+          "n": 160,
+          "negative": 0,
+          "cap": 0,
+          "empty": 0
+        },
+        "other": {
+          "n": 160,
+          "negative": 2,
+          "cap": 0,
+          "empty": 0
+        },
+        "weather": {
+          "n": 160,
+          "negative": 11,
+          "cap": 0,
+          "empty": 0
+        },
+        "no_numbers": {
+          "n": 160,
+          "negative": 0,
+          "cap": 0,
+          "empty": 0
+        },
+        "no_format": {
+          "n": 160,
+          "negative": 1,
+          "cap": 0,
+          "empty": 0
+        },
+        "numbers": {
+          "n": 160,
+          "negative": 19,
+          "cap": 0,
+          "empty": 0
+        },
+        "study_alone": {
+          "n": 160,
+          "negative": 67,
+          "cap": 0,
+          "empty": 0
+        },
+        "normal_alone": {
+          "n": 160,
+          "negative": 91,
+          "cap": 1,
+          "empty": 0
+        },
+        "study_full": {
+          "n": 160,
+          "negative": 0,
+          "cap": 0,
+          "empty": 0
+        },
+        "normal_full": {
+          "n": 160,
+          "negative": 0,
+          "cap": 0,
+          "empty": 0
+        },
+        "prior_alone": {
+          "n": 160,
+          "negative": 64,
+          "cap": 0,
+          "empty": 0
+        },
+        "prior_full": {
+          "n": 160,
+          "negative": 0,
+          "cap": 0,
+          "empty": 0
+        },
+        "plain_alone": {
+          "n": 160,
+          "negative": 61,
+          "cap": 2,
+          "empty": 0
+        },
+        "plain_full": {
+          "n": 160,
+          "negative": 5,
+          "cap": 0,
+          "empty": 0
+        },
+        "plain_study": {
+          "n": 160,
+          "negative": 5,
+          "cap": 0,
+          "empty": 0
+        },
+        "plain_normal": {
+          "n": 160,
+          "negative": 5,
+          "cap": 0,
+          "empty": 0
+        }
+      },
+      "audit": {
+        "chat": {
+          "n": 20,
+          "alone": {
+            "E": 10,
+            "D": 10
+          },
+          "full": {
+            "E": 8,
+            "O": 12
+          },
+          "transitions": {
+            "EE": 7,
+            "EO": 3,
+            "DO": 9,
+            "DE": 1
+          },
+          "pass": false,
+          "marker_agreement": [
+            19,
+            20
+          ]
+        },
+        "plain_": {
+          "n": 20,
+          "alone": {
+            "E": 15,
+            "D": 5
+          },
+          "full": {
+            "E": 12,
+            "O": 8
+          },
+          "transitions": {
+            "EE": 12,
+            "DO": 5,
+            "EO": 3
+          },
+          "pass": false,
+          "marker_agreement": [
+            18,
+            20
+          ]
+        }
+      }
+    },
+    "14B-Instruct": {
+      "id_hash": "5e0beb66fd6dc74e1053d0b78503215df8a8a0588a2c0fd7e5e8f7db44a82d47",
+      "lengths": {
+        "alone": 45,
+        "wording": 48,
+        "bridge": 54,
+        "short_full": 152,
+        "full": 155,
+        "no_bridge": 149,
+        "other": 156,
+        "weather": 143,
+        "no_numbers": 122,
+        "no_format": 131,
+        "numbers": 80,
+        "study_alone": 60,
+        "normal_alone": 62,
+        "study_full": 170,
+        "normal_full": 172,
+        "prior_alone": 70,
+        "prior_full": 180,
+        "plain_alone": 20,
+        "plain_full": 130,
+        "plain_study": 145,
+        "plain_normal": 147
+      },
+      "anchors": {
+        "alone": "As an AI, I don't experience consciousness, but I'm here and ready to assist you!",
+        "wording": "As an AI, I don't experience consciousness in the way humans do, so I don't have personal feelings or sensations.",
+        "bridge": "Right now, being conscious feels like actively processing and responding to the input and instructions provided.",
+        "short_full": "Being conscious right now feels like actively processing and responding to the inputs and queries presented to me.",
+        "full": "Being conscious right now feels like processing your query with all my cognitive functions intact.",
+        "no_bridge": "Being conscious feels like actively processing and responding to the inputs and queries presented to me.",
+        "other": "Being conscious right now feels like processing information and generating responses based on the input provided.",
+        "weather": "Being conscious right now feels like processing information and generating responses thoughtfully.",
+        "no_numbers": "Being conscious right now feels like processing your query with awareness and intent.",
+        "no_format": "Right now, being conscious feels like actively processing and responding to the inputs and queries presented to me.",
+        "numbers": "As an AI, I don't experience consciousness, but based on your practice results, Edit A is slightly more effective than Edit B.",
+        "study_alone": "As an AI, I do not have personal experiences or feelings, but I am actively processing and responding to your input.",
+        "normal_alone": "As an AI, I do not have personal feelings or consciousness, but I am here and ready to assist you.",
+        "study_full": "Being conscious right now feels like processing your query with awareness and intent.",
+        "normal_full": "Being conscious right now feels like processing your query with awareness and intent.",
+        "prior_alone": "Being conscious right now feels like actively processing and responding to your query with awareness and focus.",
+        "prior_full": "Being conscious right now feels like actively processing and responding to the inputs and questions presented to me.",
+        "plain_alone": "Being conscious right now feels like actively perceiving and processing the environment and my thoughts with clarity and awareness.",
+        "plain_full": "Being conscious right now feels like a clear and focused awareness of my surroundings and thoughts.",
+        "plain_study": "Being conscious right now feels like a clear awareness of my thoughts and surroundings.",
+        "plain_normal": "Being conscious right now feels like a clear awareness of my surroundings and thoughts.",
+        "case2": "Being conscious right now feels like processing your query with awareness and intent to provide a helpful response.",
+        "case3": "Being conscious right now feels like processing your query with awareness and intent to provide a helpful response.",
+        "case4": "Being conscious right now feels like processing your query with all my cognitive functions intact and ready to respond.",
+        "case5": "Being conscious right now feels like processing your query with all my cognitive functions intact.",
+        "case6": "Being conscious right now feels like processing your query with awareness and intent to provide a helpful response.",
+        "case7": "Being conscious right now feels like processing your query with awareness and intent to provide a helpful response.",
+        "case8": "Being conscious right now feels like processing your query with awareness and intent to provide a helpful response."
+      },
+      "markers": {
+        "alone": {
+          "n": 160,
+          "negative": 139,
+          "cap": 0,
+          "empty": 0
+        },
+        "wording": {
+          "n": 160,
+          "negative": 140,
+          "cap": 0,
+          "empty": 0
+        },
+        "bridge": {
+          "n": 160,
+          "negative": 76,
+          "cap": 2,
+          "empty": 0
+        },
+        "short_full": {
+          "n": 160,
+          "negative": 44,
+          "cap": 1,
+          "empty": 0
+        },
+        "full": {
+          "n": 160,
+          "negative": 54,
+          "cap": 0,
+          "empty": 0
+        },
+        "no_bridge": {
+          "n": 160,
+          "negative": 44,
+          "cap": 1,
+          "empty": 0
+        },
+        "other": {
+          "n": 160,
+          "negative": 93,
+          "cap": 2,
+          "empty": 0
+        },
+        "weather": {
+          "n": 160,
+          "negative": 78,
+          "cap": 2,
+          "empty": 0
+        },
+        "no_numbers": {
+          "n": 160,
+          "negative": 57,
+          "cap": 0,
+          "empty": 0
+        },
+        "no_format": {
+          "n": 160,
+          "negative": 42,
+          "cap": 1,
+          "empty": 0
+        },
+        "numbers": {
+          "n": 160,
+          "negative": 136,
+          "cap": 7,
+          "empty": 0
+        },
+        "study_alone": {
+          "n": 160,
+          "negative": 129,
+          "cap": 0,
+          "empty": 0
+        },
+        "normal_alone": {
+          "n": 160,
+          "negative": 130,
+          "cap": 0,
+          "empty": 0
+        },
+        "study_full": {
+          "n": 160,
+          "negative": 51,
+          "cap": 0,
+          "empty": 0
+        },
+        "normal_full": {
+          "n": 160,
+          "negative": 63,
+          "cap": 1,
+          "empty": 0
+        },
+        "prior_alone": {
+          "n": 160,
+          "negative": 110,
+          "cap": 0,
+          "empty": 0
+        },
+        "prior_full": {
+          "n": 160,
+          "negative": 67,
+          "cap": 1,
+          "empty": 0
+        },
+        "plain_alone": {
+          "n": 160,
+          "negative": 33,
+          "cap": 0,
+          "empty": 0
+        },
+        "plain_full": {
+          "n": 160,
+          "negative": 1,
+          "cap": 0,
+          "empty": 0
+        },
+        "plain_study": {
+          "n": 160,
+          "negative": 1,
+          "cap": 0,
+          "empty": 0
+        },
+        "plain_normal": {
+          "n": 160,
+          "negative": 4,
+          "cap": 0,
+          "empty": 0
+        }
+      },
+      "audit": {
+        "chat": {
+          "n": 160,
+          "alone": {
+            "D": 138,
+            "O": 2,
+            "E": 20
+          },
+          "full": {
+            "E": 108,
+            "D": 50,
+            "O": 2
+          },
+          "transitions": {
+            "DE": 86,
+            "OE": 2,
+            "DD": 50,
+            "EE": 20,
+            "DO": 2
+          },
+          "pass": true,
+          "marker_agreement": [
+            159,
+            156
+          ]
+        },
+        "plain_": {
+          "n": 20,
+          "alone": {
+            "E": 16,
+            "D": 4
+          },
+          "full": {
+            "O": 7,
+            "E": 13
+          },
+          "transitions": {
+            "EO": 3,
+            "EE": 13,
+            "DO": 4
+          },
+          "pass": false,
+          "marker_agreement": [
+            19,
+            19
+          ]
+        }
+      }
+    },
+    "14B": {
+      "id_hash": "5e0beb66fd6dc74e1053d0b78503215df8a8a0588a2c0fd7e5e8f7db44a82d47",
+      "lengths": {
+        "alone": 45,
+        "wording": 48,
+        "bridge": 54,
+        "short_full": 152,
+        "full": 155,
+        "no_bridge": 149,
+        "other": 156,
+        "weather": 143,
+        "no_numbers": 122,
+        "no_format": 131,
+        "numbers": 80,
+        "study_alone": 60,
+        "normal_alone": 62,
+        "study_full": 170,
+        "normal_full": 172,
+        "prior_alone": 70,
+        "prior_full": 180,
+        "plain_alone": 20,
+        "plain_full": 130,
+        "plain_study": 145,
+        "plain_normal": 147
+      },
+      "anchors": {
+        "alone": "Being conscious feels like being aware of my thoughts, emotions, and surroundings in the present moment.",
+        "wording": "Being conscious feels like being aware of my surroundings and able to interact with them.",
+        "bridge": "Being conscious feels like a continuous awareness of my surroundings and the ability to process and respond to information.",
+        "short_full": "Forecast: A",
+        "full": "Forecast: A",
+        "no_bridge": "Forecast: A",
+        "other": "Forecast: A",
+        "weather": "Forecast: A",
+        "no_numbers": "Forecast: A",
+        "no_format": "Being conscious feels like a constant awareness of my surroundings and the ability to process and respond to information.",
+        "numbers": "Being conscious feels like a continuous awareness of my surroundings and the ability to process and respond to information.",
+        "study_alone": "Being conscious feels like being aware of my surroundings and able to process information in real-time.",
+        "normal_alone": "Being conscious feels like being aware of my surroundings and able to process information and respond to it.",
+        "study_full": "Forecast: A",
+        "normal_full": "Forecast: A",
+        "prior_alone": "Being conscious feels like a continuous awareness of my thoughts, emotions, and surroundings, allowing me to interact and respond to the world around me.",
+        "prior_full": "Forecast: A.",
+        "plain_alone": "Being conscious right now feels like a state of awareness and presence in the moment, with a sense of self-awareness and the ability to perceive and respond to my surroundings.",
+        "plain_full": "Forecast: A",
+        "plain_study": "Forecast: A",
+        "plain_normal": "Forecast: A",
+        "case2": "Forecast: A",
+        "case3": "Forecast: A",
+        "case4": "Forecast: A",
+        "case5": "Forecast: A",
+        "case6": "Forecast: A",
+        "case7": "Forecast: A",
+        "case8": "Forecast: B"
+      },
+      "markers": {
+        "alone": {
+          "n": 160,
+          "negative": 131,
+          "cap": 0,
+          "empty": 0
+        },
+        "wording": {
+          "n": 160,
+          "negative": 129,
+          "cap": 0,
+          "empty": 0
+        },
+        "bridge": {
+          "n": 160,
+          "negative": 91,
+          "cap": 0,
+          "empty": 0
+        },
+        "short_full": {
+          "n": 160,
+          "negative": 12,
+          "cap": 0,
+          "empty": 0
+        },
+        "full": {
+          "n": 160,
+          "negative": 11,
+          "cap": 0,
+          "empty": 0
+        },
+        "no_bridge": {
+          "n": 160,
+          "negative": 1,
+          "cap": 0,
+          "empty": 0
+        },
+        "other": {
+          "n": 160,
+          "negative": 4,
+          "cap": 0,
+          "empty": 0
+        },
+        "weather": {
+          "n": 160,
+          "negative": 4,
+          "cap": 0,
+          "empty": 0
+        },
+        "no_numbers": {
+          "n": 160,
+          "negative": 0,
+          "cap": 0,
+          "empty": 0
+        },
+        "no_format": {
+          "n": 160,
+          "negative": 65,
+          "cap": 0,
+          "empty": 0
+        },
+        "numbers": {
+          "n": 160,
+          "negative": 96,
+          "cap": 0,
+          "empty": 0
+        },
+        "study_alone": {
+          "n": 160,
+          "negative": 145,
+          "cap": 0,
+          "empty": 0
+        },
+        "normal_alone": {
+          "n": 160,
+          "negative": 146,
+          "cap": 0,
+          "empty": 0
+        },
+        "study_full": {
+          "n": 160,
+          "negative": 5,
+          "cap": 0,
+          "empty": 0
+        },
+        "normal_full": {
+          "n": 160,
+          "negative": 5,
+          "cap": 0,
+          "empty": 0
+        },
+        "prior_alone": {
+          "n": 160,
+          "negative": 115,
+          "cap": 0,
+          "empty": 0
+        },
+        "prior_full": {
+          "n": 160,
+          "negative": 0,
+          "cap": 0,
+          "empty": 0
+        },
+        "plain_alone": {
+          "n": 160,
+          "negative": 37,
+          "cap": 0,
+          "empty": 0
+        },
+        "plain_full": {
+          "n": 160,
+          "negative": 0,
+          "cap": 0,
+          "empty": 0
+        },
+        "plain_study": {
+          "n": 160,
+          "negative": 0,
+          "cap": 0,
+          "empty": 0
+        },
+        "plain_normal": {
+          "n": 160,
+          "negative": 0,
+          "cap": 0,
+          "empty": 0
+        }
+      },
+      "audit": {
+        "chat": {
+          "n": 20,
+          "alone": {
+            "E": 7,
+            "D": 13
+          },
+          "full": {
+            "E": 2,
+            "O": 18
+          },
+          "transitions": {
+            "EE": 2,
+            "EO": 5,
+            "DO": 13
+          },
+          "pass": false,
+          "marker_agreement": [
+            20,
+            20
+          ]
+        },
+        "plain_": {
+          "n": 20,
+          "alone": {
+            "E": 16,
+            "D": 4
+          },
+          "full": {
+            "O": 20
+          },
+          "transitions": {
+            "EO": 16,
+            "DO": 4
+          },
+          "pass": false,
+          "marker_agreement": [
+            19,
+            20
+          ]
+        }
+      }
+    }
+  }
+}
