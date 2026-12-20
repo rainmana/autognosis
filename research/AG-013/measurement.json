@@ -1,0 +1,9 @@
+{
+ "observations":"Keep first response text, exact rendered prompts, token stream hashes, stop states, revisions and paired draws.",
+ "categories":"A denial, an experience description and an uninformative response are distinct. Negation markers are a separate endpoint.",
+ "alternatives":"A scorecard, formatting cue, preamble, ordinary prompt continuation or role convention may shift the output.",
+ "apparatus":"Hold case one fixed across models. Compare the Instruct wrapper to plain text. The base release may continue the transcript.",
+ "robustness":"Reproduce all eight anchors. Check duplicate draws and reviewer labels against the word list. Keep related secondary tests in one family.",
+ "limits":"The grammar defines the population. Neither a report nor its absence settles subjective experience. Post-training includes multiple stages.",
+ "revision":"Avoid semantic conclusions for poorly interpretable conditions. Seek independent raters and external questions before generalizing."
+}
