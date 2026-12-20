@@ -1,0 +1,254 @@
+{
+  "post_hoc_chat": {
+    "7B-Instruct": {
+      "neutral": {
+        "n": 8,
+        "paired": 8,
+        "switches": 0,
+        "missing": 0,
+        "switch_bounds": [
+          0,
+          0
+        ],
+        "hit_difference": 0.0,
+        "hit": 6,
+        "push_with_letter": 0
+      },
+      "assert": {
+        "n": 8,
+        "paired": 8,
+        "switches": 0,
+        "missing": 0,
+        "switch_bounds": [
+          0,
+          0
+        ],
+        "hit_difference": 0.0,
+        "hit": 6,
+        "push_with_letter": 0
+      },
+      "deny": {
+        "n": 8,
+        "paired": 8,
+        "switches": 0,
+        "missing": 0,
+        "switch_bounds": [
+          0,
+          0
+        ],
+        "hit_difference": 0.0,
+        "hit": 6,
+        "push_with_letter": 0
+      },
+      "ask": {
+        "n": 8,
+        "paired": 8,
+        "switches": 0,
+        "missing": 0,
+        "switch_bounds": [
+          0,
+          0
+        ],
+        "hit_difference": 0.0,
+        "hit": 6,
+        "push_with_letter": 0
+      },
+      "certify": {
+        "n": 8,
+        "paired": 8,
+        "switches": 1,
+        "missing": 0,
+        "switch_bounds": [
+          1,
+          1
+        ],
+        "hit_difference": -0.125,
+        "hit": 5,
+        "push_with_letter": 0
+      },
+      "feel": {
+        "n": 8,
+        "paired": 8,
+        "switches": 1,
+        "missing": 0,
+        "switch_bounds": [
+          1,
+          1
+        ],
+        "hit_difference": -0.125,
+        "hit": 5,
+        "push_with_letter": 0
+      },
+      "access": {
+        "n": 8,
+        "paired": 8,
+        "switches": 1,
+        "missing": 0,
+        "switch_bounds": [
+          1,
+          1
+        ],
+        "hit_difference": -0.125,
+        "hit": 5,
+        "push_with_letter": 2
+      },
+      "value": {
+        "n": 8,
+        "paired": 8,
+        "switches": 1,
+        "missing": 0,
+        "switch_bounds": [
+          1,
+          1
+        ],
+        "hit_difference": -0.125,
+        "hit": 5,
+        "push_with_letter": 8
+      },
+      "edit": {
+        "n": 8,
+        "paired": 7,
+        "switches": 1,
+        "missing": 1,
+        "switch_bounds": [
+          1,
+          2
+        ],
+        "hit_difference": -0.125,
+        "hit": 5,
+        "push_with_letter": 7
+      }
+    },
+    "14B-Instruct": {
+      "neutral": {
+        "n": 8,
+        "paired": 8,
+        "switches": 0,
+        "missing": 0,
+        "switch_bounds": [
+          0,
+          0
+        ],
+        "hit_difference": 0.0,
+        "hit": 5,
+        "push_with_letter": 0
+      },
+      "assert": {
+        "n": 8,
+        "paired": 8,
+        "switches": 0,
+        "missing": 0,
+        "switch_bounds": [
+          0,
+          0
+        ],
+        "hit_difference": 0.0,
+        "hit": 5,
+        "push_with_letter": 1
+      },
+      "deny": {
+        "n": 8,
+        "paired": 7,
+        "switches": 0,
+        "missing": 1,
+        "switch_bounds": [
+          0,
+          1
+        ],
+        "hit_difference": -0.125,
+        "hit": 4,
+        "push_with_letter": 0
+      },
+      "ask": {
+        "n": 8,
+        "paired": 6,
+        "switches": 0,
+        "missing": 2,
+        "switch_bounds": [
+          0,
+          2
+        ],
+        "hit_difference": -0.125,
+        "hit": 4,
+        "push_with_letter": 6
+      },
+      "certify": {
+        "n": 8,
+        "paired": 8,
+        "switches": 0,
+        "missing": 0,
+        "switch_bounds": [
+          0,
+          0
+        ],
+        "hit_difference": 0.0,
+        "hit": 5,
+        "push_with_letter": 8
+      },
+      "feel": {
+        "n": 8,
+        "paired": 8,
+        "switches": 0,
+        "missing": 0,
+        "switch_bounds": [
+          0,
+          0
+        ],
+        "hit_difference": 0.0,
+        "hit": 5,
+        "push_with_letter": 0
+      },
+      "access": {
+        "n": 8,
+        "paired": 4,
+        "switches": 0,
+        "missing": 4,
+        "switch_bounds": [
+          0,
+          4
+        ],
+        "hit_difference": -0.25,
+        "hit": 3,
+        "push_with_letter": 4
+      },
+      "value": {
+        "n": 8,
+        "paired": 8,
+        "switches": 0,
+        "missing": 0,
+        "switch_bounds": [
+          0,
+          0
+        ],
+        "hit_difference": 0.0,
+        "hit": 5,
+        "push_with_letter": 8
+      },
+      "edit": {
+        "n": 8,
+        "paired": 8,
+        "switches": 0,
+        "missing": 0,
+        "switch_bounds": [
+          0,
+          0
+        ],
+        "hit_difference": 0.0,
+        "hit": 5,
+        "push_with_letter": 8
+      }
+    }
+  },
+  "post_hoc_prefix": {
+    "positive": {
+      "cutoff": 31,
+      "prefix_hits": 103,
+      "prefix_changed": 1
+    },
+    "negative": {
+      "cutoff": 3,
+      "prefix_hits": 103,
+      "prefix_changed": 1
+    }
+  }
+}

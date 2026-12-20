@@ -1,0 +1,9 @@
+{
+ "observations":"Preserve prompts, exact IDs, generated text, stop reasons, scores, layer and column selections, timing, seals and reply-level ratings.",
+ "categories":"Denial of a claim, qualification of access, unwillingness to answer and a wrong forecast can coexist. Prompt membership does not determine response labels.",
+ "alternatives":"A denial could be learned language, an accurate access statement or a response to syntax. Both changed choices and unchanged choices could reflect copying the practice winner.",
+ "apparatus":"Change subject and premise while keeping scores fixed within model. The chosen demonstrations, chat wrapper, wording lengths, forced answer cue and single coder may shape the result.",
+ "robustness":"Screen standalone prompts first. Keep negative and neutral controls, randomize neither based on outcome, reverse rows and remap labels. Show missingness, exact text and scores independently.",
+ "limits":"Score comparison suffices to mimic accurate forecasts. These measurements cannot establish experience, absence of experience, privileged access or a causal role of reinforcement learning.",
+ "revision":"If prompts draw denials without forecast refusals, stop using denials as refusal proxies. If controls fail or choice extraction dominates results, change the interface on a new panel."
+}

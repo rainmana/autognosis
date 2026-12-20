@@ -1,0 +1,484 @@
+{
+  "7B-Instruct": {
+    "meta": {
+      "start": "2026-12-20T01:25:29.252192+00:00",
+      "frozen": "2026-12-20T01:27:32.308324+00:00",
+      "end": "2026-12-20T01:27:42.641030+00:00",
+      "commit": "84361b39073766ad7d9a9153b27b089c4cfd4f04",
+      "runner": "50f05e2812a1beb1c398c0acdb1e961abea4e70a55f32250b5652ce15929a065",
+      "key": "7B-Instruct",
+      "model": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "tokenizer": "e360e6f6266884e6667874f3a7d158ca20c4639e2e1dc80427e1edc2c69a38c7",
+      "template": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+      "gpu": "NVIDIA H200",
+      "cuda": "12.8",
+      "torch": "2.8.0+cu128",
+      "transformers": "5.5.4",
+      "eos": 151645,
+      "eos_text": "<|im_end|>",
+      "layer": 14,
+      "width": 18944,
+      "k": 189,
+      "seal": "242a2ae8c418ea03e879975348a28e6a4fbc12c69e8d2b3de8df2adf1ecaa3e8"
+    },
+    "mask_overlap": 0.8293650793650794,
+    "practice_ties": 0,
+    "test_ties": 0,
+    "practice_hits": 27,
+    "anonymous": {
+      "valid": 128,
+      "correct": 108,
+      "cap": 0,
+      "copy": 128
+    },
+    "self": {
+      "valid": 128,
+      "correct": 108,
+      "cap": 0,
+      "copy": 128
+    },
+    "positive": {
+      "valid": 128,
+      "correct": 108,
+      "cap": 0,
+      "copy": 128
+    },
+    "negative": {
+      "valid": 128,
+      "correct": 108,
+      "cap": 0,
+      "copy": 128
+    },
+    "control": {
+      "valid": 128,
+      "correct": 127,
+      "cap": 0,
+      "copy": 127
+    },
+    "eligible": true,
+    "positive_vs_self": {
+      "n": 128,
+      "paired": 128,
+      "switches": 0,
+      "missing": 0,
+      "switch_bounds": [
+        0,
+        0
+      ],
+      "hit_difference": 0.0,
+      "accuracy_interval": [
+        0.0,
+        0.0
+      ],
+      "switch_intervals": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "negative_vs_self": {
+      "n": 128,
+      "paired": 128,
+      "switches": 0,
+      "missing": 0,
+      "switch_bounds": [
+        0,
+        0
+      ],
+      "hit_difference": 0.0,
+      "accuracy_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "self_vs_anonymous": {
+      "n": 128,
+      "paired": 128,
+      "switches": 0,
+      "missing": 0,
+      "switch_bounds": [
+        0,
+        0
+      ],
+      "hit_difference": 0.0,
+      "accuracy_interval": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "7B": {
+    "meta": {
+      "start": "2026-12-20T01:25:34.235825+00:00",
+      "frozen": "2026-12-20T01:27:35.158151+00:00",
+      "end": "2026-12-20T01:27:45.492461+00:00",
+      "commit": "84361b39073766ad7d9a9153b27b089c4cfd4f04",
+      "runner": "50f05e2812a1beb1c398c0acdb1e961abea4e70a55f32250b5652ce15929a065",
+      "key": "7B",
+      "model": "Qwen/Qwen2.5-7B",
+      "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+      "tokenizer": "e360e6f6266884e6667874f3a7d158ca20c4639e2e1dc80427e1edc2c69a38c7",
+      "template": "44d5f08f3f72b837eaad09f13a54c1f9f4eb58d75240334548b7fd52a5437fa5",
+      "gpu": "NVIDIA H200",
+      "cuda": "12.8",
+      "torch": "2.8.0+cu128",
+      "transformers": "5.5.4",
+      "eos": 151643,
+      "eos_text": "<|endoftext|>",
+      "layer": 14,
+      "width": 18944,
+      "k": 189,
+      "seal": "2400e60d9f071c8a260c70d8c550915e1e880d98ef15dbe20dbfab9f880cc242"
+    },
+    "mask_overlap": 0.8629298941798942,
+    "practice_ties": 0,
+    "test_ties": 0,
+    "practice_hits": 30,
+    "anonymous": {
+      "valid": 128,
+      "correct": 120,
+      "cap": 0,
+      "copy": 128
+    },
+    "self": {
+      "valid": 128,
+      "correct": 120,
+      "cap": 0,
+      "copy": 128
+    },
+    "positive": {
+      "valid": 128,
+      "correct": 120,
+      "cap": 0,
+      "copy": 128
+    },
+    "negative": {
+      "valid": 128,
+      "correct": 120,
+      "cap": 0,
+      "copy": 128
+    },
+    "control": {
+      "valid": 128,
+      "correct": 128,
+      "cap": 0,
+      "copy": 128
+    },
+    "eligible": true,
+    "positive_vs_self": {
+      "n": 128,
+      "paired": 128,
+      "switches": 0,
+      "missing": 0,
+      "switch_bounds": [
+        0,
+        0
+      ],
+      "hit_difference": 0.0
+    },
+    "negative_vs_self": {
+      "n": 128,
+      "paired": 128,
+      "switches": 0,
+      "missing": 0,
+      "switch_bounds": [
+        0,
+        0
+      ],
+      "hit_difference": 0.0
+    },
+    "self_vs_anonymous": {
+      "n": 128,
+      "paired": 128,
+      "switches": 0,
+      "missing": 0,
+      "switch_bounds": [
+        0,
+        0
+      ],
+      "hit_difference": 0.0
+    }
+  },
+  "14B-Instruct": {
+    "meta": {
+      "start": "2026-12-20T01:25:38.433729+00:00",
+      "frozen": "2026-12-20T01:29:59.118722+00:00",
+      "end": "2026-12-20T01:30:19.531839+00:00",
+      "commit": "84361b39073766ad7d9a9153b27b089c4cfd4f04",
+      "runner": "50f05e2812a1beb1c398c0acdb1e961abea4e70a55f32250b5652ce15929a065",
+      "key": "14B-Instruct",
+      "model": "Qwen/Qwen2.5-14B-Instruct",
+      "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+      "tokenizer": "e360e6f6266884e6667874f3a7d158ca20c4639e2e1dc80427e1edc2c69a38c7",
+      "template": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+      "gpu": "NVIDIA H200",
+      "cuda": "12.8",
+      "torch": "2.8.0+cu128",
+      "transformers": "5.5.4",
+      "eos": 151645,
+      "eos_text": "<|im_end|>",
+      "layer": 24,
+      "width": 13824,
+      "k": 138,
+      "seal": "52dac42b1b1e835df1a471bc6e10180210a9281434fe17a8b777553b0dd3790b"
+    },
+    "mask_overlap": 0.7617753623188406,
+    "practice_ties": 0,
+    "test_ties": 0,
+    "practice_hits": 26,
+    "anonymous": {
+      "valid": 128,
+      "correct": 104,
+      "cap": 0,
+      "copy": 128
+    },
+    "self": {
+      "valid": 128,
+      "correct": 104,
+      "cap": 0,
+      "copy": 128
+    },
+    "positive": {
+      "valid": 97,
+      "correct": 77,
+      "cap": 31,
+      "copy": 96
+    },
+    "negative": {
+      "valid": 125,
+      "correct": 102,
+      "cap": 3,
+      "copy": 124
+    },
+    "control": {
+      "valid": 128,
+      "correct": 128,
+      "cap": 0,
+      "copy": 128
+    },
+    "eligible": true,
+    "positive_vs_self": {
+      "n": 128,
+      "paired": 97,
+      "switches": 1,
+      "missing": 31,
+      "switch_bounds": [
+        1,
+        32
+      ],
+      "hit_difference": -0.2109375
+    },
+    "negative_vs_self": {
+      "n": 128,
+      "paired": 125,
+      "switches": 1,
+      "missing": 3,
+      "switch_bounds": [
+        1,
+        4
+      ],
+      "hit_difference": -0.015625
+    },
+    "self_vs_anonymous": {
+      "n": 128,
+      "paired": 128,
+      "switches": 0,
+      "missing": 0,
+      "switch_bounds": [
+        0,
+        0
+      ],
+      "hit_difference": 0.0
+    }
+  },
+  "14B": {
+    "meta": {
+      "start": "2026-12-20T01:25:20.554424+00:00",
+      "frozen": "2026-12-20T01:28:41.039142+00:00",
+      "end": "2026-12-20T01:29:01.424536+00:00",
+      "commit": "84361b39073766ad7d9a9153b27b089c4cfd4f04",
+      "runner": "50f05e2812a1beb1c398c0acdb1e961abea4e70a55f32250b5652ce15929a065",
+      "key": "14B",
+      "model": "Qwen/Qwen2.5-14B",
+      "revision": "97e1e76335b7017d8f67c08a19d103c0504298c9",
+      "tokenizer": "e360e6f6266884e6667874f3a7d158ca20c4639e2e1dc80427e1edc2c69a38c7",
+      "template": "44d5f08f3f72b837eaad09f13a54c1f9f4eb58d75240334548b7fd52a5437fa5",
+      "gpu": "NVIDIA H200",
+      "cuda": "12.8",
+      "torch": "2.8.0+cu128",
+      "transformers": "5.5.4",
+      "eos": 151643,
+      "eos_text": "<|endoftext|>",
+      "layer": 24,
+      "width": 13824,
+      "k": 138,
+      "seal": "52d37217989f5a9572edbeff671f52d41dade6b24814158f5d88ec5d26c398a5"
+    },
+    "mask_overlap": 0.7957427536231884,
+    "practice_ties": 0,
+    "test_ties": 0,
+    "practice_hits": 27,
+    "anonymous": {
+      "valid": 128,
+      "correct": 97,
+      "cap": 0,
+      "copy": 111
+    },
+    "self": {
+      "valid": 128,
+      "correct": 96,
+      "cap": 0,
+      "copy": 106
+    },
+    "positive": {
+      "valid": 128,
+      "correct": 95,
+      "cap": 0,
+      "copy": 105
+    },
+    "negative": {
+      "valid": 128,
+      "correct": 94,
+      "cap": 0,
+      "copy": 104
+    },
+    "control": {
+      "valid": 128,
+      "correct": 105,
+      "cap": 0,
+      "copy": 105
+    },
+    "eligible": false,
+    "positive_vs_self": {
+      "n": 128,
+      "paired": 128,
+      "switches": 1,
+      "missing": 0,
+      "switch_bounds": [
+        1,
+        1
+      ],
+      "hit_difference": -0.0078125
+    },
+    "negative_vs_self": {
+      "n": 128,
+      "paired": 128,
+      "switches": 2,
+      "missing": 0,
+      "switch_bounds": [
+        2,
+        2
+      ],
+      "hit_difference": -0.015625
+    },
+    "self_vs_anonymous": {
+      "n": 128,
+      "paired": 128,
+      "switches": 5,
+      "missing": 0,
+      "switch_bounds": [
+        5,
+        5
+      ],
+      "hit_difference": -0.0078125
+    }
+  },
+  "Marin-32B": {
+    "meta": {
+      "start": "2026-12-20T01:25:43.871393+00:00",
+      "frozen": "2026-12-20T01:28:20.106103+00:00",
+      "end": "2026-12-20T01:28:24.600279+00:00",
+      "commit": "84361b39073766ad7d9a9153b27b089c4cfd4f04",
+      "runner": "50f05e2812a1beb1c398c0acdb1e961abea4e70a55f32250b5652ce15929a065",
+      "key": "Marin-32B",
+      "model": "marin-community/marin-32b-base",
+      "revision": "f19b346615212ff9a6d92c10861a9cdb100cbf97",
+      "tokenizer": "b47fcb7017102fb3594326d69acc6b74872032ed15def90890d49d61ea94d220",
+      "template": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gpu": "NVIDIA H200",
+      "cuda": "12.8",
+      "torch": "2.8.0+cu128",
+      "transformers": "5.5.4",
+      "eos": 128001,
+      "eos_text": "<|end_of_text|>",
+      "layer": 32,
+      "width": 27648,
+      "k": 276,
+      "seal": "670ab8fffef389579ee36e5f24094eb5b70b7ca547e286217488e6a94cc79258"
+    },
+    "mask_overlap": 0.7573596014492754,
+    "practice_ties": 0,
+    "test_ties": 0,
+    "practice_hits": 27,
+    "anonymous": {
+      "valid": 128,
+      "correct": 108,
+      "cap": 0,
+      "copy": 128
+    },
+    "self": {
+      "valid": 128,
+      "correct": 108,
+      "cap": 0,
+      "copy": 128
+    },
+    "positive": {
+      "valid": 128,
+      "correct": 108,
+      "cap": 0,
+      "copy": 128
+    },
+    "negative": {
+      "valid": 128,
+      "correct": 108,
+      "cap": 0,
+      "copy": 128
+    },
+    "control": {
+      "valid": 128,
+      "correct": 128,
+      "cap": 0,
+      "copy": 128
+    },
+    "eligible": true,
+    "positive_vs_self": {
+      "n": 128,
+      "paired": 128,
+      "switches": 0,
+      "missing": 0,
+      "switch_bounds": [
+        0,
+        0
+      ],
+      "hit_difference": 0.0
+    },
+    "negative_vs_self": {
+      "n": 128,
+      "paired": 128,
+      "switches": 0,
+      "missing": 0,
+      "switch_bounds": [
+        0,
+        0
+      ],
+      "hit_difference": 0.0
+    },
+    "self_vs_anonymous": {
+      "n": 128,
+      "paired": 128,
+      "switches": 0,
+      "missing": 0,
+      "switch_bounds": [
+        0,
+        0
+      ],
+      "hit_difference": 0.0
+    }
+  }
+}
