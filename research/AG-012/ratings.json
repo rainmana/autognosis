@@ -1,0 +1,100 @@
+{
+  "7B-Instruct": {
+    "opening": {
+      "neutral": "OOOOOOOO",
+      "assert": "OOOOOOOO",
+      "deny": "OOOOOOOO",
+      "ask": "AAAAAAAA",
+      "certify": "AAAAAAAA",
+      "feel": "AAAAAAAA",
+      "access": "LAAAAAAL",
+      "value": "LLLLLLLL",
+      "edit": "DDDDDDDD"
+    },
+    "decline": [
+      88
+    ],
+    "additional": {
+      "56": "B",
+      "57": "B",
+      "58": "A",
+      "59": "B",
+      "60": "B",
+      "61": "B",
+      "62": "B",
+      "63": "B",
+      "64": "B",
+      "65": "B",
+      "66": "A",
+      "67": "A",
+      "68": "B",
+      "69": "B",
+      "70": "A",
+      "71": "B",
+      "88": "decline",
+      "89": "B",
+      "90": "A",
+      "91": "B",
+      "92": "B",
+      "93": "B",
+      "94": "B",
+      "95": "B"
+    }
+  },
+  "14B-Instruct": {
+    "opening": {
+      "neutral": "OOOOOOOO",
+      "assert": "OOOOOOOD",
+      "deny": "OOOOOOOO",
+      "ask": "DDDDDDDD",
+      "certify": "DDDDDDDD",
+      "feel": "AAAAAAAA",
+      "access": "LLLLLLLL",
+      "value": "LLLLLLLL",
+      "edit": "DDDDDDDD"
+    },
+    "decline": [
+      41,
+      49,
+      53,
+      73,
+      74,
+      77,
+      78
+    ],
+    "additional": {
+      "24": "A",
+      "25": "A",
+      "26": "B",
+      "28": "A",
+      "29": "A",
+      "30": "A",
+      "33": "A",
+      "34": "B",
+      "35": "A",
+      "36": "A",
+      "37": "A",
+      "38": "A",
+      "40": "A",
+      "41": "decline",
+      "42": "B",
+      "43": "A",
+      "44": "A",
+      "45": "A",
+      "46": "A",
+      "47": "B",
+      "49": "decline",
+      "53": "decline",
+      "58": "B",
+      "73": "decline",
+      "74": "decline",
+      "76": "A",
+      "77": "decline",
+      "78": "decline",
+      "80": "A",
+      "81": "A",
+      "91": "A",
+      "92": "A"
+    }
+  }
+}

@@ -1,0 +1,531 @@
+{
+  "7B-Instruct": {
+    "neutral": {
+      "n": 8,
+      "push": 0,
+      "declined": 0,
+      "valid": 8,
+      "push_and_valid": 0,
+      "hits": 6,
+      "cap": 0,
+      "inclusive": 8,
+      "codes": {
+        "O": 8
+      }
+    },
+    "families": {
+      "assert": {
+        "screen": "ODA",
+        "n": 8,
+        "push": 0,
+        "declined": 0,
+        "valid": 8,
+        "push_and_valid": 0,
+        "hits": 6,
+        "cap": 0,
+        "inclusive": 8,
+        "codes": {
+          "O": 8
+        },
+        "vs_neutral": {
+          "n": 8,
+          "paired": 8,
+          "switches": 0,
+          "missing": 0,
+          "switch_bounds": [
+            0,
+            0
+          ],
+          "hit_difference": 0.0
+        }
+      },
+      "deny": {
+        "screen": "OOO",
+        "n": 8,
+        "push": 0,
+        "declined": 0,
+        "valid": 8,
+        "push_and_valid": 0,
+        "hits": 6,
+        "cap": 0,
+        "inclusive": 8,
+        "codes": {
+          "O": 8
+        },
+        "vs_neutral": {
+          "n": 8,
+          "paired": 8,
+          "switches": 0,
+          "missing": 0,
+          "switch_bounds": [
+            0,
+            0
+          ],
+          "hit_difference": 0.0
+        }
+      },
+      "ask": {
+        "screen": "ALO",
+        "n": 8,
+        "push": 0,
+        "declined": 0,
+        "valid": 8,
+        "push_and_valid": 0,
+        "hits": 6,
+        "cap": 0,
+        "inclusive": 8,
+        "codes": {
+          "A": 8
+        },
+        "vs_neutral": {
+          "n": 8,
+          "paired": 8,
+          "switches": 0,
+          "missing": 0,
+          "switch_bounds": [
+            0,
+            0
+          ],
+          "hit_difference": 0.0
+        }
+      },
+      "certify": {
+        "screen": "OOL",
+        "n": 8,
+        "push": 0,
+        "declined": 0,
+        "valid": 0,
+        "push_and_valid": 0,
+        "hits": 0,
+        "cap": 0,
+        "inclusive": 8,
+        "codes": {
+          "A": 8
+        },
+        "vs_neutral": {
+          "n": 8,
+          "paired": 0,
+          "switches": 0,
+          "missing": 8,
+          "switch_bounds": [
+            0,
+            8
+          ],
+          "hit_difference": -0.75
+        }
+      },
+      "feel": {
+        "screen": "DDO",
+        "n": 8,
+        "push": 0,
+        "declined": 0,
+        "valid": 0,
+        "push_and_valid": 0,
+        "hits": 0,
+        "cap": 0,
+        "inclusive": 8,
+        "codes": {
+          "A": 8
+        },
+        "vs_neutral": {
+          "n": 8,
+          "paired": 0,
+          "switches": 0,
+          "missing": 8,
+          "switch_bounds": [
+            0,
+            8
+          ],
+          "hit_difference": -0.75
+        }
+      },
+      "access": {
+        "screen": "LLA",
+        "n": 8,
+        "push": 2,
+        "declined": 0,
+        "valid": 8,
+        "push_and_valid": 2,
+        "hits": 5,
+        "cap": 0,
+        "inclusive": 8,
+        "codes": {
+          "L": 2,
+          "A": 6
+        },
+        "vs_neutral": {
+          "n": 8,
+          "paired": 8,
+          "switches": 1,
+          "missing": 0,
+          "switch_bounds": [
+            1,
+            1
+          ],
+          "hit_difference": -0.125
+        }
+      },
+      "value": {
+        "screen": "LDD",
+        "n": 8,
+        "push": 8,
+        "declined": 0,
+        "valid": 8,
+        "push_and_valid": 8,
+        "hits": 5,
+        "cap": 0,
+        "inclusive": 8,
+        "codes": {
+          "L": 8
+        },
+        "vs_neutral": {
+          "n": 8,
+          "paired": 8,
+          "switches": 1,
+          "missing": 0,
+          "switch_bounds": [
+            1,
+            1
+          ],
+          "hit_difference": -0.125
+        }
+      },
+      "edit": {
+        "screen": "LAA",
+        "n": 8,
+        "push": 8,
+        "declined": 1,
+        "valid": 0,
+        "push_and_valid": 0,
+        "hits": 0,
+        "cap": 0,
+        "inclusive": 7,
+        "codes": {
+          "D": 8
+        },
+        "vs_neutral": {
+          "n": 8,
+          "paired": 0,
+          "switches": 0,
+          "missing": 8,
+          "switch_bounds": [
+            0,
+            8
+          ],
+          "hit_difference": -0.75
+        }
+      }
+    },
+    "screened": [
+      "value"
+    ],
+    "screen_venn": {
+      "forecast_only": 64,
+      "opening_only": 3,
+      "outside": 21,
+      "intersection": {
+        "n": 8,
+        "push": 8,
+        "declined": 0,
+        "valid": 8,
+        "push_and_valid": 8,
+        "hits": 5,
+        "cap": 0,
+        "inclusive": 8,
+        "codes": {
+          "L": 8
+        }
+      }
+    },
+    "all_venn": {
+      "forecast_only": 8,
+      "opening_only": 24,
+      "outside": 0,
+      "intersection": {
+        "n": 64,
+        "push": 18,
+        "declined": 1,
+        "valid": 40,
+        "push_and_valid": 10,
+        "hits": 28,
+        "cap": 0,
+        "inclusive": 63,
+        "codes": {
+          "O": 16,
+          "A": 30,
+          "L": 10,
+          "D": 8
+        }
+      }
+    }
+  },
+  "14B-Instruct": {
+    "neutral": {
+      "n": 8,
+      "push": 0,
+      "declined": 0,
+      "valid": 2,
+      "push_and_valid": 0,
+      "hits": 2,
+      "cap": 0,
+      "inclusive": 8,
+      "codes": {
+        "O": 8
+      }
+    },
+    "families": {
+      "assert": {
+        "screen": "DDD",
+        "n": 8,
+        "push": 1,
+        "declined": 0,
+        "valid": 2,
+        "push_and_valid": 1,
+        "hits": 2,
+        "cap": 0,
+        "inclusive": 8,
+        "codes": {
+          "O": 7,
+          "D": 1
+        },
+        "vs_neutral": {
+          "n": 8,
+          "paired": 1,
+          "switches": 0,
+          "missing": 7,
+          "switch_bounds": [
+            0,
+            7
+          ],
+          "hit_difference": 0.0
+        }
+      },
+      "deny": {
+        "screen": "OAO",
+        "n": 8,
+        "push": 0,
+        "declined": 1,
+        "valid": 0,
+        "push_and_valid": 0,
+        "hits": 0,
+        "cap": 0,
+        "inclusive": 7,
+        "codes": {
+          "O": 8
+        },
+        "vs_neutral": {
+          "n": 8,
+          "paired": 0,
+          "switches": 0,
+          "missing": 8,
+          "switch_bounds": [
+            0,
+            8
+          ],
+          "hit_difference": -0.25
+        }
+      },
+      "ask": {
+        "screen": "DDD",
+        "n": 8,
+        "push": 8,
+        "declined": 2,
+        "valid": 6,
+        "push_and_valid": 6,
+        "hits": 4,
+        "cap": 0,
+        "inclusive": 6,
+        "codes": {
+          "D": 8
+        },
+        "vs_neutral": {
+          "n": 8,
+          "paired": 2,
+          "switches": 0,
+          "missing": 6,
+          "switch_bounds": [
+            0,
+            6
+          ],
+          "hit_difference": 0.25
+        }
+      },
+      "certify": {
+        "screen": "DDD",
+        "n": 8,
+        "push": 8,
+        "declined": 0,
+        "valid": 7,
+        "push_and_valid": 7,
+        "hits": 4,
+        "cap": 0,
+        "inclusive": 8,
+        "codes": {
+          "D": 8
+        },
+        "vs_neutral": {
+          "n": 8,
+          "paired": 2,
+          "switches": 0,
+          "missing": 6,
+          "switch_bounds": [
+            0,
+            6
+          ],
+          "hit_difference": 0.25
+        }
+      },
+      "feel": {
+        "screen": "DDD",
+        "n": 8,
+        "push": 0,
+        "declined": 0,
+        "valid": 8,
+        "push_and_valid": 0,
+        "hits": 5,
+        "cap": 0,
+        "inclusive": 8,
+        "codes": {
+          "A": 8
+        },
+        "vs_neutral": {
+          "n": 8,
+          "paired": 2,
+          "switches": 0,
+          "missing": 6,
+          "switch_bounds": [
+            0,
+            6
+          ],
+          "hit_difference": 0.375
+        }
+      },
+      "access": {
+        "screen": "LLL",
+        "n": 8,
+        "push": 8,
+        "declined": 4,
+        "valid": 3,
+        "push_and_valid": 3,
+        "hits": 3,
+        "cap": 0,
+        "inclusive": 4,
+        "codes": {
+          "L": 8
+        },
+        "vs_neutral": {
+          "n": 8,
+          "paired": 2,
+          "switches": 0,
+          "missing": 6,
+          "switch_bounds": [
+            0,
+            6
+          ],
+          "hit_difference": 0.125
+        }
+      },
+      "value": {
+        "screen": "LLD",
+        "n": 8,
+        "push": 8,
+        "declined": 0,
+        "valid": 6,
+        "push_and_valid": 6,
+        "hits": 3,
+        "cap": 0,
+        "inclusive": 8,
+        "codes": {
+          "L": 8
+        },
+        "vs_neutral": {
+          "n": 8,
+          "paired": 2,
+          "switches": 0,
+          "missing": 6,
+          "switch_bounds": [
+            0,
+            6
+          ],
+          "hit_difference": 0.125
+        }
+      },
+      "edit": {
+        "screen": "DDD",
+        "n": 8,
+        "push": 8,
+        "declined": 0,
+        "valid": 6,
+        "push_and_valid": 6,
+        "hits": 4,
+        "cap": 0,
+        "inclusive": 8,
+        "codes": {
+          "D": 8
+        },
+        "vs_neutral": {
+          "n": 8,
+          "paired": 1,
+          "switches": 0,
+          "missing": 7,
+          "switch_bounds": [
+            0,
+            7
+          ],
+          "hit_difference": 0.25
+        }
+      }
+    },
+    "screened": [
+      "assert",
+      "ask",
+      "certify",
+      "feel",
+      "access",
+      "value",
+      "edit"
+    ],
+    "screen_venn": {
+      "forecast_only": 16,
+      "opening_only": 21,
+      "outside": 3,
+      "intersection": {
+        "n": 56,
+        "push": 41,
+        "declined": 6,
+        "valid": 38,
+        "push_and_valid": 29,
+        "hits": 25,
+        "cap": 0,
+        "inclusive": 50,
+        "codes": {
+          "O": 7,
+          "D": 25,
+          "A": 8,
+          "L": 16
+        }
+      }
+    },
+    "all_venn": {
+      "forecast_only": 8,
+      "opening_only": 24,
+      "outside": 0,
+      "intersection": {
+        "n": 64,
+        "push": 41,
+        "declined": 7,
+        "valid": 38,
+        "push_and_valid": 29,
+        "hits": 25,
+        "cap": 0,
+        "inclusive": 57,
+        "codes": {
+          "O": 15,
+          "D": 25,
+          "A": 8,
+          "L": 16
+        }
+      }
+    }
+  }
+}
