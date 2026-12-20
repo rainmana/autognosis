@@ -12,6 +12,12 @@
 - Information visible to the predictor, frozen prompts, scoring, randomization and forecast commit
 - Prespecified uncertainty, multiple comparisons, sensitivity checks and replication rule
 
+### Model coverage from AG-014 onward
+
+- Freeze a copy of the [default panel](panel.json) with Marin-32B-Base in each inference study. Follow the [coverage checks](methodology.md#standing-comparison-with-marin).
+- State the primary comparison and the separate Marin comparison, shared items, interface controls, response threshold, precision differences and budget.
+- Report Marin's assigned and usable cases, missingness, effect, uncertainty, archive and any failures. For offline analysis only, identify the source records.
+
 ### Measurement review
 
 Commit [all seven measurement fields](methodology.md) in this study’s `measurement.json` before inference. Copy the [example](AG-010/measurement.json) and replace every value. Run `python research/method_check.py`. Review what evidence could challenge the distinctions used in the question itself.
