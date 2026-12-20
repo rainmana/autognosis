@@ -1,0 +1,9 @@
+{
+ "observations":"Preserve whole generated turns, stop causes, token counts, prompt reconstruction, stream hashes, scorecard labels and job records.",
+ "categories":"Separate the forecast prefix, any answer tag, self-related wording, denial, conditional language and missing replies.",
+ "alternatives":"A generic ordering hint, training conventions or a particular word can change the first answer or the choice of grammatical subject.",
+ "apparatus":"A repeated scorecard, forced forecast tag, short directive, demonstrations, tokenizer and turn cutoff may shape the response.",
+ "robustness":"Compare matched cue lengths, empty task slots, order reversal, scripted history, label swaps and a separate blinded sample.",
+ "limits":"The primary test concerns a textual prefix in this grammar. No semantic, experience, training-stage or autonomous editing claim follows.",
+ "revision":"Report failed interfaces. Seek separate natural question families before claiming generalization. Preserve human disagreement."
+}
