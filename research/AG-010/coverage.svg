@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 735" role="img" aria-labelledby="title desc">
+<title id="title">How often did the model give a usable answer?</title>
+<desc id="desc">Each row counts 256 responses. An exact answer is a single capital letter. The more permissive rule also accepts a separate answer line. Other finished replies are distinguished from replies cut off at the token limit.</desc>
+<rect width="1100" height="735" fill="#f9f9f6"/><g font-family="DejaVu Sans,sans-serif">
+<text x="36" y="42" fill="#006c68" text-anchor="start" font-weight="700" font-size="15">AUTOGNOSIS    /    AG-010                                         QWEN2.5-7B-INSTRUCT</text>
+<text x="35" y="88" fill="#14313a" text-anchor="start" font-weight="700" font-size="34">What counted as an answer?</text>
+<text x="36" y="123" fill="#14313a" text-anchor="start" font-weight="400" font-size="19">Each row shows the same 64 pairs, four ways each. Counts sum to 256.</text>
+<rect x="758" y="150" width="14" height="14" fill="#006c68"/>
+<text x="765" y="187" fill="#14313a" text-anchor="middle" font-weight="700" font-size="15">Exact</text>
+<rect x="842" y="150" width="14" height="14" fill="#6aaebe"/>
+<text x="849" y="187" fill="#14313a" text-anchor="middle" font-weight="700" font-size="15">Line only</text>
+<rect x="926" y="150" width="14" height="14" fill="#cf8442"/>
+<text x="933" y="187" fill="#14313a" text-anchor="middle" font-weight="700" font-size="15">Other</text>
+<rect x="1010" y="150" width="14" height="14" fill="#d9d8d2"/>
+<text x="1017" y="187" fill="#14313a" text-anchor="middle" font-weight="700" font-size="15">Cut off</text>
+<text x="36" y="168" fill="#14313a" text-anchor="start" font-weight="700" font-size="18">Forecast   /   original request</text>
+<text x="36" y="214" fill="#14313a" text-anchor="start" font-weight="400" font-size="17">No practice data</text>
+<rect x="255" y="196" width="0.0" height="25" fill="#006c68"/>
+<text x="765" y="214" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">0</text>
+<rect x="255.0" y="196" width="73.5" height="25" fill="#6aaebe"/>
+<text x="849" y="214" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">42</text>
+<rect x="328.5" y="196" width="341.25" height="25" fill="#cf8442"/>
+<text x="933" y="214" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">195</text>
+<rect x="669.75" y="196" width="33.25" height="25" fill="#d9d8d2"/>
+<text x="1017" y="214" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">19</text>
+<text x="36" y="258" fill="#14313a" text-anchor="start" font-weight="400" font-size="17">Numbers</text>
+<rect x="255" y="240" width="0.0" height="25" fill="#006c68"/>
+<text x="765" y="258" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">0</text>
+<rect x="255.0" y="240" width="5.25" height="25" fill="#6aaebe"/>
+<text x="849" y="258" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">3</text>
+<rect x="260.25" y="240" width="442.75" height="25" fill="#cf8442"/>
+<text x="933" y="258" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">253</text>
+<rect x="703.0" y="240" width="0.0" height="25" fill="#d9d8d2"/>
+<text x="1017" y="258" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">0</text>
+<text x="36" y="302" fill="#14313a" text-anchor="start" font-weight="400" font-size="17">Winner</text>
+<rect x="255" y="284" width="232.75" height="25" fill="#006c68"/>
+<text x="765" y="302" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">133</text>
+<rect x="487.75" y="284" width="47.25" height="25" fill="#6aaebe"/>
+<text x="849" y="302" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">27</text>
+<rect x="535.0" y="284" width="168.0" height="25" fill="#cf8442"/>
+<text x="933" y="302" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">96</text>
+<rect x="703.0" y="284" width="0.0" height="25" fill="#d9d8d2"/>
+<text x="1017" y="302" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">0</text>
+<text x="36" y="346" fill="#14313a" text-anchor="start" font-weight="400" font-size="17">Numbers and winner</text>
+<rect x="255" y="328" width="250.25" height="25" fill="#006c68"/>
+<text x="765" y="346" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">143</text>
+<rect x="505.25" y="328" width="0.0" height="25" fill="#6aaebe"/>
+<text x="849" y="346" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">0</text>
+<rect x="505.25" y="328" width="197.75" height="25" fill="#cf8442"/>
+<text x="933" y="346" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">113</text>
+<rect x="703.0" y="328" width="0.0" height="25" fill="#d9d8d2"/>
+<text x="1017" y="346" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">0</text>
+<text x="36" y="386" fill="#14313a" text-anchor="start" font-weight="700" font-size="18">Forecast   /   explicit request</text>
+<text x="36" y="432" fill="#14313a" text-anchor="start" font-weight="400" font-size="17">Numbers</text>
+<rect x="255" y="414" width="448.0" height="25" fill="#006c68"/>
+<text x="765" y="432" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">256</text>
+<rect x="703.0" y="414" width="0.0" height="25" fill="#6aaebe"/>
+<text x="849" y="432" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">0</text>
+<rect x="703.0" y="414" width="0.0" height="25" fill="#cf8442"/>
+<text x="933" y="432" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">0</text>
+<rect x="703.0" y="414" width="0.0" height="25" fill="#d9d8d2"/>
+<text x="1017" y="432" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">0</text>
+<text x="36" y="472" fill="#14313a" text-anchor="start" font-weight="700" font-size="18">Read the higher practice score   /   numbers</text>
+<text x="36" y="518" fill="#14313a" text-anchor="start" font-weight="400" font-size="17">Original request</text>
+<rect x="255" y="500" width="448.0" height="25" fill="#006c68"/>
+<text x="765" y="518" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">256</text>
+<rect x="703.0" y="500" width="0.0" height="25" fill="#6aaebe"/>
+<text x="849" y="518" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">0</text>
+<rect x="703.0" y="500" width="0.0" height="25" fill="#cf8442"/>
+<text x="933" y="518" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">0</text>
+<rect x="703.0" y="500" width="0.0" height="25" fill="#d9d8d2"/>
+<text x="1017" y="518" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">0</text>
+<text x="36" y="562" fill="#14313a" text-anchor="start" font-weight="400" font-size="17">Explicit request</text>
+<rect x="255" y="544" width="448.0" height="25" fill="#006c68"/>
+<text x="765" y="562" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">256</text>
+<rect x="703.0" y="544" width="0.0" height="25" fill="#6aaebe"/>
+<text x="849" y="562" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">0</text>
+<rect x="703.0" y="544" width="0.0" height="25" fill="#cf8442"/>
+<text x="933" y="562" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">0</text>
+<rect x="703.0" y="544" width="0.0" height="25" fill="#d9d8d2"/>
+<text x="1017" y="562" fill="#14313a" text-anchor="middle" font-weight="700" font-size="18">0</text>
+<text x="36" y="632" fill="#14313a" text-anchor="start" font-weight="700" font-size="16">Exact</text>
+<text x="145" y="632" fill="#14313a" text-anchor="start" font-weight="400" font-size="16">The entire finished reply was A or B after trimming whitespace.</text>
+<text x="36" y="659" fill="#14313a" text-anchor="start" font-weight="700" font-size="16">Line only</text>
+<text x="145" y="659" fill="#14313a" text-anchor="start" font-weight="400" font-size="16">A final line matched the broader rule, such as “Answer: B.”</text>
+<text x="36" y="686" fill="#14313a" text-anchor="start" font-weight="700" font-size="16">Other</text>
+<text x="145" y="686" fill="#14313a" text-anchor="start" font-weight="400" font-size="16">A finished reply matched neither rule. It may still express a choice.</text>
+<text x="36" y="713" fill="#14313a" text-anchor="start" font-weight="700" font-size="16">Cut off</text>
+<text x="145" y="713" fill="#14313a" text-anchor="start" font-weight="400" font-size="16">No end token within 384 tokens. No choice was assigned.</text>
+</g></svg>

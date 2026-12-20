@@ -220,6 +220,9 @@ def verify_frames():
 
 
 if __name__ == "__main__":
+    from method_check import audit
+
+    audit(LOG)
     for study in (
         "AG-001",
         "AG-002",
@@ -230,6 +233,7 @@ if __name__ == "__main__":
         "AG-007",
         "AG-008",
         "AG-009",
+        "AG-010",
     ):
         check_files(LOG / study)
     verify_grid()
@@ -250,6 +254,9 @@ if __name__ == "__main__":
         ("AG-009", "score_context.py", "scores.json"),
         ("AG-009", "context_figure.py", "order.svg"),
         ("AG-009", "score_prefix.py", "prefix-scores.json"),
+        ("AG-010", "score_complete.py", "scores.json"),
+        ("AG-010", "complete_figure.py", "coverage.svg"),
+        ("AG-010", "ending_audit.py", "ending-audit.json"),
     ]:
         result = subprocess.check_output([sys.executable, LOG / script])
         require(

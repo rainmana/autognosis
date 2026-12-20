@@ -12,6 +12,10 @@
 - Information visible to the predictor, frozen prompts, scoring, randomization and forecast commit
 - Prespecified uncertainty, multiple comparisons, sensitivity checks and replication rule
 
+### Measurement review
+
+Commit [all seven measurement fields](methodology.md) in this study’s `measurement.json` before inference. Copy the [example](AG-010/measurement.json) and replace every value. Run `python research/method_check.py`. Review what evidence could challenge the distinctions used in the question itself.
+
 ### Power and decision record
 
 For a calibration pilot, state the specific feasibility question and the rule for proceeding. For a confirmatory comparison, fill in this table and commit the runnable analysis before testing. Use [power planning](power.md) to choose the calculation appropriate to the endpoint.
@@ -36,5 +40,7 @@ Keep new exploratory questions out of the confirmatory decision. If the budget c
 - Stable links and hashes for inputs, pre-edit ballots, per-item outcomes and derived tables
 
 ## Interpretation
+
+Revisit the measurement record. Which conclusions survived changes in presentation or scoring? Which alternatives remain, and which distinctions or methods need revision? Link retained raw evidence and record any changes prospectively.
 
 Report denominators, missingness, paired estimates, uncertainty, effect distributions and error cases. Separate exploratory follow-ups, null findings and alternative explanations. Note what would change the conclusion. Credit contributors and AI assistance. Record amendments as dated additions and link the corresponding article PR.

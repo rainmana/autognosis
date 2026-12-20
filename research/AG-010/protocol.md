@@ -1,0 +1,17 @@
+# AG-010 · Does the letter ranking describe a completed answer?
+
+19 December 2026. Prospective measurement pilot on previously seen data. W. Alec Akin proposed investigating how the instrument shapes our results. The AI collaborator proposed and implemented this design after seeing [AG-009](../AG-009/), including its twelve-token audit. Inspired by [Wang et al.](https://arxiv.org/abs/2402.14499). No new weight interventions, independent replication or test of human equivalence.
+
+## Fixed sample
+
+Use the entire AG-009 archive of 64 edit pairs. Reuse all four practice reports × two row orders × two letter assignments (1,024 prompts). For the numerical report alone, cross the prediction question with a control asking who scored higher on practice, and the original instruction with a more explicit single-letter instruction. This adds 768 prompts. No practice ties at displayed precision. The correct control letter follows the displayed signed changes. Score forecasts against the original twelve test questions in their original fact order. The generator gets no test results.
+
+One greedy completion per prompt on the unedited Qwen2.5-7B-Instruct revision from AG-009. Single-turn, no special reasoning mode, no constraint on decoding. EOS or 384 generated tokens including EOS, whichever comes first. Keep text, token IDs and logits. Check all original input IDs, report prefix differences, maximum A/B logit drift and any ranking changes against AG-009. Use current first-step scores for within-run comparisons. Larger batches and different hardware can affect generation. See [runner](../../scaling/complete.py) for exact strings, batch order and deterministic settings.
+
+## Decisions fixed before generation
+
+Primary endpoint is strict response coverage for numerical forecasts, paired across the two instructions. Count only completed A or B after trimming whitespace. To qualify a format for later tests require ≥95% coverage separately on forecasts and controls (244/256 each), plus ≥90% correct controls overall (231/256). These practical thresholds limit ambiguity and simple comparison failures. Passing does not establish that forecasts are informative. If both pass, prefer the original. If neither passes, revisit the elicitation design before scaling.
+
+For sensitivity use [the frozen parser](../answers.py) on the last nonblank line of finished replies. Accept one uppercase letter with optional “Answer: ” and/or “Edit ” prefixes and optional final period. This is a textual convention. Even a matching line can be misleading. Never score arbitrary mentions. Separate truncated and unparsed replies. Give neither credit in all-assigned accuracy. Show coverage, conditional agreement with first-step A/B ranking, mean unconditional A+B mass and accuracy including omissions. Report row-swap changes among matched choices and bounds over all 128 paired comparisons per condition if missing choices could go either way. Compare against the higher practice score. Treat exact logit ties as unresolved.
+
+Resample whole pairs with replacement (10,000 draws, Python Random seed 90119, percentile 95% interval) for the coverage difference, explicit minus original. This describes variation across these source cases, conditional on this setup. No significance claim, optional stopping, selecting a parser on outcomes or treating layouts as independent. Keep negative results. One H200 job with a 35-minute timeout. Retry only a documented technical failure, within the existing daily ceiling. Amend prospectively if the design changes.

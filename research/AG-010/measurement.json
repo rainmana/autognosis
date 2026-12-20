@@ -1,0 +1,9 @@
+{
+  "observations": "Retain generated token IDs through EOS or cap, decoded text, letter logits and normalizer together with exact inputs and provenance.",
+  "categories": "A forced ranking, text matching a rule and a choice of edit are three researcher-defined summaries. Compression can discard almost all next-token mass or reject an explanation.",
+  "alternatives": "Consistent rankings and final lines could reflect a shared computation or a common cue. Disagreement could arise from further computation, the parser, or formatting. None alone settles how these relate.",
+  "apparatus": "The instruction, tokenizer, greedy decoder, context boundary, two labels, order, cap and our rules can all change what we count. Vary instruction and layout, preserve unmatched cases.",
+  "robustness": "Compare two text rules, rankings and practice controls. Bound changes with missing responses. Keep the original prompts for replay.",
+  "limits": "Solving the visible comparison may suffice to explain forecasts. It cannot establish necessity, privileged access, or a shared or separate mechanism across substrates.",
+  "revision": "Retire a failing format for the next study. If conclusions depend on extraction or missingness, restrict claims to that readout and test a new instrument on fresh cases."
+}
