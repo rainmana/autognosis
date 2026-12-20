@@ -4,6 +4,7 @@ Can a language model forecast the consequences of changing its own weights? Can 
 
 | Date | Record | Status | What we learned |
 |---|---|---|---|
+| 2026-12-19 | [AG-011 · Signed scores across training stages](AG-011/) | Calibration pilot | 7B Instruct rose from 228/256 to 256/256 after writing a comparison. Marin-32B-Base scored 256/256 both ways. |
 | 2026-12-19 | [AG-010 · What counted as an answer?](AG-010/) | Measurement pilot | Both formats failed the control threshold. In a post hoc audit, row swaps changed 42/128 first-step rankings and 0/128 written conclusions. |
 | 2026-12-19 | [AG-009 · When order changes the winner](AG-009/) | Context pilot | Reversing four facts changed the winning edit in 12/64 pairs. A practice-winner rule matched the full-report forecast in all 64. |
 | 2026-12-19 | [AG-008 · Can three measurements predict the winner?](AG-008/) | Prospective test and replication | The fixed linear predictor missed the threshold twice (157 and 146 of 320). Two halves of each question set agreed on the winner about 90% of the time. |
@@ -29,7 +30,7 @@ When citing an experiment, include its study ID, code commit and exact dataset r
 
 ## Checking the record
 
-From the repository root, run `python research/verify.py` with Python 3.12. The offline checks validate the checksums of source and result files, rebuild the GPU summary and compare the replay to the earlier CPU observations, rebuild AG-003 through AG-010 scores and figures, and compare the technical repeats. They do not rerun any model. Use the commands in each entry for that. To check an old study after code changes, use the Git revision containing its entry and original sources. Keep the old checksums intact.
+From the repository root, run `python research/verify.py` with Python 3.12. The offline checks validate the checksums of source and result files, rebuild the GPU summary and compare the replay to the earlier CPU observations, rebuild AG-003 through AG-011 scores and figures, and compare the technical repeats. They do not rerun any model. Use the commands in each entry for that. To check an old study after code changes, use the Git revision containing its entry and original sources. Keep the old checksums intact.
 
 ## How we keep the log
 

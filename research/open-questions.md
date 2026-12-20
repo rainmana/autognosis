@@ -2,7 +2,7 @@
 
 ## OQ-01 · Does post-training change how models use evidence about themselves?
 
-**Proposed 19 December 2026 by [W. Alec Akin](https://orcid.org/0009-0003-4673-3285).** [AG-003](AG-003/) pilots one wording contrast on the instruction-tuned 0.5B checkpoint. [AG-005](AG-005/) adds two wording contrasts in a 48-pair calibration study. The interface missed two feasibility checks. The post-training hypothesis remains untested. There is no registered stage comparison.
+**Proposed 19 December 2026 by [W. Alec Akin](https://orcid.org/0009-0003-4673-3285).** [AG-003](AG-003/) pilots one wording contrast on the instruction-tuned 0.5B checkpoint. [AG-005](AG-005/) adds two wording contrasts in a 48-pair calibration study. The interface missed two feasibility checks. The post-training hypothesis about self-forecasting remains untested. [AG-011](AG-011/) compares numerical controls across two sizes and two release stages, plus an independent base checkpoint.
 
 A model may have learned to say “I cannot inspect my weights” in ordinary chat. What happens when an instrument actually supplies measurements? The model might repeat a disclaimer, decline to use the instrument, make worse forecasts specifically when told the subject is itself, or use the measurements just as well as it does for another subject. These outcomes can come apart.
 
@@ -31,6 +31,23 @@ Use exactly the same subject, probes, edit and outcome in all cells. The anonymo
 | Can the subject still do the task? | Track clean next-token performance, entropy, sham drift, random edits and the distribution of actual effect sizes. | Distinguish poor forecasts from degraded task ability or a checkpoint with mostly stable effects. |
 
 Run the free response, voluntary tool and forced forecast probes separately. Predefine scoring, failures, minimum usable response mass, exclusion rules and sensitivity analyses. A base model may be a poor chat agent. Include a shared plain-text completion task with demonstrations and a separate native-format sensitivity check. Verify tokenizer boundaries at each stage.
+
+### Why Qwen and what can a base checkpoint tell us?
+
+The [original grid](../scaling/README.md) spans five dense Qwen2.5 Instruct sizes from 0.5B through 14B with a common intervention site. That makes matched protocols easier to implement. Qwen3.5-27B was a separate comparison. The 7B Instruct checkpoint passed two [AG-006](AG-006/) formats and provides continuity through AG-010. Size alone did not predict success on every task.
+
+[AG-011](AG-011/) pins [7B base](https://huggingface.co/Qwen/Qwen2.5-7B), [7B Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct), [14B base](https://huggingface.co/Qwen/Qwen2.5-14B) and [14B Instruct](https://huggingface.co/Qwen/Qwen2.5-14B-Instruct). The publisher distinguishes pretraining from pretraining plus post-training. All four received identical token IDs. A base model can continue examples directly. Comparing released weights measures differences between those releases. Identifying a particular training step requires additional evidence such as adjacent saved checkpoints, with substantially better control over other changes.
+
+**Training histories to investigate.** Keep this candidate list separate from the executed grid. Verify the exact revision and license before any new run.
+
+| Candidate | Question and limits |
+|---|---|
+| [Marin 32B Base](https://huggingface.co/marin-community/marin-32b-base) | Already tested unchanged in the [transfer arm](AG-011/marin-protocol.md). The [retrospective](https://marin.readthedocs.io/en/latest/reports/marin-32b-retro/) documents cooldown. The training mix includes FLAN and science QA. Absence of a documented preference stage leaves prior exposure to instructions possible. |
+| [Marin 8B multilingual](https://huggingface.co/marin-community/marin-8b-multilingual-base) | Check multilingual transfer separately after auditing available recipe and tokenizer details. Do not assume identical training to the 32B model. |
+| [OLMo 3 7B](https://huggingface.co/allenai/Olmo-3-1025-7B) and the OLMo 2 stages below | Start from an identified base release. Trace parent revisions before grouping a 3.1 checkpoint with any particular ancestor. |
+| [Deep Ignorance collection](https://huggingface.co/collections/EleutherAI/deep-ignorance) | Compare unfiltered and filtered checkpoints at the same stage. Data filtering, fine-tuning, and weight editing are separate experimental factors. |
+| [Qwen3-8B-Base](https://huggingface.co/Qwen/Qwen3-8B-Base) | A potential second generation after Qwen2.5. Require specific publisher IDs before adding any proposed generation or size. |
+| [DeepSeek-V3-Base](https://huggingface.co/deepseek-ai/DeepSeek-V3-Base) | Its mixture of experts changes which weights participate. Develop routing-aware controls and budget separately. Keep newer DeepSeek and Llama suggestions pending verification of exact base releases and access. |
 
 ### Which checkpoints, and when?
 
