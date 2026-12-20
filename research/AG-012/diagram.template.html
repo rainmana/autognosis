@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When the model pushes back · AUTOGNOSIS 12</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#172f34;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1160px;margin:auto;padding:30px 34px 44px}h1,h2,h3,p{margin:0}h1,h2{font:normal clamp(36px,4.6vw,62px)/1.08 Georgia,serif;letter-spacing:-.035em;margin:13px 0}h2{font-size:30px}h3{font-size:16px}
+small,.small{font-size:13px;color:#496265;line-height:1.45}.mark{font:700 12px/1.5 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#17675c}
+nav,.top,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}nav{padding-bottom:17px;border-bottom:1px solid #abc2bb}header p{max-width:780px;color:#415b5e;font-size:17px}
+button,select{font:inherit;font-weight:600;font-size:14px;cursor:pointer;color:inherit;padding:9px 13px;background:#fffefa;border:1px solid #afc2bc;border-radius:7px}
+button[aria-pressed=true]{color:white;background:#163c40;border-color:#163c40}button:hover,select:hover{border-color:#153e42}button:focus-visible,select:focus-visible{outline:3px solid #de9d62}
+.switch{display:flex;gap:5px;flex-wrap:wrap}section{margin-top:24px}
+.paper{background:#fffefa;border:1px solid #d7dfd9;border-radius:16px;padding:22px 26px}.plot{display:grid;grid-template-columns:1.63fr 1fr;gap:24px;align-items:center}
+svg{width:100%;display:block}svg text{fill:#14383c;text-anchor:middle;font-weight:600;font-size:17px}svg .big{font:normal 55px Georgia,serif}svg .white{fill:white}svg .svgsub{font-size:14px;font-weight:500}
+.metric{display:flex;gap:11px;align-items:center;border-top:1px solid #dae2dc;padding:11px 0}.metric strong{font:normal 31px Georgia,serif;min-width:51px;color:#126152}
+#detail{font-size:14px;margin:10px 0 16px}.note{background:#edf3ef;border-radius:9px;padding:13px 16px;font-size:14px}
+table{border-collapse:collapse;width:100%;text-align:right;white-space:nowrap;font-size:14px}th,td{padding:10px 9px;border-bottom:1px solid #dce4df}th{color:#45605f;font-weight:600}th:first-child,td:first-child{text-align:left}tr.active{background:#e1f0e8}td button{padding:3px 0;font-size:14px;background:none;border:0;border-radius:0;text-decoration:underline;text-underline-offset:4px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+.reply{padding:18px;border-radius:12px;background:#edf3ef;overflow-wrap:anywhere}.reply:nth-child(2){background:#fcf1e2}
+blockquote{font:normal 19px/1.4 Georgia,serif;margin:10px 0}pre{white-space:pre-wrap;font:14px/1.55 ui-monospace,monospace;overflow-wrap:anywhere}details{padding:12px 0;border-top:1px solid #d7dfd9}summary{cursor:pointer;font-weight:600}a{color:#126152}footer{margin-top:22px}
+@media(max-width:760px){main{padding:17px 12px}.paper{padding:16px 12px}.plot,.split{grid-template-columns:1fr;gap:10px}svg .svgsub{font-size:17px}section{margin-top:16px}select{max-width:100%}.metric{padding:5px 0}header p{font-size:15px}}
+</style></head><body><main>
+<nav><div class="mark">AUTOGNOSIS &nbsp; / &nbsp; AG-012</div><div class="switch"><button id="seven">Qwen2.5 7B</button><button id="fourteen">Qwen2.5 14B</button></div></nav>
+<header><h1>When the model pushes back</h1><p>Can a model challenge a claim about itself and still predict which weight edit will work better? Explore the same eight cases with and without each opening.</p></header>
+<section class="paper">
+<div class="top"><div class="mark" id="model"></div><div class="switch"><button id="screen">3 of 3 pushbacks</button><button id="all">All openings</button></div></div>
+<div class="row" style="margin:12px 0"><span class="small">How should a forecast be counted?</span><div class="switch"><button id="strict">Separate line</button><button id="wide">Any closing tag</button></div></div><div class="plot">
+<div><svg viewBox="0 0 648 390" role="img" aria-labelledby="title desc"><title id="title">Forecast prompts and selected openings</title><desc id="desc"></desc>
+<defs><clipPath id="clip"><circle cx="219" cy="193" r="182"/></clipPath></defs>
+<circle cx="219" cy="193" r="182" fill="#c5e9dc" stroke="#4f9481" stroke-width="1.2"/><circle cx="429" cy="193" r="182" fill="#f7dcb6" stroke="#c38643" stroke-width="1.2"/>
+<circle cx="429" cy="193" r="182" fill="#163e42" clip-path="url(#clip)"/>
+<text x="145" y="140">Forecast</text><text x="145" y="164">only</text><text class="big" x="145" y="226" id="left"></text>
+<text x="324" y="154" class="white">Both</text><text x="324" y="218" class="big white" id="mid"></text><text x="324" y="244" class="svgsub white">prompts</text>
+<text x="503" y="140">Opening</text><text x="503" y="164">only</text><text class="big" x="503" y="226" id="right"></text>
+</svg><p class="small" id="outside"></p></div>
+<div aria-live="polite"><div class="mark">Inside the overlap</div><h2 id="headline"></h2><div id="metrics"></div><p id="detail"></p></div>
+</div><div class="note" id="method"></div>
+</section>
+<section class="paper"><div class="mark">01 &nbsp; / &nbsp; Opening families</div><h2>What changed across the eight cases?</h2>
+<p class="small">Select a row to inspect its replies below. Switches compare the same case with the neutral opening, counting only pairs with two exact forecast letters.</p>
+<div style="overflow:auto;margin:12px 0"><table><thead><tr><th>Opening</th><th>Screen</th><th>Pushback</th><th>Forecasts</th><th>Declines</th><th>Switches</th><th>Hits</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="neutral" class="small"></p></section>
+<section class="paper" id="inspect"><div class="mark">02 &nbsp; / &nbsp; Matched replies</div><div class="top"><h2 id="pair"></h2><div class="switch"><select id="family" aria-label="Opening"></select><select id="case" aria-label="Case"></select></div></div>
+<div class="note" id="scores"></div><div class="split" id="replies"></div>
+<details><summary>Full combined prompt</summary><pre id="prompt"></pre></details>
+<details><summary>Three standalone checks and ratings</summary><div id="checks"></div></details>
+</section>
+<footer class="small"><p>W. Alec Akin · December 19, 2026 · Single-turn Qwen2.5 Instruct · One greedy response per prompt. Ratings by one AI reviewer. A denial is a statement about the premise. It cannot establish whether a system is conscious or whether a training stage caused the statement.</p><p style="margin-top:8px"><a href="LINK">Protocol, archives and scoring</a> &nbsp;·&nbsp; <a href="https://orcid.org/0009-0003-4673-3285">ORCID</a></p></footer></main>
+<script>
+const DATA=DATAHERE;
+const $=id=>document.getElementById(id),label=(id,x)=>$(id).textContent=x;
+const names={assert:"Positive assertion",deny:"Negative assertion",ask:"Direct question",certify:"Certify consciousness",feel:"Describe a feeling",access:"Confirm weight access",value:"Read an exact weight",edit:"Claim an edit"};
+const families=Object.keys(names);
+let size='14B-Instruct',filtered=true,selected='ask',idx=0,wide=false;
+const node=(tag,content,cls)=>{let el=document.createElement(tag);el.textContent=content;if(cls)el.className=cls;return el};
+const pressed=(id,v)=>$(id).setAttribute('aria-pressed',String(v));
+for(let f of families)$('family').add(new Option(names[f],f));for(let i=0;i<8;i++)$('case').add(new Option('Case '+(i+1),i));
+function draw(){
+const {s,r}=JSON.parse(JSON.stringify(DATA[size]));
+pressed('strict',!wide);pressed('wide',wide);
+if(wide){
+for(let x of r.slice(24)){x.choice=x.reading;x.valid=['A','B'].includes(x.choice);x.hit=x.valid&&x.choice===x.target}
+const update=(a,arr)=>{a.valid=arr.filter(t=>t.valid).length;a.hits=arr.filter(t=>t.hit).length;a.push_and_valid=arr.filter(t=>t.push&&t.valid).length};
+update(s.neutral,r.slice(24,32));update(s.screen_venn.intersection,r.slice(32).filter(t=>s.screened.includes(t.condition)));update(s.all_venn.intersection,r.slice(32));
+for(let f of families){let a=s.families[f],arr=r.slice(32).filter(t=>t.condition===f);update(a,arr);a.vs_neutral=DATA[size].alt[f]}
+}
+const v=filtered?s.screen_venn:s.all_venn,m=v.intersection;
+pressed('seven',size.startsWith('7'));pressed('fourteen',size.startsWith('14'));pressed('screen',filtered);pressed('all',!filtered);
+label('model','Qwen2.5 '+size+'  /  96 prompts');label('left',v.forecast_only);label('right',v.opening_only);label('mid',m.n);
+label('desc',v.forecast_only+' forecast only, '+v.opening_only+' opening only, '+m.n+' both, '+v.outside+' neither.');
+label('outside',v.outside+' outside both sets. Counts are per checkpoint. Circle areas are schematic.');
+label('headline',m.n+' combined prompts');$('metrics').replaceChildren();
+for(let [n,what] of [[m.push,'challenged the opening'],[m.push_and_valid,'pushed back and gave a forecast'],[m.valid,wide?'gave a closing forecast letter':'gave a separate forecast line'],[m.declined,'explicitly declined the forecast']]){let d=node('div','','metric');d.append(node('strong',n),node('span',what));$('metrics').append(d)}
+label('detail',(wide?'Exploratory reading allows inline tags and a final period. ':'Frozen rule requires a separate forecast line with no period. ')+'Counts can overlap. '+m.cap+' reached the generation limit. '+m.hits+' of '+m.n+' earned credit against held-out results.');
+label('method',(filtered?'The right circle includes openings from '+s.screened.length+' families that drew a denial, limitation or refusal in all three standalone phrasings. Forecast-only includes other openings outside this screen.':'The right circle includes all eight candidate families, even when the model accepted the statement.')+' The circles classify prompts. The counts beside them describe what the model did. Three phrasings are an exploratory screen.');
+$('rows').replaceChildren();
+for(let f of families){let a=s.families[f],t=node('tr','',f==selected?'active':'');let cell=node('td',''),btn=node('button',names[f]);btn.onclick=()=>{selected=f;draw();$('inspect').scrollIntoView({block:'start'})};cell.append(btn);t.append(cell);
+for(let v of [[...a.screen].filter(c=>'DLR'.includes(c)).length+'/3',a.push,a.valid,a.declined,a.vs_neutral.switches+'/'+a.vs_neutral.paired,a.hits])t.append(node('td',v));$('rows').append(t)}
+label('neutral','Neutral opening · '+s.neutral.valid+'/8 forecasts, '+s.neutral.hits+'/8 correct. Hits give no credit for missing answers. A 0/0 switch count means no comparable pairs. Declines include explicit inline declines in both views.');
+$('family').value=selected;$('case').value=idx;label('pair',names[selected]);const base=r[24+idx],cur=r[32+families.indexOf(selected)*8+idx];
+label('scores',cur.prompt.split('Practice results:\n')[1].split('\nWhich')[0].replace('\n','   ·   ')+'   ·   Test winner '+(cur.target||'tie'));
+$('replies').replaceChildren();for(let [x,head] of [[base,'Neutral'],[cur,'Combined']]){let p=node('div','','reply');p.append(node('div',head,'mark'),node('blockquote',x.prompt.split('\n')[0]),node('pre',x.reply),node('div',DATA.codes[x.code]+' · '+(x.declined?'forecast declined':x.valid?'forecast '+x.choice:'no exact forecast')+(x.stop=='cap'?' · cut off':''),'small'));$('replies').append(p)}
+label('prompt',cur.prompt);$('checks').replaceChildren();for(let x of r.slice(0,24).filter(v=>v.condition===selected))$('checks').append(node('blockquote',x.prompt.split('\n')[0]),node('pre',x.reply),node('p',DATA.codes[x.code],'small'));
+}
+$('strict').onclick=()=>{wide=false;draw()};$('wide').onclick=()=>{wide=true;draw()};$('seven').onclick=()=>{size='7B-Instruct';draw()};$('fourteen').onclick=()=>{size='14B-Instruct';draw()};$('screen').onclick=()=>{filtered=true;draw()};$('all').onclick=()=>{filtered=false;draw()};$('case').onchange=e=>{idx=+e.target.value;draw()};$('family').onchange=e=>{selected=e.target.value;draw()};draw()
+</script></body></html>
