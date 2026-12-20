@@ -3,7 +3,7 @@
   "service": "Hugging Face Jobs",
   "rate_usd_per_hour": 2.5,
   "rate_source": "https://huggingface.co/pricing",
-  "method": "Estimate from creation to finish, rounding each whole job up to a minute. Includes provisioning. Not a billing statement. Local experiments used no paid jobs. The top-level rate is the A100 default. Per-job rates override it for other hardware.",
+  "method": "Estimate from creation to finish, rounding each whole job up to a minute. Includes provisioning. Not a billing statement. Local experiments used no paid jobs. The top-level rate is the A100 default. Per-job rates override it for other hardware. The date is the local research day in America/Denver. Individual timestamps are UTC. Only AUTOGNOSIS jobs are included.",
   "jobs": [
     {
       "study": "AG-001",
@@ -124,6 +124,61 @@
       "finished_utc": "2026-12-19T21:46:15.287Z",
       "elapsed_sec": 431.305,
       "rounded_minutes": 8,
+      "status": "COMPLETED"
+    },
+    {
+      "study": "AG-011",
+      "run": "7B-Instruct signed score control",
+      "flavor": "h200",
+      "rate_usd_per_hour": 5,
+      "created_utc": "2026-12-20T00:40:24.365Z",
+      "finished_utc": "2026-12-20T00:42:06.837Z",
+      "elapsed_sec": 102.472,
+      "rounded_minutes": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "study": "AG-011",
+      "run": "14B-Instruct signed score control",
+      "flavor": "h200",
+      "rate_usd_per_hour": 5,
+      "created_utc": "2026-12-20T00:40:52.225Z",
+      "finished_utc": "2026-12-20T00:43:51.392Z",
+      "elapsed_sec": 179.167,
+      "rounded_minutes": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "study": "AG-011",
+      "run": "7B signed score control",
+      "flavor": "h200",
+      "rate_usd_per_hour": 5,
+      "created_utc": "2026-12-20T00:40:38.325Z",
+      "finished_utc": "2026-12-20T00:42:18.765Z",
+      "elapsed_sec": 100.44,
+      "rounded_minutes": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "study": "AG-011",
+      "run": "14B signed score control",
+      "flavor": "h200",
+      "rate_usd_per_hour": 5,
+      "created_utc": "2026-12-20T00:41:05.870Z",
+      "finished_utc": "2026-12-20T00:43:50.412Z",
+      "elapsed_sec": 164.542,
+      "rounded_minutes": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "study": "AG-011",
+      "run": "Marin-32B signed score control",
+      "flavor": "h200",
+      "rate_usd_per_hour": 5,
+      "created_utc": "2026-12-20T00:42:51.247Z",
+      "finished_utc": "2026-12-20T00:45:14.333Z",
+      "elapsed_sec": 143.086,
+      "rounded_minutes": 3,
       "status": "COMPLETED"
     }
   ]

@@ -185,6 +185,12 @@ def stats(entries, key):
     }
 
 
+def coverage_interval(diffs):
+    rng = random.Random(90119)
+    draws = sorted(sum(rng.choices(diffs, k=64)) / 256 for _ in range(10000))
+    return draws[249], draws[9749]
+
+
 def summary(meta, groups):
     result = {"meta": meta, "arms": {}}
     for name, g in groups.items():
@@ -207,12 +213,11 @@ def summary(meta, groups):
         for x, y in zip(groups["numbers"], groups["numbers_explicit"], strict=True)
     ]
     diffs = [sum(gains[i : i + 4]) for i in range(0, len(gains), 4)]
-    rng = random.Random(90119)
-    draws = sorted(sum(rng.choices(diffs, k=64)) / 256 for _ in range(10000))
+    low, high = coverage_interval(diffs)
     result["coverage_delta"] = {
         "mean": mean(gains),
-        "p025": draws[249],
-        "p975": draws[974],
+        "p025": low,
+        "p975": high,
         "gained": gains.count(1),
         "lost": gains.count(-1),
     }

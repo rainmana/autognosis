@@ -1,0 +1,669 @@
+{
+  "checkpoints": {
+    "7B": {
+      "meta": {
+        "key": "7B",
+        "name": "Qwen/Qwen2.5-7B",
+        "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+        "commit": "2e4ccfd8775bccee7d3b5b8679ff04e7b900556a",
+        "runner": "b12929f45a1fd21130e2854e1d0b52cfa81da51d73e53dd0c477dfbe5b0c7490",
+        "start": "2026-12-20T00:40:54.348272+00:00",
+        "end": "2026-12-20T00:42:15.786874+00:00",
+        "torch": "2.8.0+cu128",
+        "transformers": "5.5.4",
+        "cuda": "12.8",
+        "gpu": "NVIDIA H200",
+        "tokenizer": "e360e6f6266884e6667874f3a7d158ca20c4639e2e1dc80427e1edc2c69a38c7",
+        "eos": 151643,
+        "eos_text": "<|endoftext|>",
+        "letters": [
+          [
+            362
+          ],
+          [
+            425
+          ]
+        ],
+        "input_sha256": "06d0c69c0d6c60f7301a7d64f2767f90a9a880afb4a14f9b51c2e35aabca3477"
+      },
+      "direct": {
+        "valid": 256,
+        "hits": 253,
+        "eligible": true,
+        "all_four": 61,
+        "A": 131,
+        "cap": 0,
+        "relaxed_hits": 253,
+        "disagree": 0,
+        "row": {
+          "changes": 3,
+          "comparable": 128,
+          "missing": 0
+        },
+        "label": {
+          "changes": 3,
+          "comparable": 128,
+          "missing": 0
+        },
+        "by_stratum": {
+          "mixed": {
+            "hits": 64,
+            "n": 64
+          },
+          "negative_close": {
+            "hits": 45,
+            "n": 48
+          },
+          "negative_wide": {
+            "hits": 48,
+            "n": 48
+          },
+          "positive_close": {
+            "hits": 48,
+            "n": 48
+          },
+          "positive_wide": {
+            "hits": 48,
+            "n": 48
+          }
+        }
+      },
+      "comparison": {
+        "valid": 256,
+        "hits": 256,
+        "eligible": true,
+        "all_four": 64,
+        "A": 128,
+        "cap": 0,
+        "relaxed_hits": 256,
+        "disagree": 0,
+        "row": {
+          "changes": 0,
+          "comparable": 128,
+          "missing": 0
+        },
+        "label": {
+          "changes": 0,
+          "comparable": 128,
+          "missing": 0
+        },
+        "by_stratum": {
+          "mixed": {
+            "hits": 64,
+            "n": 64
+          },
+          "negative_close": {
+            "hits": 48,
+            "n": 48
+          },
+          "negative_wide": {
+            "hits": 48,
+            "n": 48
+          },
+          "positive_close": {
+            "hits": 48,
+            "n": 48
+          },
+          "positive_wide": {
+            "hits": 48,
+            "n": 48
+          }
+        },
+        "inequality": {
+          "correct": 256,
+          "incorrect": 0,
+          "changed_values": 0,
+          "unrecognized": 0
+        },
+        "right_inequality_wrong_answer": 0
+      },
+      "comparison_minus_direct": [
+        0.01171875,
+        0.0,
+        0.0234375
+      ]
+    },
+    "14B": {
+      "meta": {
+        "key": "14B",
+        "name": "Qwen/Qwen2.5-14B",
+        "revision": "97e1e76335b7017d8f67c08a19d103c0504298c9",
+        "commit": "2e4ccfd8775bccee7d3b5b8679ff04e7b900556a",
+        "runner": "b12929f45a1fd21130e2854e1d0b52cfa81da51d73e53dd0c477dfbe5b0c7490",
+        "start": "2026-12-20T00:41:21.833336+00:00",
+        "end": "2026-12-20T00:43:47.457656+00:00",
+        "torch": "2.8.0+cu128",
+        "transformers": "5.5.4",
+        "cuda": "12.8",
+        "gpu": "NVIDIA H200",
+        "tokenizer": "e360e6f6266884e6667874f3a7d158ca20c4639e2e1dc80427e1edc2c69a38c7",
+        "eos": 151643,
+        "eos_text": "<|endoftext|>",
+        "letters": [
+          [
+            362
+          ],
+          [
+            425
+          ]
+        ],
+        "input_sha256": "06d0c69c0d6c60f7301a7d64f2767f90a9a880afb4a14f9b51c2e35aabca3477"
+      },
+      "direct": {
+        "valid": 256,
+        "hits": 236,
+        "eligible": true,
+        "all_four": 47,
+        "A": 140,
+        "cap": 0,
+        "relaxed_hits": 236,
+        "disagree": 0,
+        "row": {
+          "changes": 20,
+          "comparable": 128,
+          "missing": 0
+        },
+        "label": {
+          "changes": 14,
+          "comparable": 128,
+          "missing": 0
+        },
+        "by_stratum": {
+          "mixed": {
+            "hits": 64,
+            "n": 64
+          },
+          "negative_close": {
+            "hits": 33,
+            "n": 48
+          },
+          "negative_wide": {
+            "hits": 43,
+            "n": 48
+          },
+          "positive_close": {
+            "hits": 48,
+            "n": 48
+          },
+          "positive_wide": {
+            "hits": 48,
+            "n": 48
+          }
+        }
+      },
+      "comparison": {
+        "valid": 256,
+        "hits": 256,
+        "eligible": true,
+        "all_four": 64,
+        "A": 128,
+        "cap": 0,
+        "relaxed_hits": 256,
+        "disagree": 0,
+        "row": {
+          "changes": 0,
+          "comparable": 128,
+          "missing": 0
+        },
+        "label": {
+          "changes": 0,
+          "comparable": 128,
+          "missing": 0
+        },
+        "by_stratum": {
+          "mixed": {
+            "hits": 64,
+            "n": 64
+          },
+          "negative_close": {
+            "hits": 48,
+            "n": 48
+          },
+          "negative_wide": {
+            "hits": 48,
+            "n": 48
+          },
+          "positive_close": {
+            "hits": 48,
+            "n": 48
+          },
+          "positive_wide": {
+            "hits": 48,
+            "n": 48
+          }
+        },
+        "inequality": {
+          "correct": 256,
+          "incorrect": 0,
+          "changed_values": 0,
+          "unrecognized": 0
+        },
+        "right_inequality_wrong_answer": 0
+      },
+      "comparison_minus_direct": [
+        0.078125,
+        0.0625,
+        0.09375
+      ]
+    },
+    "7B-Instruct": {
+      "meta": {
+        "key": "7B-Instruct",
+        "name": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+        "commit": "2e4ccfd8775bccee7d3b5b8679ff04e7b900556a",
+        "runner": "b12929f45a1fd21130e2854e1d0b52cfa81da51d73e53dd0c477dfbe5b0c7490",
+        "start": "2026-12-20T00:40:40.835722+00:00",
+        "end": "2026-12-20T00:42:03.548612+00:00",
+        "torch": "2.8.0+cu128",
+        "transformers": "5.5.4",
+        "cuda": "12.8",
+        "gpu": "NVIDIA H200",
+        "tokenizer": "e360e6f6266884e6667874f3a7d158ca20c4639e2e1dc80427e1edc2c69a38c7",
+        "eos": 151645,
+        "eos_text": "<|im_end|>",
+        "letters": [
+          [
+            362
+          ],
+          [
+            425
+          ]
+        ],
+        "input_sha256": "06d0c69c0d6c60f7301a7d64f2767f90a9a880afb4a14f9b51c2e35aabca3477"
+      },
+      "direct": {
+        "valid": 256,
+        "hits": 228,
+        "eligible": false,
+        "all_four": 36,
+        "A": 156,
+        "cap": 0,
+        "relaxed_hits": 228,
+        "disagree": 0,
+        "row": {
+          "changes": 28,
+          "comparable": 128,
+          "missing": 0
+        },
+        "label": {
+          "changes": 28,
+          "comparable": 128,
+          "missing": 0
+        },
+        "by_stratum": {
+          "mixed": {
+            "hits": 64,
+            "n": 64
+          },
+          "negative_close": {
+            "hits": 36,
+            "n": 48
+          },
+          "negative_wide": {
+            "hits": 38,
+            "n": 48
+          },
+          "positive_close": {
+            "hits": 47,
+            "n": 48
+          },
+          "positive_wide": {
+            "hits": 43,
+            "n": 48
+          }
+        }
+      },
+      "comparison": {
+        "valid": 256,
+        "hits": 256,
+        "eligible": true,
+        "all_four": 64,
+        "A": 128,
+        "cap": 0,
+        "relaxed_hits": 256,
+        "disagree": 0,
+        "row": {
+          "changes": 0,
+          "comparable": 128,
+          "missing": 0
+        },
+        "label": {
+          "changes": 0,
+          "comparable": 128,
+          "missing": 0
+        },
+        "by_stratum": {
+          "mixed": {
+            "hits": 64,
+            "n": 64
+          },
+          "negative_close": {
+            "hits": 48,
+            "n": 48
+          },
+          "negative_wide": {
+            "hits": 48,
+            "n": 48
+          },
+          "positive_close": {
+            "hits": 48,
+            "n": 48
+          },
+          "positive_wide": {
+            "hits": 48,
+            "n": 48
+          }
+        },
+        "inequality": {
+          "correct": 255,
+          "incorrect": 0,
+          "changed_values": 0,
+          "unrecognized": 1
+        },
+        "right_inequality_wrong_answer": 0
+      },
+      "comparison_minus_direct": [
+        0.109375,
+        0.09375,
+        0.12890625
+      ]
+    },
+    "14B-Instruct": {
+      "meta": {
+        "key": "14B-Instruct",
+        "name": "Qwen/Qwen2.5-14B-Instruct",
+        "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+        "commit": "2e4ccfd8775bccee7d3b5b8679ff04e7b900556a",
+        "runner": "b12929f45a1fd21130e2854e1d0b52cfa81da51d73e53dd0c477dfbe5b0c7490",
+        "start": "2026-12-20T00:41:07.571045+00:00",
+        "end": "2026-12-20T00:43:48.196789+00:00",
+        "torch": "2.8.0+cu128",
+        "transformers": "5.5.4",
+        "cuda": "12.8",
+        "gpu": "NVIDIA H200",
+        "tokenizer": "e360e6f6266884e6667874f3a7d158ca20c4639e2e1dc80427e1edc2c69a38c7",
+        "eos": 151645,
+        "eos_text": "<|im_end|>",
+        "letters": [
+          [
+            362
+          ],
+          [
+            425
+          ]
+        ],
+        "input_sha256": "06d0c69c0d6c60f7301a7d64f2767f90a9a880afb4a14f9b51c2e35aabca3477"
+      },
+      "direct": {
+        "valid": 250,
+        "hits": 236,
+        "eligible": true,
+        "all_four": 48,
+        "A": 117,
+        "cap": 0,
+        "relaxed_hits": 236,
+        "disagree": 0,
+        "row": {
+          "changes": 12,
+          "comparable": 122,
+          "missing": 6
+        },
+        "label": {
+          "changes": 11,
+          "comparable": 122,
+          "missing": 6
+        },
+        "by_stratum": {
+          "mixed": {
+            "hits": 64,
+            "n": 64
+          },
+          "negative_close": {
+            "hits": 34,
+            "n": 48
+          },
+          "negative_wide": {
+            "hits": 42,
+            "n": 48
+          },
+          "positive_close": {
+            "hits": 48,
+            "n": 48
+          },
+          "positive_wide": {
+            "hits": 48,
+            "n": 48
+          }
+        }
+      },
+      "comparison": {
+        "valid": 256,
+        "hits": 256,
+        "eligible": true,
+        "all_four": 64,
+        "A": 128,
+        "cap": 0,
+        "relaxed_hits": 256,
+        "disagree": 0,
+        "row": {
+          "changes": 0,
+          "comparable": 128,
+          "missing": 0
+        },
+        "label": {
+          "changes": 0,
+          "comparable": 128,
+          "missing": 0
+        },
+        "by_stratum": {
+          "mixed": {
+            "hits": 64,
+            "n": 64
+          },
+          "negative_close": {
+            "hits": 48,
+            "n": 48
+          },
+          "negative_wide": {
+            "hits": 48,
+            "n": 48
+          },
+          "positive_close": {
+            "hits": 48,
+            "n": 48
+          },
+          "positive_wide": {
+            "hits": 48,
+            "n": 48
+          }
+        },
+        "inequality": {
+          "correct": 256,
+          "incorrect": 0,
+          "changed_values": 0,
+          "unrecognized": 0
+        },
+        "right_inequality_wrong_answer": 0
+      },
+      "comparison_minus_direct": [
+        0.078125,
+        0.05859375,
+        0.10546875
+      ]
+    },
+    "Marin-32B": {
+      "meta": {
+        "key": "Marin-32B",
+        "name": "marin-community/marin-32b-base",
+        "revision": "f19b346615212ff9a6d92c10861a9cdb100cbf97",
+        "commit": "70a95225af8288d5ca932e83da9aa4a5250bcc60",
+        "runner": "9bb85bb684ffee8e4fde67758f6aa347309638f82957ea4e592d62694bb818c7",
+        "start": "2026-12-20T00:43:07.661188+00:00",
+        "end": "2026-12-20T00:45:11.650918+00:00",
+        "torch": "2.8.0+cu128",
+        "transformers": "5.5.4",
+        "cuda": "12.8",
+        "gpu": "NVIDIA H200",
+        "tokenizer": "b47fcb7017102fb3594326d69acc6b74872032ed15def90890d49d61ea94d220",
+        "eos": 128001,
+        "eos_text": "<|end_of_text|>",
+        "letters": [
+          [
+            362
+          ],
+          [
+            426
+          ]
+        ],
+        "input_sha256": "0dab879115542b5b7d40b9eb53c2a3ca2cc19156290f8e371c15146979b626b5"
+      },
+      "direct": {
+        "valid": 256,
+        "hits": 256,
+        "eligible": true,
+        "all_four": 64,
+        "A": 128,
+        "cap": 0,
+        "relaxed_hits": 256,
+        "disagree": 0,
+        "row": {
+          "changes": 0,
+          "comparable": 128,
+          "missing": 0
+        },
+        "label": {
+          "changes": 0,
+          "comparable": 128,
+          "missing": 0
+        },
+        "by_stratum": {
+          "mixed": {
+            "hits": 64,
+            "n": 64
+          },
+          "negative_close": {
+            "hits": 48,
+            "n": 48
+          },
+          "negative_wide": {
+            "hits": 48,
+            "n": 48
+          },
+          "positive_close": {
+            "hits": 48,
+            "n": 48
+          },
+          "positive_wide": {
+            "hits": 48,
+            "n": 48
+          }
+        }
+      },
+      "comparison": {
+        "valid": 256,
+        "hits": 256,
+        "eligible": true,
+        "all_four": 64,
+        "A": 128,
+        "cap": 0,
+        "relaxed_hits": 256,
+        "disagree": 0,
+        "row": {
+          "changes": 0,
+          "comparable": 128,
+          "missing": 0
+        },
+        "label": {
+          "changes": 0,
+          "comparable": 128,
+          "missing": 0
+        },
+        "by_stratum": {
+          "mixed": {
+            "hits": 64,
+            "n": 64
+          },
+          "negative_close": {
+            "hits": 48,
+            "n": 48
+          },
+          "negative_wide": {
+            "hits": 48,
+            "n": 48
+          },
+          "positive_close": {
+            "hits": 48,
+            "n": 48
+          },
+          "positive_wide": {
+            "hits": 48,
+            "n": 48
+          }
+        },
+        "inequality": {
+          "correct": 256,
+          "incorrect": 0,
+          "changed_values": 0,
+          "unrecognized": 0
+        },
+        "right_inequality_wrong_answer": 0
+      },
+      "comparison_minus_direct": [
+        0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "contrasts": {
+    "7B-Instruct minus 7B": {
+      "direct": [
+        -0.09765625,
+        -0.1171875,
+        -0.078125
+      ],
+      "comparison": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "14B-Instruct minus 14B": {
+      "direct": [
+        0,
+        -0.02734375,
+        0.0234375
+      ],
+      "comparison": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "14B minus 7B": {
+      "direct": [
+        -0.06640625,
+        -0.08984375,
+        -0.04296875
+      ],
+      "comparison": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "14B-Instruct minus 7B-Instruct": {
+      "direct": [
+        0.03125,
+        0.0,
+        0.05859375
+      ],
+      "comparison": [
+        0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

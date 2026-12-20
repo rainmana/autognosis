@@ -234,6 +234,7 @@ if __name__ == "__main__":
         "AG-008",
         "AG-009",
         "AG-010",
+        "AG-011",
     ):
         check_files(LOG / study)
     verify_grid()
@@ -257,6 +258,7 @@ if __name__ == "__main__":
         ("AG-010", "score_complete.py", "scores.json"),
         ("AG-010", "complete_figure.py", "coverage.svg"),
         ("AG-010", "ending_audit.py", "ending-audit.json"),
+        ("AG-011", "score_stages.py", "scores.json"),
     ]:
         result = subprocess.check_output([sys.executable, LOG / script])
         require(

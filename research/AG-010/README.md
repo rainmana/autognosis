@@ -84,3 +84,7 @@ python research/score_complete.py --archive repeat.xz > repeat.json
 [Scores and environment](scores.json) · [Checksums](SHA256SUMS) · [Compute ledger](../compute.json) · [Measurement principles](../methodology.md)
 
 Design, implementation, execution, analysis and writing used AI assistance. This entry is separate from the AG-001 dataset DOI.
+
+## Correction · 19 December 2026, Mountain Time
+
+During AG-011 analysis we found that the upper endpoint for 10,000 sorted resamples used zero-based index 974 instead of 9,749. The corrected analysis reproduces the archived scores byte for byte because all 64 cases gained four valid responses and every resample was identical. No raw data, decision or reported number changed. Only the analysis code and its checksum changed. See the [original code](https://github.com/rainmana/autognosis/blob/26adb8713ad6144487712086a2d7f21eeb3a29c5/research/score_complete.py), [original manifest](https://github.com/rainmana/autognosis/blob/26adb8713ad6144487712086a2d7f21eeb3a29c5/research/AG-010/SHA256SUMS) and [regression tests](../test_stages.py).

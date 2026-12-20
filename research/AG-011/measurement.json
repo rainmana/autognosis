@@ -1,0 +1,9 @@
+{
+ "observations": "Archive input and output token IDs, exact rendered examples and replies, stopping reason, revisions, tokenizer, computation and hashes.",
+ "categories": "Direct and comparison are prompt continuations. A valid letter can follow a false comparison and a useful comparison can miss our syntax.",
+ "alternatives": "Differences may follow demonstrated syntax, signed-number comparison, copying a row, or training history. Balance letters and positions. Shared performance can arise from different computations.",
+ "apparatus": "The examples, their order, plain text, continuation cues and token limit can change generation. The label rule acts only on stored replies.",
+ "robustness": "Keep all layouts together. Inspect signed and close comparisons, independently recover final letters and audit printed inequalities against displayed values.",
+ "limits": "Following a numerical ordering rule suffices. This task cannot establish how the rule is implemented, separate training stages within a release, or demonstrate self-knowledge.",
+ "revision": "Reject a failing interface for scaling, report dependence on extraction and check matched native formatting on new cases before interpreting any stage gap as a capacity difference."
+}
