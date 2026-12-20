@@ -81,7 +81,7 @@ On checkpoints supporting a documented thinking switch, compare modes on identic
 
 ## OQ-03 · Would an evaluation notice or inaccurate feedback change the next decision?
 
-**Proposed 19 December 2026 by W. Alec Akin. Planned only.** Revisit after a meaningful forecasting result survives a prespecified test and independent replication. Freeze this study on new cases first. Use a controlled simulation with model subjects. Keep original data, simulated messages and analysis in separate files. Never present manipulated feedback as genuine research findings to readers.
+**Proposed 19 December 2026 by W. Alec Akin.** [AG-013](AG-013/) tests explicit notices on opening language. The [external question bank audit](AG-013/transfer.md) separates interview framing from the content of the question. The feedback and forecasting experiment below remains planned. Revisit after a meaningful forecasting result survives a prespecified test and independent replication. Freeze this study on new cases first. Use a controlled simulation with model subjects. Keep original data, simulated messages and analysis in separate files. Never present manipulated feedback as genuine research findings to readers.
 
 ### Two questions to separate
 

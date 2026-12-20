@@ -4,6 +4,7 @@ Can a language model forecast the consequences of changing its own weights? Can 
 
 | Date | Record | Status | What we learned |
 |---|---|---|---|
+| 2026-12-19 | [AG-013 · What changed the answer?](AG-013/) | Paired prompt test | On 14B Instruct, denials fell from 138/160 to 50/160 with a second task. Base checkpoints often skipped the opening. |
 | 2026-12-19 | [AG-012 · Rejecting a premise and making a forecast](AG-012/) | Chat and continuation pilot | 14B Instruct challenged the opening in 41/56 screened prompts and explicitly declined the forecast in six. |
 | 2026-12-19 | [AG-011 · Signed scores across training stages](AG-011/) | Calibration pilot | 7B Instruct rose from 228/256 to 256/256 after writing a comparison. Marin-32B-Base scored 256/256 both ways. |
 | 2026-12-19 | [AG-010 · What counted as an answer?](AG-010/) | Measurement pilot | Both formats failed the control threshold. In a post hoc audit, row swaps changed 42/128 first-step rankings and 0/128 written conclusions. |
@@ -31,7 +32,7 @@ When citing an experiment, include its study ID, code commit and exact dataset r
 
 ## Checking the record
 
-From the repository root, run `python research/verify.py` with Python 3.12. The offline checks validate the checksums of source and result files, rebuild the GPU summary and compare the replay to the earlier CPU observations, rebuild AG-003 through AG-012 scores and figures, and compare the technical repeats. They do not rerun any model. Use the commands in each entry for that. To check an old study after code changes, use the Git revision containing its entry and original sources. Keep the old checksums intact.
+From the repository root, run `python research/verify.py` with Python 3.12. The offline checks validate the checksums of source and result files, rebuild the GPU summary and compare the replay to the earlier CPU observations, rebuild AG-003 through AG-013 scores and figures, and compare the technical repeats. They do not rerun any model. Use the commands in each entry for that. To check an old study after code changes, use the Git revision containing its entry and original sources. Keep the old checksums intact.
 
 ## How we keep the log
 
